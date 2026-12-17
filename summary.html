@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>James Fisher — Engineering Portfolio Summary (PDF Export)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/print.css" />
+</head>
+<body class="summary-page">
+  <div class="summary-toolbar no-print">
+    <div class="container summary-toolbar-inner">
+      <a class="back-link" href="index.html">&larr; Back to Portfolio</a>
+      <div class="toolbar-actions">
+        <span class="toolbar-hint">Formatted for 1–2 page US Letter PDF export</span>
+        <button type="button" class="btn btn-primary" onclick="window.print()">
+          Print / Save as PDF
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <main class="sheet">
+    <header class="sheet-header">
+      <div>
+        <h1 class="sheet-name">James Fisher</h1>
+        <p class="sheet-role">
+          B.S. Mechanical Engineering, Benedictine College (Expected May 2029) &middot; Winfield, IL
+        </p>
+      </div>
+      <div class="sheet-contact">
+        <p><a href="mailto:james.francis.fisher@gmail.com">james.francis.fisher@gmail.com</a></p>
+        <p><a href="https://github.com/JamesFisher24">github.com/JamesFisher24</a></p>
+        <p>projects.fisherlabs.org</p>
+      </div>
+    </header>
+
+    <section class="sheet-banner">
+      <p>
+        <strong>Target Summer 2027 Internships:</strong> Hands-on mechanical design, robotics, R&amp;D
+        prototyping, electro-mechanical/mechatronics, automation, and materials/testing.
+        <strong>FE Exam Prep (NCEES):</strong> Scored 18/20 (90%) on ENGR-3500 FE-style Materials
+        quiz at 1.3 min/question.
+      </p>
+    </section>
+
+    <section class="sheet-section">
+      <h2>Industry Experience</h2>
+      <article class="sheet-entry">
+        <div class="sheet-entry-head">
+          <h3>Mechanical Engineering Intern &mdash; WM International Engineering (Lisle, IL)</h3>
+          <span class="sheet-date">Repeat Internship &middot; [TBD: dates/terms]</span>
+        </div>
+        <p class="sheet-sub">
+          Mentored by Dr. William de Ojeda (PhD, Mechanical Engineering) &middot; Defense, Aerospace &amp; Alternative Fuels
+        </p>
+        <ul>
+          <li>
+            <strong>U.S. Army Generator Test Bench:</strong> Designed and manufactured the mechanical
+            enclosure and integrated electrical control panel; CNC-machined custom aluminum mounting
+            brackets and sensor housings ruggedized for continuous vibration and high duty-cycles.
+          </li>
+          <li>
+            <strong>Alternative Fuel Modeling (DME):</strong> Built MATLAB dynamic flow-rate simulations
+            for synthetic Dimethyl Ether injector pressures/velocities; validated via closed-loop workflow
+            (MATLAB Model &rarr; Rig Testing &rarr; Pressure Profile Cross-Check &rarr; Optimization);
+            co-authored research paper on alternative fuel delivery.
+          </li>
+          <li>
+            <strong>Aviation Fuel Flow Calibration:</strong> Conducted fuel flow meter accuracy testing
+            and calibration for DeltaHawk jet engines.
+          </li>
+        </ul>
+      </article>
+
+      <article class="sheet-entry">
+        <div class="sheet-entry-head">
+          <h3>Summer Intern &mdash; Cleo Communications</h3>
+          <span class="sheet-date">Software &amp; Infrastructure</span>
+        </div>
+        <ul>
+          <li>
+            Programmed for large-scale infrastructure using version control (Git), Docker, AWS
+            infrastructure, and AI-assisted development workflows.
+          </li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="sheet-section">
+      <h2>Featured Engineering Projects</h2>
+
+      <article class="sheet-entry">
+        <div class="sheet-entry-head">
+          <h3>Automatic Chess Machine &mdash; 4-Axis Cable-Driven Robot</h3>
+          <span class="sheet-date">github.com/JamesFisher24/Chess-Machine</span>
+        </div>
+        <ul>
+          <li>
+            Engineered a 4-axis cable-driven parallel manipulator (CDPM) over 6 Onshape CAD iterations
+            (3D printing &amp; woodworking), custom motherboard PCB (Pi Zero 2 W + Pi Pico + 4&times; L293D),
+            and 64-sensor magnetic matrix with custom multiplexer.
+          </li>
+          <li>
+            Wrote MicroPython kinematics engine with quadratic spool-radius compensation,
+            <code>@micropython.native</code> stepping, bit-packed <code>bytearray</code> playback, and
+            UART ACK protocol.
+          </li>
+        </ul>
+      </article>
+
+      <article class="sheet-entry">
+        <div class="sheet-entry-head">
+          <h3>Autonomous Delivery Drone (&lt;$500) &mdash; Project Lead</h3>
+          <span class="sheet-date">github.com/JamesFisher24/drone</span>
+        </div>
+        <ul>
+          <li>
+            Led 2-person build of a sub-$500 autonomous quadcopter for GPS waypoint navigation,
+            AprilTag computer vision, and payload delivery (flight-tested with dual Red Bull can payload).
+          </li>
+          <li>
+            Companion-computer architecture: Raspberry Pi Zero 2 W + Pi Camera over UART/MAVLink to
+            Matek H743-SLIM (ArduPilot) + HC-12 secondary telemetry/override radio.
+          </li>
+        </ul>
+      </article>
+
+      <article class="sheet-entry">
+        <div class="sheet-entry-head">
+          <h3>ENGR-2300 Statics &mdash; Basswood Warren Truss Bridge (1st Place / 19 Teams)</h3>
+          <span class="sheet-date">Fall 2026</span>
+        </div>
+        <ul>
+          <li>
+            Ranked <strong>1st of 19 teams</strong> with structural efficiency <strong>1,230.7</strong>
+            (2nd place: 717.9), holding <strong>77.6 lb (35,198.7 g)</strong> at <strong>28.6 g</strong>
+            mass (2nd lightest; pin reactions 201.8 N / 143.5 N). Post-test failure analysis identified
+            roadbed cross-member failure while the main truss remained intact.
+          </li>
+        </ul>
+      </article>
+
+      <article class="sheet-entry">
+        <div class="sheet-entry-head">
+          <h3>FIRST Tech Challenge Robotics &mdash; Team 19168 Captain &amp; Lead Designer (6 Years)</h3>
+          <span class="sheet-date">98th Percentile Worldwide</span>
+        </div>
+        <ul>
+          <li>
+            4&times; State Championship qualifier and State Rookie of the Year. Directed Inventor CAD,
+            FEA, and force-moment analysis; redesigned intake to 5-servo multi-axis claw (pickup time
+            <strong>10s &rarr; 6s</strong>, +30 est. pts/match); achieved <strong>100% success rate</strong>
+            with PID-controlled lift.
+          </li>
+        </ul>
+      </article>
+
+      <article class="sheet-entry">
+        <div class="sheet-entry-head">
+          <h3>Automated Cistern Gauge (Freelance IoT), 1st Place Sumo Bot &amp; FSAE Chassis</h3>
+          <span class="sheet-date">Hardware &amp; Fabrication</span>
+        </div>
+        <ul>
+          <li>
+            <strong>Automated Cistern Gauge</strong> (<em>github.com/JamesFisher24/Cistern-Reader</em>):
+            Client IoT camera system (Raspberry Pi, PiCamera2, GPIO LEDs, 3D-printed case, Flask UI,
+            cron scheduler, Email/SMS alerts with offline retry).
+          </li>
+          <li>
+            <strong>ENGR-1520 1st Place Sumo Bot (Spring 2026):</strong> Shop-bent cold-rolled steel
+            wedge plow, 3D-printed SG90 ultrasonic turret, autonomous Arduino/C++ control.
+          </li>
+          <li>
+            <strong>Formula SAE Chassis:</strong> Tube notching, fixture jigging, and welding
+            fabrication of a triangulated tubular steel spaceframe chassis.
+          </li>
+        </ul>
+      </article>
+
+      <article class="sheet-entry">
+        <div class="sheet-entry-head">
+          <h3>ENGR-3500 Comet 1 Failure Analysis &amp; AI Hardware Design Roadmap</h3>
+          <span class="sheet-date">Materials &amp; Automation</span>
+        </div>
+        <ul>
+          <li>
+            <strong>Comet 1 Failure Analysis (Nov 2026):</strong> Analyzed D.T.D. 546/746 fatigue
+            cracking at countersunk ADF window bolt holes and 2x proof-pressure plastic deformation
+            (~900 cycles vs. 3,000 tested).
+          </li>
+          <li>
+            <strong>AI Hardware Design System (Planned Concept):</strong> 5-phase SKiDL &rarr; LCSC/KiCad
+            pcbnew/DRC &rarr; FreeCAD parametric enclosure pipeline.
+          </li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="sheet-section sheet-two-col">
+      <div>
+        <h2>Technical Skills</h2>
+        <ul class="compact-list">
+          <li><strong>CAD &amp; Fabrication:</strong> Onshape, Autodesk Inventor, FreeCAD, CNC machining, 3D printing, welding, sheet-metal bending, woodworking</li>
+          <li><strong>Simulation &amp; Analysis:</strong> FEA, MATLAB/Simulink flow modeling, force-moment &amp; uncertainty analysis</li>
+          <li><strong>Embedded &amp; Software:</strong> Custom PCBs, Pi Pico/Zero, Arduino, ArduPilot/MAVLink, PID control, Python, Flask, Git, Docker, AWS</li>
+        </ul>
+      </div>
+      <div>
+        <h2>Additional Coursework &amp; Info</h2>
+        <ul class="compact-list">
+          <li><strong>PHYS 2111 Wheatstone Bridge Lab</strong> (Feb 2026): Precision resistance &amp; uncertainty analysis vs. DMM readings.</li>
+          <li><strong>Mentorship:</strong> Repeat internship &amp; 6 years robotics under Dr. William de Ojeda (PhD, ME).</li>
+          <li><strong>Part-Time Work:</strong> Steinlite [TBD: dates/role if included].</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

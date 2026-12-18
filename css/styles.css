@@ -166,8 +166,7 @@ a:hover {
 }
 
 .hero-inner {
-  max-width: 920px;
-  margin-left: 0;
+  /* Stay aligned with .container's centered 1120px grid */
 }
 
 .eyebrow {
@@ -181,6 +180,7 @@ a:hover {
 
 .hero-title {
   margin: 0 0 20px;
+  max-width: 880px;
   font-family: var(--font-serif);
   font-size: clamp(2.1rem, 4.2vw, 3.25rem);
   font-weight: 500;

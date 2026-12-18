@@ -122,7 +122,7 @@ const PORTFOLIO_DATA = {
         designNotes: [
           "Worked remotely during Summer 2026 focused primarily on backend and frontend diagnostics tools supporting large-scale enterprise infrastructure.",
           "Built practical fluency in Docker, AWS, Infrastructure as Code (IaC), Git version control, and CI/CD pipelines.",
-          "Learned disciplined workflows for using AI effectively in software development to ensure accurate, tested results."
+          "Used spec-driven AI-assisted development workflows, verifying generated code against automated CI/CD checks and tests."
         ]
       }
     }
@@ -421,7 +421,7 @@ const PORTFOLIO_DATA = {
       problem:
         "Design and fabricate a rules-compliant 4140 chromoly steel tubular spaceframe chassis for Benedictine College's 2025–26 Formula SAE race car.",
       whatIBuilt:
-        "Contributed to chassis design to ensure compliance with FSAE structural and safety rules, and performed hands-on tube notching, fixture jigging, and welding fabrication on the 4140 chromoly steel spaceframe.",
+        "Contributed to chassis design to ensure compliance with FSAE structural and safety rules, and performed hands-on tube notching, fixture jigging, and welding fabrication on the 4140 chromoly steel spaceframe — including welding seatbelt mounts.",
       toolsSkills: [
         "FSAE rules & chassis design",
         "4140 chromoly steel",
@@ -436,7 +436,7 @@ const PORTFOLIO_DATA = {
       details: {
         designNotes: [
           "Helped design the tubular spaceframe chassis to meet FSAE rules requirements.",
-          "Fabricated the 4140 chromoly steel frame through hands-on tube notching, jigging, and welding."
+          "Fabricated the 4140 chromoly steel frame through hands-on tube notching, jigging, and welding, including welding seatbelt mounts."
         ]
       }
     },
@@ -660,7 +660,7 @@ const PORTFOLIO_DATA = {
             "Infrastructure as Code (IaC)",
             "CI/CD Pipelines",
             "Git",
-            "AI-Assisted Engineering"
+            "AI-Assisted Engineering (Spec-Driven & Verified)"
           ]
         },
         {

@@ -1191,6 +1191,7 @@ a:hover {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 14px;
+  align-items: start;
 }
 
 .modal-gallery.is-single {
@@ -1202,7 +1203,6 @@ a:hover {
 }
 
 .modal-gallery.is-odd .modal-figure:first-child img {
-  height: auto;
   max-height: 360px;
 }
 
@@ -1214,21 +1214,23 @@ a:hover {
   background: var(--bg);
 }
 
+.modal-figure a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-alt);
+}
+
 .modal-figure img {
   display: block;
   width: 100%;
-  height: 250px;
+  height: auto;
+  max-height: 300px;
   object-fit: contain;
-  background: #ffffff;
-  padding: 6px;
 }
 
 .modal-gallery.is-single .modal-figure img {
-  height: auto;
   max-height: 440px;
-  object-fit: contain;
-  background: #ffffff;
-  padding: 6px;
 }
 
 .modal-figure figcaption {

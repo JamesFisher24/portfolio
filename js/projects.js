@@ -14,7 +14,7 @@ const PORTFOLIO_DATA = {
     email: "james.francis.fisher@gmail.com",
     github: "https://github.com/JamesFisher24",
     githubHandle: "github.com/JamesFisher24",
-    linkedin: "https://www.linkedin.com/in/james-fisher-b39922429/",
+    linkedin: "https://www.linkedin.com/in/jamesfisher24/",
     domain: "projects.fisherlabs.org",
     location: "Winfield, IL (DuPage County / Western Chicago Suburbs)"
   },

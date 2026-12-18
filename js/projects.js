@@ -41,6 +41,10 @@ const PORTFOLIO_DATA = {
       coverAlt: "Side-by-side comparison of the CAD assembly and fabricated U.S. Army generator engine test bench at WM International Engineering",
       gallery: [
         {
+          src: "assets/images/WMI Test Bench Work.jpg",
+          caption: "Operating and testing the generator control panel on the bench at WM International Engineering"
+        },
+        {
           src: "assets/images/WMI Engine Test Bench CAD.jpg",
           caption: "CAD assembly of the aluminum-extrusion test bench frame, engine mount, and front control panel"
         },
@@ -68,7 +72,7 @@ const PORTFOLIO_DATA = {
       resultMetrics:
         "Delivered the working U.S. Army engine-generator test bench and contributed the MATLAB DME fuel-injector simulations to a co-authored alternative fuels research paper.",
       linksMedia: [
-        { label: "CAD & build photos in Details", type: "note" }
+        { label: "3 build & CAD photos in Details", type: "note" }
       ],
       details: {
         mentorship:

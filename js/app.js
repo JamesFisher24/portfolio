@@ -217,30 +217,69 @@
   }
 
   function renderCoursework() {
-    if (!els.courseworkList) return;
+    if (!els.courseworkList || !PORTFOLIO_DATA.coursework) return;
 
-    els.courseworkList.innerHTML = PORTFOLIO_DATA.courseworkLabs
-      .map(function (item) {
+    const completedRows = PORTFOLIO_DATA.coursework.completed
+      .map(function (c) {
         return (
-          '<article class="coursework-card">' +
-          '<div class="coursework-head">' +
-          '<span class="coursework-code">' +
-          escapeHtml(item.course) +
-          "</span>" +
-          '<span class="coursework-term">' +
-          escapeHtml(item.term) +
-          "</span>" +
-          "</div>" +
-          "<h3>" +
-          escapeHtml(item.title) +
-          "</h3>" +
-          "<p>" +
-          formatTbd(item.summary) +
-          "</p>" +
-          "</article>"
+          "<tr>" +
+          '<td><span class="coursework-code">' +
+          escapeHtml(c.code) +
+          "</span></td>" +
+          "<td>" +
+          escapeHtml(c.title) +
+          "</td>" +
+          "<td><strong>" +
+          escapeHtml(c.grade) +
+          "</strong></td>" +
+          "</tr>"
         );
       })
       .join("");
+
+    const inProgressRows = PORTFOLIO_DATA.coursework.inProgress
+      .map(function (c) {
+        return (
+          "<tr>" +
+          '<td><span class="coursework-code">' +
+          escapeHtml(c.code) +
+          "</span></td>" +
+          "<td>" +
+          escapeHtml(c.title) +
+          "</td>" +
+          '<td><span class="coursework-term">' +
+          escapeHtml(c.term) +
+          "</span></td>" +
+          "</tr>"
+        );
+      })
+      .join("");
+
+    els.courseworkList.innerHTML =
+      '<article class="coursework-card">' +
+      '<div class="coursework-head">' +
+      '<span class="coursework-code">Completed (Through Fall 2026)</span>' +
+      '<span class="coursework-term">3.69 GPA &middot; Dean\'s List (3/3)</span>' +
+      "</div>" +
+      "<h3>Core Math, Physics &amp; Mechanical Engineering</h3>" +
+      '<table class="data-table">' +
+      "<thead><tr><th>Course</th><th>Title</th><th>Grade</th></tr></thead>" +
+      "<tbody>" +
+      completedRows +
+      "</tbody></table>" +
+      "</article>" +
+      '<article class="coursework-card">' +
+      '<div class="coursework-head">' +
+      '<span class="coursework-code">Enrolled</span>' +
+      '<span class="coursework-term">Spring 2027</span>' +
+      "</div>" +
+      "<h3>Upcoming Core Mechanical Coursework</h3>" +
+      '<table class="data-table">' +
+      "<thead><tr><th>Course</th><th>Title</th><th>Term</th></tr></thead>" +
+      "<tbody>" +
+      inProgressRows +
+      "</tbody></table>" +
+      "</article>";
   }
 
   function renderSkills() {

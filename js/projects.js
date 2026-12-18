@@ -1,6 +1,6 @@
 /**
  * Single source of truth for James Fisher's Engineering Portfolio.
- * Verified facts only — sourced from Portfolio Brief, Resume, GitHub repos, and user confirmation.
+ * Verified facts only — zero invented claims, zero public TBD clutter.
  */
 
 const PORTFOLIO_DATA = {
@@ -9,136 +9,138 @@ const PORTFOLIO_DATA = {
     degree: "B.S. Mechanical Engineering",
     institution: "Benedictine College, Atchison, KS",
     expectedGraduation: "May 2029",
+    gpa: "3.69 / 4.00",
+    honors: "Dean's List (All 3 Semesters)",
     email: "james.francis.fisher@gmail.com",
     github: "https://github.com/JamesFisher24",
     githubHandle: "github.com/JamesFisher24",
     domain: "projects.fisherlabs.org",
-    location: "Winfield, IL (DuPage County / Western Chicago Suburbs)",
-    fePrep: {
-      status: "Preparing for the FE Exam (NCEES)",
-      benchmark:
-        "Scored 18/20 (90%) on an FE-style Materials quiz in ENGR-3500 at 1.3 min/question."
-    },
-    internshipTarget: {
-      term: "Summer 2027",
-      roles:
-        "Hands-on mechanical design, robotics, R&D prototyping, electro-mechanical/mechatronics, automation, and materials/testing"
-    }
+    location: "Winfield, IL (DuPage County / Western Chicago Suburbs)"
   },
 
   filterTags: [
     "All",
     "CAD",
     "Prototyping",
+    "Robotics",
     "Embedded",
     "Simulation",
-    "Materials",
-    "Robotics",
-    "Failure Analysis"
+    "Fabrication",
+    "Software"
   ],
 
   projects: [
     {
       id: "wm-international-internship",
-      title: "Mechanical Engineering Internship — WM International Engineering",
-      subtitle: "Lisle, IL · Defense, Aerospace & Alternative Fuels",
-      status: "Completed (Repeat Internship)",
+      title: "Mechanical Engineering Intern — WM International Engineering",
+      subtitle: "Lisle, IL · Defense & Alternative Fuels",
+      status: "Summer 2024 Internship",
       statusType: "completed",
-      date: "[TBD: dates/terms]",
-      tags: ["CAD", "Prototyping", "Simulation", "Testing", "Technical Writing"],
-      filterCategories: ["CAD", "Prototyping", "Simulation"],
+      date: "Summer 2024",
+      coverImage: "assets/images/WMI Engine Test Bench.jpg",
+      coverAlt: "Fabricated aluminum-extrusion U.S. Army generator engine test bench frame and control panel at WM International Engineering",
+      gallery: [
+        {
+          src: "assets/images/WMI Engine Test Bench.jpg",
+          caption: "Fabricated engine test bench frame, engine mounting, and control panel built for a U.S. Army generator project"
+        },
+        {
+          src: "assets/images/WMI Engine Test Bench CAD.jpg",
+          caption: "CAD assembly of the aluminum-extrusion test bench frame, engine mount, and front control panel"
+        },
+        {
+          src: "assets/images/WMI Test Bench Work.jpg",
+          caption: "Wiring and testing the generator control panel on the bench at WM International Engineering"
+        }
+      ],
+      tags: ["CAD", "Prototyping", "Simulation", "Fabrication"],
+      filterCategories: ["CAD", "Prototyping", "Simulation", "Fabrication"],
       problem:
-        "Support high-reliability defense, aerospace, and alternative-fuel propulsion contracts requiring ruggedized test hardware, validated injector flow simulations, and precision aviation fuel flow calibration.",
+        "Design and build a mobile test bench frame and control panel for a U.S. Army engine-generator test setup, and model Dimethyl Ether (DME) fuel injector flow behavior against experimental rig data.",
       whatIBuilt:
-        "Completed three core engineering efforts under Dr. William de Ojeda (PhD, Mechanical Engineering): designed and CNC-machined a ruggedized U.S. Army generator test bench enclosure and control panel; built closed-loop MATLAB dynamic flow-rate simulations for synthetic Dimethyl Ether (DME) fuel injectors; and conducted fuel flow meter calibration for DeltaHawk jet engines.",
+        "Designed and fabricated the engine test bench frame (focusing on engine mounting, control panel fabrication and wiring, and the engine RPM sensor), CNC-machined custom aluminum components, and built MATLAB flow-rate simulations of synthetic DME fuel injectors validated against bench test runs.",
       toolsSkills: [
-        "Industrial enclosure design",
-        "CNC machining (aluminum)",
-        "Sensor instrumentation & wiring",
-        "MATLAB / Simulink modeling",
-        "Experimental data correlation",
-        "Technical writing"
+        "Test bench & frame CAD",
+        "Engine mounting & CNC machining",
+        "Control panel wiring & RPM sensor",
+        "MATLAB / Simulink flow modeling",
+        "Experimental data correlation"
       ],
       resultMetrics:
-        "Returned for a repeat internship; validated MATLAB DME injector pressure/velocity predictions directly against experimental rig pressure profiles and co-authored a research paper on alternative fuel delivery.",
+        "Delivered the working U.S. Army engine-generator test bench and contributed the MATLAB DME fuel-injector simulations to a co-authored alternative fuels research paper.",
       linksMedia: [
-        { label: "[TBD: non-confidential photos or CAD screenshots]", type: "tbd" },
-        { label: "[TBD: DME paper title/citation if public]", type: "tbd" }
+        { label: "3 build & CAD photos in Details", type: "note" }
       ],
       details: {
         mentorship:
-          "Mentored by Dr. William de Ojeda (PhD in Mechanical Engineering; owner of WM International Engineering; robotics coach). Returned for repeat internship experience.",
+          "Completed during Summer 2024 under Dr. William de Ojeda (PhD in Mechanical Engineering; owner of WM International Engineering).",
         subProjects: [
           {
-            name: "U.S. Army Generator Test Bench",
+            name: "U.S. Army Engine-Generator Test Bench",
             points: [
-              "Designed and manufactured the complete mechanical enclosure and integrated electrical control panel for an advanced engine-generator test setup.",
-              "CNC-machined custom aluminum mounting brackets and sensor housings.",
-              "Ruggedized to sustain continuous vibration and high duty-cycles."
+              "Designed and fabricated a mobile aluminum-extrusion test bench frame to mount and test the engine-generator assembly.",
+              "Focused on engine mounting, control panel fabrication and electrical wiring, and engine RPM sensor integration.",
+              "CNC-machined custom aluminum mounting brackets and hardware for industrial vibration duty."
             ]
           },
           {
-            name: "Alternative Fuel Modeling (Dimethyl Ether / DME)",
+            name: "Dimethyl Ether (DME) Alternative Fuel Simulations",
             points: [
-              "Built MATLAB dynamic flow-rate simulations modeling internal injector pressures and velocities for low-emission synthetic DME fuel.",
-              "Validated simulations against experimental bench test runs using a closed-loop workflow: MATLAB Model → Rig Testing → Cross-Check Simulated vs. Observed Pressure Profiles → Optimization.",
-              "Co-authored a research paper on alternative fuel delivery."
-            ]
-          },
-          {
-            name: "Aviation Fuel Flow Calibration",
-            points: [
-              "Conducted fuel flow meter accuracy testing and calibration for DeltaHawk jet engines."
+              "Built MATLAB dynamic flow-rate simulations modeling internal injector pressures and velocities for synthetic DME fuel.",
+              "Correlated simulated pressure profiles against experimental bench test data to validate model accuracy.",
+              "Contributed the DME fuel-injector simulation work to a co-authored research paper on alternative fuel delivery."
             ]
           }
-        ],
-        mediaPlaceholder:
-          "[TBD: Add non-confidential test bench / CNC bracket photos, CAD screenshots, or public paper link if cleared]"
+        ]
       }
     },
     {
       id: "chess-machine",
       title: "Automatic Chess Machine — 4-Axis Cable-Driven Robot",
       subtitle: "Personal Electro-Mechanical & Custom PCB Build",
-      status: "Actively in Progress",
+      status: "In Progress",
       statusType: "in-progress",
       date: "Ongoing",
       coverImage: "assets/images/Chess Robot CAD inside.png",
-      coverAlt: "Internal Onshape CAD cutaway of the 4-axis cable-driven chess robot showing corner motors, 64-sensor matrix, and central motherboard",
+      coverAlt: "Internal Onshape CAD of the 4-axis cable-driven chess robot showing corner worm-drive reels, 64-sensor matrix, and central motherboard",
       gallery: [
         {
+          src: "assets/images/Chess Machine worm drive.png",
+          caption: "Custom 3D-printed pivoting worm-drive string reel: non-backdrivable, pivots around the motor axis to stay aligned, with the spool integrated inside the gear center"
+        },
+        {
           src: "assets/images/Chess Robot CAD inside.png",
-          caption: "Internal Onshape CAD showing 4-axis cable-driven corner actuators, 64-square magnetic sensor matrix, and central motherboard"
+          caption: "Internal Onshape CAD showing all four corner worm-drive reels, 64-square magnetic sensor matrix, and central motherboard"
         },
         {
           src: "assets/images/Custom PCB for chess machine.jpg",
-          caption: "Assembled and powered custom motherboard integrating Raspberry Pi Zero 2 W, Raspberry Pi Pico, and 4× L293D motor drivers"
+          caption: "Assembled custom motherboard integrating Raspberry Pi Zero 2 W, Raspberry Pi Pico, and 4× L293D motor drivers"
         },
         {
           src: "assets/images/Chess Robot Cad.png",
-          caption: "Exterior Onshape CAD assembly (refined across 6 mechanical iterations)"
+          caption: "Exterior Onshape CAD assembly designed to look like a traditional wooden chessboard"
         },
         {
           src: "assets/images/In Progress Chess Robot.jpg",
-          caption: "Physical wooden board enclosure and laser-etched playing surface in progress"
+          caption: "Pre-finish board surface: multi-material 3D-printed wood-fiber filament (custom G-code manual filament swaps on a single-extruder printer) framed in solid wood"
         }
       ],
-      tags: ["Robotics", "Embedded", "CAD", "Prototyping"],
-      filterCategories: ["Robotics", "Embedded", "CAD", "Prototyping"],
+      tags: ["Robotics", "Embedded", "CAD", "Prototyping", "Software"],
+      filterCategories: ["Robotics", "Embedded", "CAD", "Prototyping", "Software"],
       problem:
-        "Design and fabricate a self-contained autonomous chessboard capable of sensing every piece and smoothly moving magnetic pieces beneath the board without external robotic arms.",
+        "Build a fully automatic chessboard that looks like a classic wooden board — hiding all actuation, sensing, and electronics inside a thin enclosure.",
       whatIBuilt:
-        "Engineered a 4-axis cable-driven parallel manipulator (CDPM) refined over 6 iterations in Onshape CAD (3D printing + woodworking), a custom motherboard PCB (Raspberry Pi Zero 2 W + Raspberry Pi Pico + 4× L293D drivers), a 64-sensor magnetic matrix with custom multiplexer circuit, and a MicroPython real-time kinematics engine.",
+        "Iterated the movement platform from CoreXY and belt-driven gantries to a compact, 3D-printed pivoting worm-drive string reel (spool integrated inside the gear, non-backdrivable, pivoting around the motor axis). Engineered a custom motherboard (Pi Zero 2 W + Pi Pico + 4× L293D), a 64-sensor magnetic matrix, hand-written MicroPython IK with parabolic spool-diameter regression, and a multi-material wood-filament top surface printed via custom G-code.",
       toolsSkills: [
-        "Onshape CAD (6 iterations)",
+        "Onshape CAD (6+ platform iterations)",
+        "Custom worm-drive & spool mechanics",
         "Custom PCB design & soldering",
-        "Raspberry Pi Pico & Zero 2 W",
-        "MicroPython (@micropython.native)",
-        "4-axis CDPM kinematics",
-        "3D printing & woodworking"
+        "Hand-written MicroPython IK",
+        "Parabolic spool-diameter regression",
+        "Multi-material G-code & woodworking"
       ],
       resultMetrics:
-        "Powered-on custom motherboard verified; MicroPython engine uses quadratic spool-radius compensation, bit-packed bytearray step playback, gc.disable() timing control, and segmented MultiLineMove buffering for jitter-free Pico execution.",
+        "Powered-on custom motherboard verified; hand-written MicroPython IK engine uses parabolic regression for spool diameter compensation, @micropython.native stepping, and bit-packed bytearray playback for jitter-free motion on a Raspberry Pi Pico.",
       linksMedia: [
         {
           label: "GitHub: Chess-Machine",
@@ -148,44 +150,49 @@ const PORTFOLIO_DATA = {
       ],
       details: {
         designNotes: [
-          "4-axis cable-driven parallel manipulator (CDPM) moves an under-board electromagnet end-effector across 2D Cartesian board space.",
-          "Real-time kinematics maps integer ranks/files (1–8) to physical mm coordinates and 4-axis cable lengths via Pythagorean geometry, with quadratic polynomial compensation for dynamic spool-radius changes.",
-          "MicroPython firmware optimized with @micropython.native JIT stepping, pre-calculated bit-packed bytearray step sequences, MultiLineMove segment buffering for Pico RAM safety, gc.disable() during critical stepping, and an asynchronous UART ACK protocol.",
-          "Hardware stack: custom motherboard PCB hosting Raspberry Pi Zero 2 W, Raspberry Pi Pico, and 4× L293D motor drivers, paired with a 64-sensor magnetic matrix and custom multiplexer."
+          "Movement Platform Evolution: Iterated through CoreXY and belt-driven gantry concepts before inventing a compact 3D-printed worm-drive string reel.",
+          "Pivoting Worm-Drive Mechanism: Non-backdrivable worm gear with the spool built directly into the center of the gear for maximum compaction; the entire assembly pivots around the motor axis so the string always feeds straight toward the magnet carriage.",
+          "Spool-Diameter Regression: Ran a parabolic regression on the string reel to dynamically compensate for the changing effective spool diameter as string winds and unwinds.",
+          "Board Fabrication: Printed the playing surface on a single-material 3D printer using custom G-code and manual filament switches with wood-fiber-infused filament so it can be stained and finished alongside the real wood rim (photo shows pre-finish state).",
+          "Electronics & Hand-Written Firmware: Custom motherboard PCB (Raspberry Pi Zero 2 W, Raspberry Pi Pico, 4× L293D drivers) + 64-sensor magnetic matrix with custom multiplexer; hand-written MicroPython IK using @micropython.native, bit-packed bytearrays, and UART ACK."
         ]
       }
     },
     {
       id: "autonomous-delivery-drone",
-      title: "Autonomous Delivery Drone (<$500)",
-      subtitle: "Project Lead (2-Person Team) · GPS Waypoints & AprilTag Vision",
-      status: "Completed / Active",
+      title: "Autonomous Delivery Drone (<$500 Discovery Project)",
+      subtitle: "Project Lead (with Mark Schroder) · Benedictine College Funded",
+      status: "Completed",
       statusType: "highlight",
       date: "2025 – 2026",
       coverImage: "assets/images/Drone.jpeg",
-      coverAlt: "Custom quadcopter in flight carrying two Red Bull cans with a front-mounted Raspberry Pi Camera",
+      coverAlt: "Custom sub-$500 quadcopter in flight carrying two Red Bull cans with a front-mounted Raspberry Pi Camera",
       gallery: [
         {
           src: "assets/images/Drone.jpeg",
-          caption: "Flight test of the custom quadcopter carrying a dual-can payload with front-mounted Raspberry Pi Camera and telemetry antenna"
+          caption: "Flight test of the custom quadcopter carrying a dual Red Bull can payload with front-mounted Raspberry Pi Camera"
+        },
+        {
+          src: "assets/images/Drone Presentation.jpg",
+          caption: "Discovery Day presentation with teammate Mark Schroder (Faculty Advisor: Prof. Tony Bujana), showing the drone, schematic, and thrust-vs-power plot (2.3 kg max carrying capacity)"
         }
       ],
-      tags: ["Robotics", "Embedded", "Prototyping", "CAD"],
-      filterCategories: ["Robotics", "Embedded", "Prototyping", "CAD"],
+      tags: ["Robotics", "Embedded", "Prototyping", "Software"],
+      filterCategories: ["Robotics", "Embedded", "Prototyping", "Software"],
       problem:
-        "Design, build, and program a fully autonomous short-range delivery quadcopter for under $500 capable of GPS waypoint navigation, computer-vision target identification, and payload delivery.",
+        "Demonstrate that a custom autonomous short-range delivery drone built for under $500 can perform GPS waypoint navigation and vision-guided precision delivery — challenging $20,000+ commercial systems.",
       whatIBuilt:
-        "Led a 2-person team to assemble and tune a custom quadcopter using a companion-computer architecture: a Raspberry Pi Zero 2 W + Pi Camera ('Brain') running Python mission logic and AprilTag detection over UART/MAVLink to a Matek H743-SLIM flight controller running ArduPilot ('Spine'), plus an HC-12 secondary radio and custom payload rig.",
+        "Led a 2-person, college-funded Discovery Project ($485 BOM) using a two-tier architecture: a Matek H743-SLIM flight controller running ArduPilot for GPS waypoint flight, stabilization, and FAA Remote ID, paired with a Raspberry Pi Zero 2 W + Pi Camera companion computer for AprilTag detection over MAVLink and an ESP32 2.4 GHz Wi-Fi MAVLink telemetry link.",
       toolsSkills: [
         "ArduPilot & Matek H743-SLIM",
         "Raspberry Pi Zero 2 W & Pi Camera",
-        "MAVLink over UART & HC-12 RF",
-        "Python & AprilTag computer vision",
-        "Quadcopter integration & PID tuning",
-        "Payload mounting & flight testing"
+        "ESP32 2.4 GHz Wi-Fi MAVLink",
+        "Python & AprilTag vision",
+        "Quadcopter assembly & tuning",
+        "Payload integration & flight testing"
       ],
       resultMetrics:
-        "Built under a $500 budget and flight-tested with live payload (dual Red Bull cans), separating high-level AprilTag/mission logic on the Pi Zero 2 W from real-time GPS/IMU stabilization on ArduPilot.",
+        "Built for $485 total BOM with a measured 2.3 kg max carrying capacity; completed autonomous flight testing and presented at Benedictine College Discovery Day carrying a dual Red Bull can payload.",
       linksMedia: [
         {
           label: "GitHub: drone",
@@ -195,10 +202,10 @@ const PORTFOLIO_DATA = {
       ],
       details: {
         designNotes: [
-          "Project Lead alongside one teammate, driving mechanical assembly, power/FC/ESC integration, companion-computer architecture, and flight testing.",
-          "High-Level Controller ('Brain'): Raspberry Pi Zero 2 W processes Pi Camera feeds for AprilTag target detection, runs mission logic, and sends navigation commands.",
-          "Low-Level Controller ('Spine'): Matek H743-SLIM running ArduPilot handles real-time flight stabilization, motor outputs, GPS, and IMU fusion.",
-          "Communications: UART MAVLink bridge between companion computer and flight controller, backed by an HC-12 radio module for secondary telemetry and emergency manual override."
+          "Funded through Benedictine College's Discovery Project program (James Fisher & Mark Schroder; Faculty Advisor: Professor Tony Bujana) with a $485 total BOM.",
+          "Mission-Critical Flight System: Matek H743-SLIM running ArduPilot handles real-time stabilization, GPS waypoint navigation, FAA Remote ID, and ground-station communication over an ESP32 2.4 GHz Wi-Fi MAVLink telemetry link.",
+          "Precision Delivery System: Raspberry Pi Zero 2 W processes Pi Camera feeds for AprilTag ground markers and sends precision positioning commands to the flight controller via UART MAVLink.",
+          "Measured 2.3 kg max carrying capacity on thrust-vs-power bench tests and flight-tested with a dual Red Bull can payload ('Giving Red Bull Wings')."
         ]
       }
     },
@@ -215,20 +222,23 @@ const PORTFOLIO_DATA = {
         {
           src: "assets/images/Statics Bridge.jpg",
           caption: "Completed 28.6 g basswood Warren truss bridge built from twenty-two 1/8-inch square sticks over a 1:1 painter's-tape jig"
+        },
+        {
+          src: "assets/images/Statics Bridge Drawing.png",
+          caption: "Isometric A4 engineering drawing of the Team A1 Warren truss bridge (drawn by James Fisher)"
         }
       ],
-      tags: ["Structural Design", "CAD", "Prototyping", "Testing", "Failure Analysis"],
-      filterCategories: ["CAD", "Prototyping", "Failure Analysis"],
+      tags: ["CAD", "Prototyping", "Fabrication"],
+      filterCategories: ["CAD", "Prototyping", "Fabrication"],
       problem:
         "Design, build, and test the highest-efficiency basswood bridge meeting strict dimensional constraints and a rolling ping-pong ball clearance check.",
       whatIBuilt:
-        "Constructed a 28.6 g Warren truss bridge from twenty-two 1/8-inch square basswood sticks using Loctite Super Glue and a 1:1 technical drawing jig (sticky-side-up painter's tape). Added leg cross-members after initial plan review to resist torsional failure modes identified in prior-year research.",
+        "Constructed a 28.6 g Warren truss bridge from twenty-two 1/8-inch square basswood sticks using Loctite Super Glue and a 1:1 technical drawing jig (sticky-side-up painter's tape). Added leg cross-members after initial plan review to resist torsional failure modes.",
       toolsSkills: [
         "Statics & truss analysis",
-        "1:1 technical drawing & jig fabrication",
-        "Precision basswood assembly",
-        "Structural load testing",
-        "Post-test failure analysis"
+        "Engineering drawings & 1:1 jigs",
+        "Precision basswood fabrication",
+        "Structural load testing"
       ],
       resultMetrics:
         "1st Place out of 19 teams with a structural efficiency (load/mass) of 1,230.7 (2nd place: 717.9). Held 77.6 lb (35,198.7 g) at 28.6 g bridge mass (2nd lightest overall).",
@@ -248,111 +258,154 @@ const PORTFOLIO_DATA = {
           { metric: "Vertical Reaction Forces", result: "201.8 N / 143.5 N", context: "Resolved statically at support pins" }
         ],
         designNotes: [
-          "Warren truss selected for simplicity and strength-to-weight efficiency.",
-          "Added cross-members in bridge legs after initial plan submission to resist torsional failure modes identified in prior-year research.",
-          "Used Loctite Super Glue for fast curing and minimal glue mass.",
-          "Constructed from 1/8-inch square basswood sticks (22 total 1-ft sticks), Exacto-cut and aligned over a 1:1 technical drawing using sticky-side-up painter's tape as a jig.",
-          "Passed dimensional inspection and ping-pong ball rolling guide-rail test."
-        ],
-        failureAnalysis: [
-          "Roadbed bottom cross-members failed at load application while the main truss structure stayed intact.",
-          "Recommended doubling roadbed cross-members and gluing guide rails at every joint in future iterations."
+          "Warren truss selected for simplicity and strength-to-weight efficiency; added cross-members in bridge legs after initial plan submission to resist torsion.",
+          "Constructed from twenty-two 1/8-inch square basswood sticks using Loctite Super Glue and aligned over a 1:1 drawing with sticky-side-up painter's tape.",
+          "Post-test inspection showed roadbed bottom cross-members failed at load application while the main truss structure remained intact."
         ]
       }
     },
     {
       id: "competitive-robotics",
-      title: "FIRST Tech Challenge Robotics — Team 19168 Captain & Lead Designer",
-      subtitle: "6 Years Competitive Robotics · Coached by Dr. William de Ojeda",
+      title: "FIRST Robotics — 2 Years FLL & 4 Years FTC (Team 19168)",
+      subtitle: "Co-Founder, Team Captain & Lead Designer · Coached by Dr. William de Ojeda",
       status: "98th Percentile Worldwide",
       statusType: "highlight",
-      date: "6 Years (4 HS Seasons)",
+      date: "6 Years Total",
       coverImage: "assets/images/FTC 2024-25 CAD.png",
-      coverAlt: "CAD render of FTC Team 19168 competition robot with vertical linear slide lift, mecanum drive, and extending multi-axis claw",
+      coverAlt: "Onshape CAD render of FTC Team 19168 2024-25 competition robot",
       gallery: [
         {
           src: "assets/images/FTC 2024-25 CAD.png",
-          caption: "2024–25 FTC Team 19168 ('TOTUS 1 TUUS') full robot CAD assembly featuring mecanum drivetrain, vertical linear slides, and multi-axis claw"
+          caption: "2024–25 FTC Team 19168 ('TOTUS 1 TUUS') full Onshape CAD assembly — first season after leading the migration from Inventor to Onshape"
+        },
+        {
+          src: "assets/images/FTC 2024-25 Robot.jpg",
+          caption: "Completed physical 2024–25 Team 19168 competition robot with mecanum drive, vertical linear slides, and 5-servo multi-axis claw"
+        },
+        {
+          src: "assets/images/FTC Team 19168.jpg",
+          caption: "FTC Team 19168 with coach Dr. William de Ojeda at competition"
         }
       ],
-      tags: ["Robotics", "CAD", "Prototyping", "Simulation", "Mechatronics"],
+      tags: ["Robotics", "CAD", "Prototyping", "Simulation"],
       filterCategories: ["Robotics", "CAD", "Prototyping", "Simulation"],
       problem:
-        "Lead mechanical design, simulation, fabrication, and team workflow across four high-school FTC seasons to build competition-winning electro-mechanical robots under strict size and match-cycle limits.",
+        "Co-found and lead a competitive FIRST Tech Challenge robotics team through four high-school seasons, designing reliable, high-scoring electro-mechanical robots under strict size and match constraints.",
       whatIBuilt:
-        "Directed the full mechanical design lifecycle in Autodesk Inventor CAD, FEA, and force-moment analysis; redesigned the intake from a rubber wheel to a 5-servo multi-axis claw; engineered a PID-controlled lift mechanism; and led the team's CAD software migration and training.",
+        "Started with 2 years of FLL (beginning with City Shaper), then co-founded FTC Team 19168 with two friends and the same coach. Directed mechanical design using Autodesk Inventor (first 3 seasons) before leading the team's migration to Onshape in the final season; engineered a 5-servo multi-axis claw intake and a PID-controlled linear-slide lift.",
       toolsSkills: [
-        "Autodesk Inventor & Onshape CAD",
+        "Onshape & Autodesk Inventor CAD",
         "FEA & force-moment analysis",
         "PID feedback control",
         "3D printing & CNC prototyping",
-        "Team leadership & technical portfolios"
+        "Team leadership & CAD training"
       ],
       resultMetrics:
-        "Qualified for the State Championship all 4 high-school seasons, won State-level Rookie of the Year, and scored in the 98th percentile worldwide. Intake redesign cut pickup time from 10s to 6s (+30 est. pts/match); PID lift hit 100% success rate in final season.",
+        "Qualified for the Illinois State Championship all 4 FTC seasons (including Rookie Year), won State Rookie of the Year, and scored in the 98th percentile worldwide. Claw redesign cut pickup time from 10s to 6s (+30 est. pts/match); PID lift achieved 100% success rate.",
       linksMedia: [
         {
-          label: "2025 FTC Engineering Portfolio (PDF)",
+          label: "2025 FTC Portfolio (PDF)",
           url: "assets/docs/Portfolio 2025.pptx.pdf",
           type: "link"
         },
         {
-          label: "2024 FTC Engineering Portfolio (PDF)",
+          label: "2024 FTC Portfolio (PDF)",
           url: "assets/docs/Portfolio 2024 FINAL.pdf",
           type: "link"
         }
       ],
       details: {
         mentorship:
-          "6 years in competitive robotics coached by Dr. William de Ojeda (PhD, Mechanical Engineering), serving as Team Captain & Lead Designer for Team 19168.",
+          "2 years of FIRST LEGO League (starting with City Shaper) followed by 4 years as co-founder, Team Captain, and Lead Designer of FTC Team 19168 ('TOTUS 1 TUUS') under coach Dr. William de Ojeda.",
         designNotes: [
-          "Led high-school FTC team through four consecutive seasons, qualifying for the State Championship every year, winning State-level Rookie of the Year, and scoring in the 98th percentile globally.",
-          "Directed the mechanical design lifecycle using Autodesk Inventor CAD, Finite Element Analysis (FEA), and force-moment calculations.",
-          "Spearheaded an intake redesign from a rubber wheel to a 5-servo multi-axis claw, reducing average pickup time from 10 seconds to 6 seconds and increasing scoring potential by an estimated 30 points per match.",
-          "Achieved a 100% success rate with a PID-controlled lift mechanism in the final season, optimized through cost-benefit and force analysis.",
-          "Led the transition to updated CAD software and trained teammates to improve collaboration."
+          "Qualified for the State Championship every single season of FTC, including Rookie Year (winning State-level Rookie of the Year) and ranking in the 98th percentile worldwide.",
+          "Used Autodesk Inventor for the first three FTC seasons, then spearheaded the migration to Onshape in 2024–25 and trained the team — significantly improving collaboration and iteration speed.",
+          "Redesigned the 2024–25 floor intake from a rubber wheel to a 5-servo multi-axis claw, reducing average pickup time from 10 seconds to 6 seconds (+30 estimated points/match).",
+          "Optimized a PID-controlled vertical linear-slide lift using force-moment and cost-benefit analysis, achieving a 100% success rate in the final season."
+        ]
+      }
+    },
+    {
+      id: "fsae-chassis",
+      title: "Benedictine College FSAE — Chassis Team (2025–26)",
+      subtitle: "Car #108 · 4140 Chromoly Steel Spaceframe",
+      status: "Competed (2025–26)",
+      statusType: "completed",
+      date: "2025 – 2026",
+      coverImage: "assets/images/FSAE Team.webp",
+      coverAlt: "Benedictine College Motorsports FSAE team #108 with the completed race car at competition",
+      gallery: [
+        {
+          src: "assets/images/FSAE Team.webp",
+          caption: "Benedictine College Motorsports (#108) with the completed 2025–26 Formula SAE race car at competition"
+        },
+        {
+          src: "assets/images/FSAE Chassis.jpg",
+          caption: "Welded 4140 chromoly steel tubular spaceframe chassis hanging in the paint booth"
+        }
+      ],
+      tags: ["CAD", "Fabrication", "Prototyping"],
+      filterCategories: ["CAD", "Fabrication", "Prototyping"],
+      problem:
+        "Design and fabricate a rules-compliant 4140 chromoly steel tubular spaceframe chassis for Benedictine College's 2025–26 Formula SAE race car.",
+      whatIBuilt:
+        "Contributed to chassis design to ensure compliance with FSAE structural and safety rules, and performed hands-on tube notching, fixture jigging, and welding fabrication on the 4140 chromoly steel spaceframe.",
+      toolsSkills: [
+        "FSAE rules compliance & chassis design",
+        "4140 chromoly steel fabrication",
+        "Tube notching & jigging",
+        "Structural welding"
+      ],
+      resultMetrics:
+        "Completed and raced Car #108 with the Benedictine College Motorsports team at the 2025–26 Formula SAE competition.",
+      linksMedia: [
+        { label: "Team & chassis photos in Details", type: "note" }
+      ],
+      details: {
+        designNotes: [
+          "Helped design the tubular spaceframe chassis to meet FSAE rules requirements.",
+          "Fabricated the 4140 chromoly steel frame through hands-on tube notching, jigging, and welding."
         ]
       }
     },
     {
       id: "automated-cistern-gauge",
-      title: "Automated Cistern Water Monitoring System",
-      subtitle: "Freelance End-to-End IoT Client Project",
-      status: "Deployed to Client",
+      title: "Automated Cistern Gauge Reader — Freelance IoT Product",
+      subtitle: "End-to-End Client Build Shipped Cross-Country",
+      status: "Shipped & Deployed",
       statusType: "completed",
-      date: "Completed",
+      date: "Freelance",
       coverImage: "assets/images/Cistern Reader Device.png",
       coverAlt: "3D-printed Raspberry Pi cistern gauge camera enclosure",
       gallery: [
         {
           src: "assets/images/Cistern Reader Device.png",
-          caption: "Custom 3D-printed enclosure housing the Raspberry Pi, camera module, and illumination LEDs"
+          caption: "Self-contained 3D-printed enclosure designed for cross-country shipping and customer self-installation"
         },
         {
           src: "assets/images/Cistern Reader Internals.png",
-          caption: "Internal hardware layout with Raspberry Pi, PiCamera2 module, and GPIO-controlled LED lighting"
+          caption: "Internal Raspberry Pi, camera module, and custom illumination layout"
         },
         {
           src: "assets/images/Cistern Reader Example.jpg",
-          caption: "Example automated capture of the analog cistern water level gauge illuminated inside the dark tank"
+          caption: "Example automated gauge capture illuminated inside the dark cistern"
         }
       ],
-      tags: ["Embedded", "Prototyping", "CAD", "Automation"],
-      filterCategories: ["Embedded", "Prototyping", "CAD"],
+      tags: ["Embedded", "Prototyping", "CAD", "Software"],
+      filterCategories: ["Embedded", "Prototyping", "CAD", "Software"],
       problem:
-        "Eliminate manual physical checks of an analog water-level gauge inside a dark cistern by delivering a reliable, remotely monitorable IoT camera and alerting system for a client.",
+        "Automate remote water-level checks for a client's analog cistern gauge with a system rugged and intuitive enough to ship across the country and be installed without on-site support.",
       whatIBuilt:
-        "Managed the full product lifecycle from requirements to installation and support: designed a 3D-printed enclosure housing a Raspberry Pi (Debian 12), PiCamera2, and 2× GPIO-switched LEDs (pins 27 & 22), paired with a Flask web dashboard, cron scheduler, and automated Email/SMS-MMS alerts with offline retry queuing.",
+        "Managed client requirements and budget end-to-end: designed a 3D-printed enclosure with a Raspberry Pi, camera, and custom lighting, built a Flask web interface with scheduling and Email/SMS alerts (plus offline retry), and wrote customer setup and troubleshooting documentation.",
       toolsSkills: [
+        "Client requirements & budget management",
         "Raspberry Pi & PiCamera2",
         "Python & Flask web UI",
         "3D-printed enclosure design",
-        "GPIO LED flash control",
-        "python-crontab & Email/SMS alerts",
-        "Client project management"
+        "Customer setup documentation"
       ],
       resultMetrics:
-        "Delivered and installed end-to-end for a paying client with automated scheduled captures (hourly/daily/weekly/monthly), remote gallery & disk-space monitoring, and resilient emailRetry.py delivery across network drops.",
+        "Built at home, shipped across the country, and deployed remotely by the client using written setup documentation — running scheduled gauge captures and automated email/text alerts.",
       linksMedia: [
         {
           label: "GitHub: Cistern-Reader",
@@ -362,248 +415,142 @@ const PORTFOLIO_DATA = {
       ],
       details: {
         designNotes: [
-          "Owned client requirements gathering, mechanical/electrical design, software development, installation, and post-release support.",
-          "Hardware: Raspberry Pi running Debian 12 (Bookworm), PiCamera2 module, and 2× LEDs on GPIO pins 27 & 22 triggered as a flash inside the dark cistern.",
-          "Web Interface (Flask): Displays capture gallery, checks Pi disk space, edits python-crontab schedules directly from the browser, and updates recipient email/SMS settings.",
-          "Reliability: Includes an emailRetry.py queue/retry daemon so alerts and images are delivered even after intermittent network outages."
+          "Managed client requirements, budget, hardware/software design, and post-delivery support.",
+          "Because the unit was built at home and shipped across the country with no physical access for on-site debugging, prioritized a self-contained enclosure, automatic email retry across network drops, and clear customer setup documentation.",
+          "Flask web UI lets the client view recent gauge photos, check disk space, adjust capture schedules, and manage Email/SMS alerts."
         ]
       }
     },
     {
       id: "engr-1520-sumo-bot",
-      title: "ENGR-1520 Shop & Robotics Lab — 1st Place Sumo Bot",
-      subtitle: "Benedictine College (Spring 2026, Group B4/B14)",
+      title: "ENGR-1520 — 1st Place Autonomous Sumo Bot",
+      subtitle: "Benedictine College Intro to Engineering Design",
       status: "1st Place",
       statusType: "highlight",
       date: "Spring 2026",
       coverImage: "assets/images/First Place Sumo Bot.jpg",
-      coverAlt: "1st place autonomous sumo robot with bent cold-rolled steel wedge plow and 3D-printed servo ultrasonic turret",
+      coverAlt: "1st place autonomous sumo robot with bent cold-rolled steel wedge plow, sticky electrical-tape treads, and 3D-printed ultrasonic turret",
       gallery: [
         {
           src: "assets/images/First Place Sumo Bot.jpg",
-          caption: "1st-place ENGR-1520 sumo robot featuring shop-fabricated cold-rolled steel wedge plow and 3D-printed SG90 ultrasonic scanner turret"
+          caption: "1st-place sumo robot with shop-bent cold-rolled steel wedge, 3D-printed SG90 ultrasonic scanner turret, and custom sticky electrical-tape wheel wrap"
         }
       ],
-      tags: ["Robotics", "Prototyping", "Embedded", "CAD"],
-      filterCategories: ["Robotics", "Prototyping", "Embedded", "CAD"],
+      tags: ["Robotics", "Prototyping", "Embedded", "Fabrication"],
+      filterCategories: ["Robotics", "Prototyping", "Embedded", "Fabrication"],
       problem:
-        "Design, fabricate, and program an autonomous sumo robot capable of detecting and pushing opponents out of the ring while staying inside the boundary line.",
+        "Build and program an autonomous sumo robot that maximizes pushing traction, gets underneath opponents, and stays inside the ring.",
       whatIBuilt:
-        "Fabricated a bent cold-rolled steel wedge plow in the machine/sheet-metal shop to get underneath opponent chassis, designed and 3D-printed a servo-sweeping SG90 ultrasonic sensor turret, and wrote autonomous opponent-tracking and ring-edge avoidance firmware in Arduino/C++.",
+        "Engineered high-grip tires by rolling electrical tape into a sticky tube wound around the wheels (so the motors would stall before the tires ever slipped), shop-bent a cold-rolled steel wedge plow, 3D-printed a servo-sweeping ultrasonic turret, and wrote autonomous Arduino/C++ search and edge-avoidance code.",
       toolsSkills: [
-        "Sheet-metal bending & shop fabrication",
-        "3D-printed sensor mounts",
-        "Arduino / C++ autonomous control",
-        "Ultrasonic & servo scanning",
-        "Rapid prototyping"
+        "Traction & mechanical optimization",
+        "Sheet-metal bending",
+        "3D-printed sensor turret",
+        "Arduino / C++ autonomous control"
       ],
       resultMetrics:
-        "1st Place finish in the ENGR-1520 Shop & Robotics Lab sumo competition.",
+        "1st Place in the ENGR-1520 sumo competition; custom sticky-tape wheel wrap eliminated wheel slip completely (motors stalled before losing grip).",
       linksMedia: [
-        { label: "Photo embedded above", type: "note" }
+        { label: "Photo above", type: "note" }
       ],
       details: {
         designNotes: [
-          "Fabricated the low-clearance bent cold-rolled steel wedge plow in the machine/sheet-metal shop to lift opponent drive wheels on contact.",
-          "Modeled and 3D-printed a custom mounting bracket for an SG90 micro-servo sweeping an ultrasonic rangefinder.",
-          "Implemented autonomous search, opponent lock-on, ramming, and ring-edge avoidance logic on the Parallax/Arduino platform."
+          "Key Advantage — Traction: Rolled electrical tape sticky-side-out into a tube and wrapped it around the rubber wheels, giving enough grip that the drive motors would stall before the wheels slipped.",
+          "Fabricated a low-clearance bent cold-rolled steel wedge plow in the shop to lift opponent wheels.",
+          "3D-printed a custom SG90 servo turret for an ultrasonic rangefinder paired with autonomous opponent tracking and ring-edge avoidance in Arduino/C++."
         ]
       }
     },
     {
-      id: "fsae-chassis",
-      title: "Formula SAE (FSAE) — Tubular Spaceframe Chassis Fabrication",
-      subtitle: "Structural Tube Notching, Jigging & Welding",
-      status: "Fabricated",
+      id: "cleo-communications-internship",
+      title: "Software & Cloud Infrastructure Intern — Cleo Communications",
+      subtitle: "Large-Scale Infrastructure, Cloud & AI-Assisted Engineering",
+      status: "Summer Internship",
       statusType: "completed",
-      date: "[TBD: season/year]",
-      coverImage: "assets/images/FSAE Chassis.jpg",
-      coverAlt: "Painted welded tubular steel Formula SAE spaceframe chassis hanging in paint booth",
-      gallery: [
-        {
-          src: "assets/images/FSAE Chassis.jpg",
-          caption: "Completed welded tubular spaceframe FSAE chassis after coating in the paint booth"
-        }
-      ],
-      tags: ["Prototyping", "Structural Design", "Materials"],
-      filterCategories: ["Prototyping", "Materials"],
+      date: "Summer Internship",
+      tags: ["Software"],
+      filterCategories: ["Software"],
       problem:
-        "Fabricate a dimensionally accurate, triangulated tubular spaceframe chassis meeting Formula SAE structural and rules-compliance geometry.",
+        "Contribute to software engineering workflows and cloud deployment pipelines supporting large-scale enterprise integration infrastructure.",
       whatIBuilt:
-        "Performed hands-on tube notching, fixture jigging, and welding fabrication for the triangulated tubular spaceframe chassis.",
+        "Developed and tested software for large-scale infrastructure using Docker, AWS, Infrastructure as Code (IaC), and CI/CD pipelines, while learning how to apply AI coding workflows effectively to deliver reliable, verified outcomes.",
       toolsSkills: [
-        "Tube notching & fit-up",
-        "Chassis jigging & alignment",
-        "Structural welding",
-        "Metal fabrication"
+        "Docker & AWS cloud infrastructure",
+        "Infrastructure as Code (IaC)",
+        "CI/CD pipelines & Git",
+        "AI-assisted software engineering"
       ],
       resultMetrics:
-        "Completed full welded spaceframe chassis through coating. [TBD: team/year, tubing alloy, or chassis mass if publishing].",
+        "Gained production experience with cloud infrastructure, automated CI/CD pipelines, IaC, and structured AI-assisted coding practices.",
       linksMedia: [
-        { label: "[TBD: additional FSAE specs or CAD if available]", type: "tbd" }
+        { label: "Industry software internship", type: "note" }
       ],
       details: {
         designNotes: [
-          "Hands-on fabrication focused on tube notching, jigging/fixturing, and welding of the triangulated FSAE tubular spaceframe.",
-          "[TBD: add team name, competition year, tubing material/spec, or torsional stiffness test data if desired]."
+          "Worked on programming and tooling for large-scale enterprise infrastructure.",
+          "Built practical fluency in Docker, AWS, Infrastructure as Code (IaC), Git version control, and CI/CD pipelines.",
+          "Learned disciplined workflows for using AI effectively in software development to ensure accurate, tested results."
         ]
-      }
-    },
-    {
-      id: "comet-1-failure-analysis",
-      title: "ENGR-3500 Materials — de Havilland Comet 1 Failure Analysis",
-      subtitle: "Academic Technical Case Study (Dr. LeBoeuf)",
-      status: "Completed Case Study",
-      statusType: "completed",
-      date: "Nov 2026",
-      tags: ["Materials", "Failure Analysis", "Technical Writing"],
-      filterCategories: ["Materials", "Failure Analysis"],
-      problem:
-        "Investigate the root metallurgical, structural, and testing causes behind the 1954 de Havilland Comet 1 (G-ALYP / G-ALYY) explosive decompression accidents.",
-      whatIBuilt:
-        "Authored a structured failure-analysis case study examining thin aluminum alloy fuselage construction (D.T.D. 546 & 746), cyclic pressurization fatigue cracking at countersunk bolt holes near top ADF windows, fracture toughness limits, and the impact of prior 2x proof-pressure testing.",
-      toolsSkills: [
-        "Materials science",
-        "Fatigue & fracture toughness analysis",
-        "Failure mode investigation",
-        "Technical writing"
-      ],
-      resultMetrics:
-        "Documented how prior 2x proof-pressure plastic deformation altered fatigue life (failure at ~900 cycles vs. 3,000 tested) and traced the resulting industry shift toward fail-safe aircraft design.",
-      linksMedia: [
-        {
-          label: "Comet 1 Failure Analysis Report (PDF)",
-          url: "assets/docs/de Havilland Comet (1).pdf",
-          type: "link"
-        }
-      ],
-      details: {
-        technicalCoverage: [
-          "Thin aluminum alloy fuselage construction (D.T.D. 546 & 746).",
-          "Cyclic pressurization fatigue cracking at countersunk bolt holes near top ADF windows.",
-          "Fracture toughness limitations and crack propagation behavior.",
-          "Effect of prior 2x proof-pressure test plastic deformation (failure at ~900 cycles vs. 3,000 tested).",
-          "Industry shift toward fail-safe aircraft design."
-        ]
-      }
-    },
-    {
-      id: "autonomous-ai-hardware-design",
-      title: "Autonomous AI Hardware Design System",
-      subtitle: "Concept / Planned Architecture Roadmap",
-      status: "Concept / Roadmap",
-      statusType: "concept",
-      date: "Planned Architecture",
-      tags: ["Embedded", "Automation", "PCB/KiCad", "CAD/FreeCAD", "Software"],
-      filterCategories: ["Embedded", "CAD"],
-      problem:
-        "Bridge natural-language hardware requirements to manufacturing-ready PCB files (Gerbers/BOM) and matched 3D-printable enclosures (STEP/STL) through an automated, DRC-validated toolchain.",
-      whatIBuilt:
-        "Defined a 5-phase multi-agent architecture (planned roadmap, not yet deployed) connecting Python SKiDL schematic capture, LCSC/easyeda2kicad sourcing, KiCad pcbnew + Freerouting/Quilter layout, KiCad CLI STEP handoff, and FreeCAD parametric enclosure macros.",
-      toolsSkills: [
-        "Python SKiDL",
-        "KiCad pcbnew & CLI",
-        "LCSC / easyeda2kicad",
-        "Freerouting / Quilter",
-        "FreeCAD Python macros"
-      ],
-      resultMetrics:
-        "Planned 5-phase electro-mechanical pipeline with headless DRC validation and automated PCB-to-enclosure collision checking. [TBD: prototype status / GitHub repo link].",
-      linksMedia: [
-        { label: "[TBD: GitHub repo link or prototype status]", type: "tbd" },
-        { label: "[TBD: architecture diagram SVG/PNG]", type: "tbd" }
-      ],
-      details: {
-        disclaimer:
-          "Status Note: This entry documents a planned multi-agent architecture and toolchain roadmap rather than a completed hardware release.",
-        roadmapTable: [
-          {
-            phase: "Phase 1",
-            stage: "Schematic Capture",
-            output: "Python SKiDL code generation → KiCad netlist (.net)"
-          },
-          {
-            phase: "Phase 2",
-            stage: "Sourcing & Libraries",
-            output: "LCSC API query → easyeda2kicad → local footprint and 3D STEP caching"
-          },
-          {
-            phase: "Phase 3",
-            stage: "PCB Layout & Routing",
-            output:
-              "KiCad pcbnew Python API placement → .dsn export to Freerouting/Quilter → headless DRC validation loop"
-          },
-          {
-            phase: "Phase 4",
-            stage: "Electro-Mechanical Handoff",
-            output:
-              "KiCad CLI STEP export + JSON Mechanical Constraints Manifest with port/mounting hole coordinates"
-          },
-          {
-            phase: "Phase 5",
-            stage: "Parametric Enclosure",
-            output:
-              "FreeCAD Python macros importing PCB STEP for collision checking, generating standoffs and I/O cutouts, exporting STL/STEP"
-          }
-        ],
-        mediaPlaceholder:
-          "[TBD: Add architecture pipeline SVG/PNG diagram and link prototype repository once public]"
       }
     }
   ],
 
-  courseworkLabs: [
-    {
-      course: "PHYS 2111",
-      title: "Wheatstone Bridge Lab",
-      term: "Feb 2026",
-      summary:
-        "Precision resistance measurement and uncertainty analysis comparing Wheatstone bridge measurements against DMM readings. [TBD: key numerical error/uncertainty results if desired]."
-    },
-    {
-      course: "ENGR-3500",
-      title: "FE-Style Materials Exam Benchmark",
-      term: "Fall 2026",
-      summary:
-        "Scored 18/20 (90%) on an NCEES FE-style Materials quiz at an average pace of 1.3 minutes/question as part of ongoing FE Exam preparation."
-    }
-  ],
+  coursework: {
+    completed: [
+      { code: "MATH 2300", title: "Calculus III", grade: "A" },
+      { code: "MATH 3100", title: "Differential Equations", grade: "A" },
+      { code: "PHYS 2100 / 2110", title: "Classical Physics I & II", grade: "A / A" },
+      { code: "ENGR 1500", title: "Technical Drawing", grade: "A-" },
+      { code: "ENGR 1520", title: "Intro to Engineering Design", grade: "A" },
+      { code: "ENGR 2000", title: "Computer Applications in Engineering", grade: "A" },
+      { code: "MENG 3180", title: "Manufacturing Processes Lab I", grade: "A" },
+      { code: "ENGR 3500", title: "Materials Science", grade: "A-" },
+      { code: "ENGR 2300", title: "Statics", grade: "B" },
+      { code: "ENGR 3150", title: "Engineering Statistics", grade: "B-" }
+    ],
+    inProgress: [
+      { code: "ENGR 2310", title: "Dynamics", term: "Spring 2027" },
+      { code: "ENGR 2320", title: "Mechanics of Materials", term: "Spring 2027" },
+      { code: "ENGR 3250", title: "Thermodynamics", term: "Spring 2027" },
+      { code: "ENGR 3170", title: "Engineering Economy", term: "Spring 2027" }
+    ]
+  },
 
   skillsMatrix: [
     {
       category: "CAD & Mechanical Fabrication",
       items: [
         "Onshape, Autodesk Inventor & FreeCAD",
-        "CNC machining (custom aluminum brackets & sensor housings)",
-        "3D printing, sheet-metal bending, welding & woodworking",
-        "Industrial enclosure design, FSAE tube notching/jigging & 1:1 truss jigs"
+        "CNC machining, 4140 chromoly welding & sheet-metal bending",
+        "3D printing (multi-material custom G-code) & woodworking",
+        "Test bench frames, custom gear/worm-drive mechanisms & jigs"
       ]
     },
     {
       category: "Analysis & Simulation",
       items: [
         "Finite Element Analysis (FEA) & force-moment analysis",
-        "MATLAB / Simulink dynamic flow-rate & pressure modeling",
-        "Closed-loop simulation vs. experimental rig validation",
-        "Statics, structural efficiency & measurement uncertainty analysis"
+        "MATLAB / Simulink dynamic flow-rate modeling",
+        "Experimental data correlation & parabolic regression",
+        "Statics, structural efficiency & truss analysis"
       ]
     },
     {
-      category: "Embedded, Robotics & Software",
+      category: "Embedded & Robotics",
       items: [
-        "Custom PCB design & manufacturing (multiplexers, motherboards)",
-        "Raspberry Pi Pico (MicroPython), Pi Zero 2 W, Arduino & ArduPilot/MAVLink",
-        "PID feedback control, AprilTag computer vision & sensor instrumentation",
-        "Python, Flask, Android app development, Git, Docker & AWS"
+        "Custom PCB design & soldering (motherboards, sensor matrices)",
+        "Raspberry Pi Pico (MicroPython), Pi Zero 2 W, ESP32 & Arduino",
+        "ArduPilot, MAVLink, PID feedback control & AprilTag vision",
+        "Control panel wiring & sensor integration"
       ]
     },
     {
-      category: "Materials, Testing & Leadership",
+      category: "Software, Cloud & Leadership",
       items: [
-        "Full-scale structural failure testing & fatigue/fracture analysis",
-        "Aviation fuel flow meter accuracy testing & calibration",
-        "FTC Robotics Team Captain & Lead Designer (6 years; 98th percentile globally)",
-        "Client project management, technical papers & engineering portfolios"
+        "Python, Flask, C++, Git & AI-assisted engineering workflows",
+        "Docker, AWS, Infrastructure as Code (IaC) & CI/CD pipelines",
+        "FTC Team 19168 Co-Founder, Captain & Lead Designer",
+        "Client requirements, budgeting & technical documentation"
       ]
     }
   ]

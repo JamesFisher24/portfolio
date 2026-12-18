@@ -21,7 +21,6 @@ const PORTFOLIO_DATA = {
   filterTags: [
     "All",
     "CAD",
-    "Prototyping",
     "Robotics",
     "Embedded",
     "Fabrication",
@@ -96,31 +95,32 @@ const PORTFOLIO_DATA = {
     {
       id: "cleo-communications-internship",
       title: "Software & Cloud Infrastructure Intern — Cleo Communications",
-      subtitle: "Enterprise Infrastructure, Cloud & AI-Assisted Engineering",
+      subtitle: "Remote · Backend & Frontend Diagnostics Tools, Cloud Infrastructure",
       status: "Industry Internship",
       statusType: "completed",
-      date: "Summer Internship",
+      date: "Summer 2026",
       summary:
-        "Built and tested software for large-scale enterprise infrastructure using Docker, AWS, Infrastructure as Code (IaC), and CI/CD pipelines while applying disciplined AI-assisted coding workflows.",
+        "Built and maintained backend and frontend diagnostics tools for large-scale enterprise infrastructure using Docker, AWS, Infrastructure as Code (IaC), CI/CD pipelines, and AI-assisted engineering workflows.",
       highlightMetric:
-        "Hands-on production workflow across Docker, AWS, IaC, automated CI/CD pipelines, and verified AI-assisted engineering.",
+        "Summer 2026 (Remote) · Shipped backend & frontend diagnostics tooling across Docker, AWS, IaC, and CI/CD pipelines.",
       tags: ["Software"],
       problem:
-        "Contribute to software engineering workflows and cloud deployment pipelines supporting large-scale enterprise integration infrastructure.",
+        "Build and support internal backend and frontend diagnostics tools and cloud workflows for large-scale enterprise integration infrastructure.",
       whatIBuilt:
-        "Developed and tested software for large-scale infrastructure using Docker, AWS, Infrastructure as Code (IaC), and CI/CD pipelines, while learning how to apply AI coding workflows effectively to deliver reliable, verified outcomes.",
+        "Developed backend and frontend diagnostics tools while working across Docker, AWS, Infrastructure as Code (IaC), Git, and CI/CD pipelines, applying disciplined AI-assisted coding workflows to verify outcomes.",
       toolsSkills: [
+        "Backend & frontend diagnostics",
         "Docker & AWS",
         "Infrastructure as Code (IaC)",
         "CI/CD pipelines & Git",
         "AI-assisted engineering"
       ],
       resultMetrics:
-        "Gained production experience with cloud infrastructure, automated CI/CD pipelines, IaC, and structured AI-assisted coding practices.",
+        "Delivered backend and frontend diagnostics tooling in a remote production environment using Docker, AWS, IaC, and automated CI/CD pipelines.",
       linksMedia: [],
       details: {
         designNotes: [
-          "Worked on programming and tooling for large-scale enterprise infrastructure.",
+          "Worked remotely during Summer 2026 focused primarily on backend and frontend diagnostics tools supporting large-scale enterprise infrastructure.",
           "Built practical fluency in Docker, AWS, Infrastructure as Code (IaC), Git version control, and CI/CD pipelines.",
           "Learned disciplined workflows for using AI effectively in software development to ensure accurate, tested results."
         ]
@@ -447,9 +447,9 @@ const PORTFOLIO_DATA = {
       status: "Shipped & Deployed",
       statusType: "completed",
       date: "Freelance",
-      coverImage: "assets/images/Cistern Reader Device.png",
-      coverFit: "contain",
-      coverAlt: "3D-printed Raspberry Pi cistern gauge camera enclosure",
+      coverImage: "assets/images/Cistern Reader Cover.jpg",
+      coverFit: "cover",
+      coverAlt: "Side-by-side exterior and internal views of the 3D-printed Raspberry Pi cistern gauge camera enclosure",
       gallery: [
         {
           src: "assets/images/Cistern Reader Device.png",

@@ -862,6 +862,7 @@ a:hover {
   width: min(820px, calc(100vw - 32px));
   max-height: calc(100vh - 48px);
   padding: 0;
+  overflow: hidden;
   border: 1px solid var(--border-strong);
   border-radius: var(--radius-md);
   background: var(--surface);
@@ -877,7 +878,7 @@ a:hover {
 .modal-shell {
   display: flex;
   flex-direction: column;
-  max-height: calc(100vh - 48px);
+  max-height: calc(100vh - 50px);
 }
 
 .modal-header {
@@ -1037,6 +1038,15 @@ a:hover {
 
 .modal-gallery.is-single {
   grid-template-columns: 1fr;
+}
+
+.modal-gallery.is-odd .modal-figure:first-child {
+  grid-column: 1 / -1;
+}
+
+.modal-gallery.is-odd .modal-figure:first-child img {
+  height: auto;
+  max-height: 360px;
 }
 
 .modal-figure {

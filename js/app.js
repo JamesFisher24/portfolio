@@ -427,11 +427,18 @@
         })
         .join("");
 
+      const galleryClass =
+        entry.gallery.length === 1
+          ? "modal-gallery is-single"
+          : entry.gallery.length % 2 === 1
+            ? "modal-gallery is-odd"
+            : "modal-gallery";
+
       sections.push(
         '<div class="modal-section">' +
           "<h3>Photos &amp; CAD Visuals (Click any image for full size)</h3>" +
-          '<div class="modal-gallery' +
-          (entry.gallery.length === 1 ? " is-single" : "") +
+          '<div class="' +
+          galleryClass +
           '">' +
           galleryHtml +
           "</div>" +

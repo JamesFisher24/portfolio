@@ -36,21 +36,17 @@ const PORTFOLIO_DATA = {
       status: "Industry Internship",
       statusType: "completed",
       date: "Summer 2024",
-      coverImage: "assets/images/WMI Test Bench Work.jpg",
+      coverImage: "assets/images/WMI CAD vs Build.jpg",
       coverFit: "cover",
-      coverAlt: "James Fisher wiring and testing the U.S. Army generator engine test bench control panel at WM International Engineering",
+      coverAlt: "Side-by-side comparison of the CAD assembly and fabricated U.S. Army generator engine test bench at WM International Engineering",
       gallery: [
-        {
-          src: "assets/images/WMI Engine Test Bench.jpg",
-          caption: "Fabricated engine test bench frame, engine mounting, and control panel built for a U.S. Army generator project"
-        },
         {
           src: "assets/images/WMI Engine Test Bench CAD.jpg",
           caption: "CAD assembly of the aluminum-extrusion test bench frame, engine mount, and front control panel"
         },
         {
-          src: "assets/images/WMI Test Bench Work.jpg",
-          caption: "Wiring and testing the generator control panel on the bench at WM International Engineering"
+          src: "assets/images/WMI Engine Test Bench.jpg",
+          caption: "Fabricated engine test bench frame, engine mounting, and control panel built for a U.S. Army generator project"
         }
       ],
       summary:
@@ -72,7 +68,7 @@ const PORTFOLIO_DATA = {
       resultMetrics:
         "Delivered the working U.S. Army engine-generator test bench and contributed the MATLAB DME fuel-injector simulations to a co-authored alternative fuels research paper.",
       linksMedia: [
-        { label: "3 build & CAD photos in Details", type: "note" }
+        { label: "CAD & build photos in Details", type: "note" }
       ],
       details: {
         mentorship:
@@ -325,21 +321,33 @@ const PORTFOLIO_DATA = {
       status: "98th Percentile Worldwide",
       statusType: "highlight",
       date: "6 Years Total",
-      coverImage: "assets/images/FTC 2024-25 Robot.jpg",
+      coverImage: "assets/images/FTC 4-Season Showcase.jpg",
       coverFit: "cover",
-      coverAlt: "Completed physical 2024-25 FTC Team 19168 competition robot with vertical linear slides and 5-servo multi-axis claw",
+      coverAlt: "4-season evolution of FTC Team 19168 robots from 2021-22 Freight Frenzy through 2024-25 Into the Deep",
       gallery: [
         {
-          src: "assets/images/FTC 2024-25 Robot.jpg",
-          caption: "Completed physical 2024–25 Team 19168 competition robot with mecanum drive, vertical linear slides, and 5-servo multi-axis claw"
+          src: "assets/images/FTC 2024-25 CAD.png",
+          caption: "2024–25 Into the Deep — Onshape CAD assembly (first season after leading the migration from Inventor to Onshape)"
         },
         {
-          src: "assets/images/FTC 2024-25 CAD.png",
-          caption: "2024–25 FTC Team 19168 ('TOTUS 1 TUUS') full Onshape CAD assembly — first season after leading the migration from Inventor to Onshape"
+          src: "assets/images/FTC 2024-25 Field.jpg",
+          caption: "2024–25 Into the Deep — Competition robot on the field with vertical linear slides and 5-servo multi-axis claw"
+        },
+        {
+          src: "assets/images/FTC 2023-24 CenterStage CAD.jpg",
+          caption: "2023–24 CenterStage — Studio Autodesk Inventor CAD render of Team 19168's robot"
+        },
+        {
+          src: "assets/images/FTC 2022-23 PowerPlay.jpg",
+          caption: "2022–23 PowerPlay — State-qualifying robot on the field with vertical slide and custom alignment vee/claw"
+        },
+        {
+          src: "assets/images/FTC 2021-22 Freight Frenzy.jpg",
+          caption: "2021–22 Freight Frenzy — Rookie Year State-qualifying robot (State Rookie of the Year)"
         },
         {
           src: "assets/images/FTC Team 19168.jpg",
-          caption: "FTC Team 19168 with coach Dr. William de Ojeda at competition"
+          caption: "FTC Team 19168 ('TOTUS 1 TUUS') with coach Dr. William de Ojeda at competition"
         }
       ],
       summary:

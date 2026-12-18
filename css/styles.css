@@ -356,6 +356,49 @@ a:hover {
   color: var(--ink-subtle);
 }
 
+/* Experience Stack */
+.experience-stack {
+  display: grid;
+  gap: 20px;
+}
+
+.experience-card {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 24px;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.experience-card:hover {
+  border-color: var(--border-strong);
+  box-shadow: 0 8px 24px rgba(24, 24, 27, 0.04);
+}
+
+.experience-card.has-media {
+  grid-template-columns: minmax(260px, 380px) 1fr;
+  align-items: center;
+}
+
+.experience-card.no-media {
+  grid-template-columns: minmax(220px, 300px) 1fr;
+  align-items: start;
+}
+
+.experience-card .card-media-btn {
+  margin: 0;
+  aspect-ratio: 16 / 10;
+}
+
+.experience-body {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
 /* Project Cards Grid */
 .projects-grid {
   display: grid;
@@ -369,7 +412,7 @@ a:hover {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
-  padding: 26px;
+  padding: 24px;
   transition: border-color 0.15s ease, box-shadow 0.15s ease;
 }
 
@@ -378,17 +421,37 @@ a:hover {
   box-shadow: 0 8px 24px rgba(24, 24, 27, 0.04);
 }
 
+.project-card.is-featured {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: minmax(320px, 1.15fr) 1fr;
+  gap: 28px;
+  align-items: center;
+  padding: 28px;
+}
+
+.project-card.is-featured .card-media-btn {
+  margin: 0;
+  aspect-ratio: 16 / 10;
+}
+
+.card-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
 .card-media-btn {
   position: relative;
   display: block;
   width: 100%;
-  aspect-ratio: 16 / 9;
+  aspect-ratio: 16 / 10;
   margin: 0 0 16px;
   padding: 0;
   border: 1px solid var(--border);
   border-radius: var(--radius-sm);
   overflow: hidden;
-  background: var(--bg);
+  background: #ffffff;
   cursor: pointer;
 }
 
@@ -400,6 +463,12 @@ a:hover {
   transition: transform 0.25s ease;
 }
 
+.card-media-img.fit-contain {
+  object-fit: contain;
+  padding: 8px;
+  background: #ffffff;
+}
+
 .card-media-btn:hover .card-media-img {
   transform: scale(1.02);
 }
@@ -408,12 +477,33 @@ a:hover {
   position: absolute;
   right: 10px;
   bottom: 10px;
-  padding: 3px 8px;
+  padding: 3px 9px;
   border-radius: 999px;
   background: rgba(24, 24, 27, 0.78);
   color: #fff;
   font-family: var(--font-mono);
   font-size: 0.7rem;
+}
+
+.card-summary {
+  margin: 0 0 12px;
+  font-size: 0.93rem;
+  color: var(--ink-muted);
+}
+
+.card-highlight {
+  margin: 0 0 14px;
+  padding: 9px 12px;
+  border-left: 3px solid var(--accent);
+  background: var(--bg);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  font-size: 0.86rem;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.card-chips-wrap {
+  margin: 0 0 16px;
 }
 
 .note-pill {
@@ -960,15 +1050,18 @@ a:hover {
 .modal-figure img {
   display: block;
   width: 100%;
-  height: 220px;
-  object-fit: cover;
+  height: 250px;
+  object-fit: contain;
+  background: #ffffff;
+  padding: 6px;
 }
 
 .modal-gallery.is-single .modal-figure img {
   height: auto;
-  max-height: 420px;
+  max-height: 440px;
   object-fit: contain;
-  background: var(--bg);
+  background: #ffffff;
+  padding: 6px;
 }
 
 .modal-figure figcaption {
@@ -1152,7 +1245,10 @@ a:hover {
   .coursework-grid,
   .about-layout,
   .sheet-two-col,
-  .modal-gallery {
+  .modal-gallery,
+  .experience-card.has-media,
+  .experience-card.no-media,
+  .project-card.is-featured {
     grid-template-columns: 1fr;
   }
 

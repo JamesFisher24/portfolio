@@ -6,6 +6,7 @@
   };
 
   const els = {
+    experienceList: document.getElementById("experience-list"),
     filterButtons: document.getElementById("filter-buttons"),
     projectCount: document.getElementById("project-count"),
     projectsGrid: document.getElementById("projects-grid"),
@@ -19,6 +20,10 @@
     modalClose: document.getElementById("modal-close")
   };
 
+  function allEntries() {
+    return (PORTFOLIO_DATA.experience || []).concat(PORTFOLIO_DATA.projects || []);
+  }
+
   function escapeHtml(str) {
     return String(str)
       .replace(/&/g, "&amp;")
@@ -26,13 +31,6 @@
       .replace(/>/g, "&gt;")
       .replace(/"/g, "&quot;")
       .replace(/'/g, "&#39;");
-  }
-
-  function formatTbd(text) {
-    const safe = escapeHtml(text);
-    return safe.replace(/\[TBD:[^\]]+\]/g, function (match) {
-      return '<span class="tbd-inline">' + match + "</span>";
-    });
   }
 
   function statusClass(statusType) {
@@ -46,6 +44,146 @@
       default:
         return "status-badge status-completed";
     }
+  }
+
+  function renderLinks(linksMedia, onlyRealLinks) {
+    return (linksMedia || [])
+      .filter(function (item) {
+        return !onlyRealLinks || (item.type === "link" && item.url);
+      })
+      .map(function (item) {
+        if (item.type === "link" && item.url) {
+          return (
+            '<a href="' +
+            escapeHtml(encodeURI(item.url)) +
+            '" target="_blank" rel="noopener noreferrer">' +
+            escapeHtml(item.label) +
+            " &rarr;</a>"
+          );
+        }
+        if (item.type === "note") {
+          return '<span class="note-pill">' + escapeHtml(item.label) + "</span>";
+        }
+        return "";
+      })
+      .join("");
+  }
+
+  function renderCover(entry) {
+    if (!entry.coverImage) return "";
+    const fitClass = entry.coverFit === "contain" ? " fit-contain" : "";
+    const badge =
+      entry.gallery && entry.gallery.length > 1
+        ? '<span class="card-media-badge">' + entry.gallery.length + " photos</span>"
+        : "";
+    return (
+      '<button type="button" class="card-media-btn" data-open-project="' +
+      escapeHtml(entry.id) +
+      '" aria-label="View full details and photos for ' +
+      escapeHtml(entry.title) +
+      '">' +
+      '<img class="card-media-img' +
+      fitClass +
+      '" src="' +
+      escapeHtml(encodeURI(entry.coverImage)) +
+      '" alt="' +
+      escapeHtml(entry.coverAlt || entry.title) +
+      '" loading="lazy" />' +
+      badge +
+      "</button>"
+    );
+  }
+
+  function renderExperience() {
+    if (!els.experienceList || !PORTFOLIO_DATA.experience) return;
+
+    els.experienceList.innerHTML = PORTFOLIO_DATA.experience
+      .map(function (item) {
+        const hasMedia = Boolean(item.coverImage);
+        const chipsHtml = (item.toolsSkills || [])
+          .slice(0, 5)
+          .map(function (skill) {
+            return '<span class="skill-chip">' + escapeHtml(skill) + "</span>";
+          })
+          .join("");
+
+        const headerBlock =
+          '<div class="card-top">' +
+          '<span class="' +
+          statusClass(item.statusType) +
+          '">' +
+          escapeHtml(item.status) +
+          "</span>" +
+          '<span class="card-date">' +
+          escapeHtml(item.date) +
+          "</span>" +
+          "</div>" +
+          '<h3 class="card-title">' +
+          escapeHtml(item.title) +
+          "</h3>" +
+          '<p class="card-subtitle" style="margin-bottom:0;">' +
+          escapeHtml(item.subtitle) +
+          "</p>";
+
+        if (hasMedia) {
+          return (
+            '<article class="experience-card has-media" data-project-id="' +
+            escapeHtml(item.id) +
+            '">' +
+            renderCover(item) +
+            '<div class="experience-body">' +
+            "<div>" +
+            headerBlock +
+            "</div>" +
+            '<p class="card-summary" style="margin-bottom:0;">' +
+            escapeHtml(item.summary) +
+            "</p>" +
+            '<p class="card-highlight" style="margin-bottom:0;">' +
+            escapeHtml(item.highlightMetric) +
+            "</p>" +
+            '<div class="skill-chips">' +
+            chipsHtml +
+            "</div>" +
+            '<div class="card-footer">' +
+            '<div class="card-links">' +
+            renderLinks(item.linksMedia, false) +
+            "</div>" +
+            '<button type="button" class="card-detail-btn" data-open-project="' +
+            escapeHtml(item.id) +
+            '">Full Details &rarr;</button>' +
+            "</div>" +
+            "</div>" +
+            "</article>"
+          );
+        }
+
+        return (
+          '<article class="experience-card no-media" data-project-id="' +
+          escapeHtml(item.id) +
+          '">' +
+          "<div>" +
+          headerBlock +
+          "</div>" +
+          '<div class="experience-body">' +
+          '<p class="card-summary" style="margin-bottom:0;">' +
+          escapeHtml(item.summary) +
+          "</p>" +
+          '<p class="card-highlight" style="margin-bottom:0;">' +
+          escapeHtml(item.highlightMetric) +
+          "</p>" +
+          '<div class="card-footer">' +
+          '<div class="skill-chips">' +
+          chipsHtml +
+          "</div>" +
+          '<button type="button" class="card-detail-btn" data-open-project="' +
+          escapeHtml(item.id) +
+          '">Full Details &rarr;</button>' +
+          "</div>" +
+          "</div>" +
+          "</article>"
+        );
+      })
+      .join("");
   }
 
   function renderFilters() {
@@ -81,26 +219,6 @@
     });
   }
 
-  function renderLinks(linksMedia) {
-    return linksMedia
-      .map(function (item) {
-        if (item.type === "link" && item.url) {
-          return (
-            '<a href="' +
-            escapeHtml(encodeURI(item.url)) +
-            '" target="_blank" rel="noopener noreferrer">' +
-            escapeHtml(item.label) +
-            " &rarr;</a>"
-          );
-        }
-        if (item.type === "note") {
-          return '<span class="note-pill">' + escapeHtml(item.label) + "</span>";
-        }
-        return '<span class="tbd-pill">' + escapeHtml(item.label) + "</span>";
-      })
-      .join("");
-  }
-
   function renderProjects() {
     if (!els.projectsGrid) return;
 
@@ -113,47 +231,29 @@
         filtered.length +
         " of " +
         total +
-        (state.activeTag === "All" ? " entries" : " entries for " + state.activeTag);
+        (state.activeTag === "All" ? " projects" : " projects for " + state.activeTag);
     }
 
     els.projectsGrid.innerHTML = filtered
       .map(function (project) {
-        const skillsHtml = project.toolsSkills
+        const isSpotlight = Boolean(project.featured && state.activeTag === "All");
+        const chipsHtml = (project.toolsSkills || [])
+          .slice(0, isSpotlight ? 5 : 4)
           .map(function (skill) {
-            return '<span class="skill-chip">' + formatTbd(skill) + "</span>";
+            return '<span class="skill-chip">' + escapeHtml(skill) + "</span>";
           })
           .join("");
 
-        const tagsHtml = project.tags
-          .map(function (tag) {
-            return '<span class="tag-mini">' + escapeHtml(tag) + "</span>";
-          })
-          .join("");
-
-        const coverHtml = project.coverImage
-          ? '<button type="button" class="card-media-btn" data-open-project="' +
-            escapeHtml(project.id) +
-            '" aria-label="View full details and photos for ' +
-            escapeHtml(project.title) +
-            '">' +
-            '<img class="card-media-img" src="' +
-            escapeHtml(encodeURI(project.coverImage)) +
-            '" alt="' +
-            escapeHtml(project.coverAlt || project.title) +
-            '" loading="lazy" />' +
-            (project.gallery && project.gallery.length > 1
-              ? '<span class="card-media-badge">' +
-                project.gallery.length +
-                " photos</span>"
-              : "") +
-            "</button>"
-          : "";
+        const realLinks = renderLinks(project.linksMedia, true);
 
         return (
-          '<article class="project-card" data-project-id="' +
+          '<article class="project-card' +
+          (isSpotlight ? " is-featured" : "") +
+          '" data-project-id="' +
           escapeHtml(project.id) +
           '">' +
-          coverHtml +
+          renderCover(project) +
+          '<div class="card-content">' +
           '<div class="card-top">' +
           '<span class="' +
           statusClass(project.statusType) +
@@ -161,7 +261,7 @@
           escapeHtml(project.status) +
           "</span>" +
           '<span class="card-date">' +
-          formatTbd(project.date) +
+          escapeHtml(project.date) +
           "</span>" +
           "</div>" +
           '<h3 class="card-title">' +
@@ -170,45 +270,23 @@
           '<p class="card-subtitle">' +
           escapeHtml(project.subtitle) +
           "</p>" +
-          '<div class="card-schema">' +
-          '<div class="schema-row">' +
-          '<span class="schema-label">Problem</span>' +
-          '<div class="schema-value">' +
-          formatTbd(project.problem) +
-          "</div>" +
-          "</div>" +
-          '<div class="schema-row">' +
-          '<span class="schema-label">What I Built</span>' +
-          '<div class="schema-value">' +
-          formatTbd(project.whatIBuilt) +
-          "</div>" +
-          "</div>" +
-          '<div class="schema-row">' +
-          '<span class="schema-label">Tools / Skills</span>' +
-          '<div class="schema-value"><div class="skill-chips">' +
-          skillsHtml +
+          '<p class="card-summary">' +
+          escapeHtml(project.summary) +
+          "</p>" +
+          '<p class="card-highlight">' +
+          escapeHtml(project.highlightMetric) +
+          "</p>" +
+          '<div class="card-chips-wrap"><div class="skill-chips">' +
+          chipsHtml +
           "</div></div>" +
-          "</div>" +
-          '<div class="schema-row">' +
-          '<span class="schema-label">Result / Metrics</span>' +
-          '<div class="schema-value">' +
-          formatTbd(project.resultMetrics) +
-          "</div>" +
-          "</div>" +
-          '<div class="schema-row">' +
-          '<span class="schema-label">Links / Media</span>' +
-          '<div class="schema-value"><div class="card-links">' +
-          renderLinks(project.linksMedia) +
-          "</div></div>" +
-          "</div>" +
-          "</div>" +
           '<div class="card-footer">' +
-          '<div class="tag-row">' +
-          tagsHtml +
+          '<div class="card-links">' +
+          (realLinks || renderLinks(project.linksMedia, false)) +
           "</div>" +
           '<button type="button" class="card-detail-btn" data-open-project="' +
           escapeHtml(project.id) +
           '">Full Details &rarr;</button>' +
+          "</div>" +
           "</div>" +
           "</article>"
         );
@@ -229,9 +307,6 @@
           "<td>" +
           escapeHtml(c.title) +
           "</td>" +
-          "<td><strong>" +
-          escapeHtml(c.grade) +
-          "</strong></td>" +
           "</tr>"
         );
       })
@@ -259,11 +334,11 @@
       '<article class="coursework-card">' +
       '<div class="coursework-head">' +
       '<span class="coursework-code">Completed (Through Fall 2026)</span>' +
-      '<span class="coursework-term">3.69 GPA &middot; Dean\'s List (3/3)</span>' +
+      '<span class="coursework-term">3.7 GPA &middot; Dean\'s List (3/3)</span>' +
       "</div>" +
       "<h3>Core Math, Physics &amp; Mechanical Engineering</h3>" +
       '<table class="data-table">' +
-      "<thead><tr><th>Course</th><th>Title</th><th>Grade</th></tr></thead>" +
+      "<thead><tr><th>Course</th><th>Title</th></tr></thead>" +
       "<tbody>" +
       completedRows +
       "</tbody></table>" +
@@ -289,7 +364,7 @@
       .map(function (group) {
         const itemsHtml = group.items
           .map(function (item) {
-            return "<li>" + formatTbd(item) + "</li>";
+            return "<li>" + escapeHtml(item) + "</li>";
           })
           .join("");
         return (
@@ -306,40 +381,38 @@
       .join("");
   }
 
-  function openProjectModal(projectId) {
-    const project = PORTFOLIO_DATA.projects.find(function (p) {
+  function openProjectModal(projectId, syncHash) {
+    const entry = allEntries().find(function (p) {
       return p.id === projectId;
     });
-    if (!project || !els.modal) return;
+    if (!entry || !els.modal) return;
+
+    if (syncHash !== false && window.history && window.history.replaceState) {
+      window.history.replaceState(null, "", "#" + encodeURIComponent(entry.id));
+    }
 
     els.modalStatus.innerHTML =
       '<span class="' +
-      statusClass(project.statusType) +
+      statusClass(entry.statusType) +
       '">' +
-      escapeHtml(project.status) +
+      escapeHtml(entry.status) +
       '</span> <span class="card-date" style="margin-left:8px;">' +
-      formatTbd(project.date) +
+      escapeHtml(entry.date) +
       "</span>";
-    els.modalTitle.textContent = project.title;
-    els.modalSubtitle.textContent = project.subtitle;
+    els.modalTitle.textContent = entry.title;
+    els.modalSubtitle.textContent = entry.subtitle;
 
     const sections = [];
-    const d = project.details || {};
+    const d = entry.details || {};
 
-    if (d.disclaimer) {
-      sections.push(
-        '<div class="disclaimer-callout">' + escapeHtml(d.disclaimer) + "</div>"
-      );
-    }
-
-    if (project.gallery && project.gallery.length) {
-      const galleryHtml = project.gallery
+    if (entry.gallery && entry.gallery.length) {
+      const galleryHtml = entry.gallery
         .map(function (img) {
           return (
             '<figure class="modal-figure">' +
             '<a href="' +
             escapeHtml(encodeURI(img.src)) +
-            '" target="_blank" rel="noopener noreferrer" title="Open full image in new tab">' +
+            '" target="_blank" rel="noopener noreferrer" title="Open full resolution image in new tab">' +
             '<img src="' +
             escapeHtml(encodeURI(img.src)) +
             '" alt="' +
@@ -356,9 +429,9 @@
 
       sections.push(
         '<div class="modal-section">' +
-          "<h3>Photos &amp; CAD Visuals</h3>" +
+          "<h3>Photos &amp; CAD Visuals (Click any image for full size)</h3>" +
           '<div class="modal-gallery' +
-          (project.gallery.length === 1 ? " is-single" : "") +
+          (entry.gallery.length === 1 ? " is-single" : "") +
           '">' +
           galleryHtml +
           "</div>" +
@@ -370,7 +443,7 @@
       '<div class="modal-section">' +
         "<h3>Problem &amp; Objective</h3>" +
         "<p>" +
-        formatTbd(project.problem) +
+        escapeHtml(entry.problem) +
         "</p>" +
         "</div>"
     );
@@ -378,7 +451,7 @@
     if (d.mentorship) {
       sections.push(
         '<div class="modal-section">' +
-          "<h3>Mentorship</h3>" +
+          "<h3>Context &amp; Mentorship</h3>" +
           "<p>" +
           escapeHtml(d.mentorship) +
           "</p>" +
@@ -408,7 +481,7 @@
         .join("");
 
       sections.push(
-        '<div class="modal-section"><h3>Engineering Projects</h3>' +
+        '<div class="modal-section"><h3>Key Engineering Work</h3>' +
           subHtml +
           "</div>"
       );
@@ -417,7 +490,7 @@
         '<div class="modal-section">' +
           "<h3>What I Built</h3>" +
           "<p>" +
-          formatTbd(project.whatIBuilt) +
+          escapeHtml(entry.whatIBuilt) +
           "</p>" +
           "</div>"
       );
@@ -460,111 +533,85 @@
         })
         .join("");
       sections.push(
-        '<div class="modal-section"><h3>Design &amp; Construction</h3><ul>' +
+        '<div class="modal-section"><h3>Engineering Notes &amp; Highlights</h3><ul>' +
           notes +
-          "</ul></div>"
-      );
-    }
-
-    if (d.failureAnalysis && d.failureAnalysis.length) {
-      const items = d.failureAnalysis
-        .map(function (item) {
-          return "<li>" + escapeHtml(item) + "</li>";
-        })
-        .join("");
-      sections.push(
-        '<div class="modal-section">' +
-          "<h3>Failure Analysis &amp; Takeaways</h3>" +
-          '<div class="failure-callout"><ul>' +
-          items +
-          "</ul></div></div>"
-      );
-    }
-
-    if (d.technicalCoverage && d.technicalCoverage.length) {
-      const items = d.technicalCoverage
-        .map(function (item) {
-          return "<li>" + escapeHtml(item) + "</li>";
-        })
-        .join("");
-      sections.push(
-        '<div class="modal-section"><h3>Key Technical Coverage</h3><ul>' +
-          items +
-          "</ul></div>"
-      );
-    }
-
-    if (d.roadmapTable && d.roadmapTable.length) {
-      const rows = d.roadmapTable
-        .map(function (row) {
-          return (
-            "<tr>" +
-            "<td><strong>" +
-            escapeHtml(row.phase) +
-            "</strong></td>" +
-            "<td>" +
-            escapeHtml(row.stage) +
-            "</td>" +
-            "<td>" +
-            escapeHtml(row.output) +
-            "</td>" +
-            "</tr>"
-          );
-        })
-        .join("");
-      sections.push(
-        '<div class="modal-section">' +
-          "<h3>Planned 5-Phase Toolchain</h3>" +
-          '<table class="data-table">' +
-          "<thead><tr><th>Phase</th><th>Stage</th><th>Planned Toolchain &amp; Output</th></tr></thead>" +
-          "<tbody>" +
-          rows +
-          "</tbody></table></div>"
-      );
-    }
-
-    if (d.tbdChecklist && d.tbdChecklist.length) {
-      const items = d.tbdChecklist
-        .map(function (item) {
-          return "<li>" + formatTbd(item) + "</li>";
-        })
-        .join("");
-      sections.push(
-        '<div class="modal-section"><h3>Open Specifications to Add</h3><ul>' +
-          items +
           "</ul></div>"
       );
     }
 
     sections.push(
       '<div class="modal-section">' +
-        "<h3>Links &amp; Media</h3>" +
-        '<div class="card-links" style="margin-bottom:12px;">' +
-        renderLinks(project.linksMedia) +
-        "</div>" +
-        (d.mediaPlaceholder
-          ? '<div class="media-placeholder">' +
-            escapeHtml(d.mediaPlaceholder) +
-            "</div>"
-          : "") +
+        "<h3>Result &amp; Impact</h3>" +
+        "<p>" +
+        escapeHtml(entry.resultMetrics) +
+        "</p>" +
         "</div>"
     );
+
+    const chipsHtml = (entry.toolsSkills || [])
+      .map(function (s) {
+        return '<span class="skill-chip">' + escapeHtml(s) + "</span>";
+      })
+      .join("");
+    sections.push(
+      '<div class="modal-section">' +
+        "<h3>Tools &amp; Skills</h3>" +
+        '<div class="skill-chips">' +
+        chipsHtml +
+        "</div>" +
+        "</div>"
+    );
+
+    const realLinksHtml = renderLinks(entry.linksMedia, true);
+    if (realLinksHtml) {
+      sections.push(
+        '<div class="modal-section">' +
+          "<h3>Links &amp; Reports</h3>" +
+          '<div class="card-links">' +
+          realLinksHtml +
+          "</div>" +
+          "</div>"
+      );
+    }
 
     els.modalBody.innerHTML = sections.join("");
 
     if (typeof els.modal.showModal === "function") {
-      els.modal.showModal();
+      if (!els.modal.open) els.modal.showModal();
     } else {
       els.modal.setAttribute("open", "");
+    }
+  }
+
+  function clearProjectHash() {
+    if (!window.history || !window.history.replaceState) return;
+    const currentHash = decodeURIComponent(window.location.hash.replace(/^#/, ""));
+    const isProjectHash = allEntries().some(function (p) {
+      return p.id === currentHash;
+    });
+    if (isProjectHash) {
+      window.history.replaceState(null, "", window.location.pathname + window.location.search);
     }
   }
 
   function closeModal() {
     if (!els.modal) return;
     if (typeof els.modal.close === "function") {
-      els.modal.close();
+      if (els.modal.open) els.modal.close();
     } else {
       els.modal.removeAttribute("open");
+    }
+    clearProjectHash();
+  }
+
+  function checkHashOpen() {
+    const hashId = decodeURIComponent(window.location.hash.replace(/^#/, ""));
+    if (!hashId) return;
+    const match = allEntries().find(function (p) {
+      return p.id === hashId;
+    });
+    if (match) {
+      openProjectModal(match.id, false);
     }
   }
 
@@ -579,13 +626,11 @@
       });
     }
 
-    if (els.projectsGrid) {
-      els.projectsGrid.addEventListener("click", function (e) {
-        const btn = e.target.closest("[data-open-project]");
-        if (!btn) return;
-        openProjectModal(btn.getAttribute("data-open-project"));
-      });
-    }
+    document.addEventListener("click", function (e) {
+      const btn = e.target.closest("[data-open-project]");
+      if (!btn) return;
+      openProjectModal(btn.getAttribute("data-open-project"), true);
+    });
 
     if (els.modalClose) {
       els.modalClose.addEventListener("click", closeModal);
@@ -597,12 +642,19 @@
           closeModal();
         }
       });
+      els.modal.addEventListener("cancel", function () {
+        clearProjectHash();
+      });
     }
+
+    window.addEventListener("hashchange", checkHashOpen);
   }
 
+  renderExperience();
   renderFilters();
   renderProjects();
   renderCoursework();
   renderSkills();
   bindEvents();
+  checkHashOpen();
 })();

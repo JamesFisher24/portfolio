@@ -260,144 +260,6 @@ const PORTFOLIO_DATA = {
       }
     },
     {
-      id: "basswood-warren-truss-bridge",
-      title: "ENGR-2300 Statics — Basswood Warren Truss Bridge",
-      subtitle: "Team A1: James Fisher, Mark Schroder, Liam Craver",
-      status: "1st Place / 19 Teams",
-      statusType: "highlight",
-      date: "Fall 2026",
-      coverImage: "assets/images/Statics Bridge.jpg",
-      coverFit: "cover",
-      coverAlt: "Completed 28.6 g basswood Warren truss bridge prior to load testing",
-      gallery: [
-        {
-          src: "assets/images/Statics Bridge.jpg",
-          caption: "Completed 28.6 g basswood Warren truss bridge built from twenty-two 1/8-inch square sticks over a 1:1 painter's-tape jig"
-        },
-        {
-          src: "assets/images/Statics Bridge Drawing.png",
-          caption: "Isometric A4 engineering drawing of the Team A1 Warren truss bridge (drawn by James Fisher)"
-        }
-      ],
-      summary:
-        "Ultra-lightweight 28.6 g basswood Warren truss bridge built over a 1:1 technical drawing jig with torsion-braced legs to maximize load-to-mass efficiency.",
-      highlightMetric:
-        "1st of 19 teams · 1,230.7 load/mass efficiency (2nd place: 717.9) · Held 77.6 lb at 28.6 g.",
-      tags: ["CAD", "Prototyping", "Fabrication"],
-      filterCategories: ["CAD", "Prototyping", "Fabrication"],
-      problem:
-        "Design, build, and test the highest-efficiency basswood bridge meeting strict dimensional constraints and a rolling ping-pong ball clearance check.",
-      whatIBuilt:
-        "Constructed a 28.6 g Warren truss bridge from twenty-two 1/8-inch square basswood sticks using Loctite Super Glue and a 1:1 technical drawing jig (sticky-side-up painter's tape). Added leg cross-members after initial plan review to resist torsional failure modes.",
-      toolsSkills: [
-        "Statics & Truss Analysis",
-        "Technical Drawings",
-        "Precision Fabrication",
-        "Structural Testing"
-      ],
-      resultMetrics:
-        "1st Place out of 19 teams with a structural efficiency (load/mass) of 1,230.7 (2nd place: 717.9). Held 77.6 lb (35,198.7 g) at 28.6 g bridge mass (2nd lightest overall).",
-      linksMedia: [
-        {
-          label: "Statics Bridge Report (PDF)",
-          url: "assets/docs/Statics Bridge Report.pdf",
-          type: "link"
-        }
-      ],
-      details: {
-        metricsTable: [
-          { metric: "Final Ranking", result: "1st Place", context: "Out of 19 student engineering teams" },
-          { metric: "Bridge Mass", result: "28.6 g", context: "2nd lightest overall (Lightest: 24.7 g)" },
-          { metric: "Max Load Held", result: "77.6 lb (35,198.7 g)", context: "Sustained full structural failure test" },
-          { metric: "Structural Efficiency", result: "1,230.7", context: "Load / Mass ratio (2nd place was 717.9)" },
-          { metric: "Vertical Reaction Forces", result: "201.8 N / 143.5 N", context: "Resolved statically at support pins" }
-        ],
-        designNotes: [
-          "Warren truss selected for simplicity and strength-to-weight efficiency; added cross-members in bridge legs after initial plan submission to resist torsion.",
-          "Constructed from twenty-two 1/8-inch square basswood sticks using Loctite Super Glue and aligned over a 1:1 drawing with sticky-side-up painter's tape.",
-          "Post-test inspection showed roadbed bottom cross-members failed at load application while the main truss structure remained intact."
-        ]
-      }
-    },
-    {
-      id: "competitive-robotics",
-      title: "FIRST Robotics — 2 Years FLL & 4 Years FTC (Team 19168)",
-      subtitle: "Co-Founder, Team Captain & Lead Designer · Coach: Dr. William de Ojeda",
-      status: "98th Percentile Worldwide",
-      statusType: "highlight",
-      date: "6 Years Total",
-      coverImage: "assets/images/FTC 4-Season Showcase.jpg",
-      coverFit: "cover",
-      coverAlt: "4-season evolution of FTC Team 19168 robots from 2021-22 Freight Frenzy through 2024-25 Into the Deep",
-      gallery: [
-        {
-          src: "assets/images/FTC 2024-25 CAD.png",
-          caption: "2024–25 Into the Deep — Onshape CAD assembly (first season after leading the migration from Inventor to Onshape)"
-        },
-        {
-          src: "assets/images/FTC 2024-25 Field.jpg",
-          caption: "2024–25 Into the Deep — Competition robot on the field with vertical linear slides and 5-servo multi-axis claw"
-        },
-        {
-          src: "assets/images/FTC 2023-24 CenterStage CAD.jpg",
-          caption: "2023–24 CenterStage — Studio Autodesk Inventor CAD render of Team 19168's robot"
-        },
-        {
-          src: "assets/images/FTC 2022-23 PowerPlay.jpg",
-          caption: "2022–23 PowerPlay — State-qualifying robot on the field with vertical slide and custom alignment vee/claw"
-        },
-        {
-          src: "assets/images/FTC 2021-22 Freight Frenzy.jpg",
-          caption: "2021–22 Freight Frenzy — Rookie Year State-qualifying robot (State Rookie of the Year)"
-        },
-        {
-          src: "assets/images/FTC Team 19168.jpg",
-          caption: "FTC Team 19168 ('TOTUS 1 TUUS') with coach Dr. William de Ojeda at competition"
-        }
-      ],
-      summary:
-        "Co-founded FTC Team 19168 after 2 years of FLL; led mechanical design (Inventor → Onshape migration), 5-servo multi-axis claw intake, and PID-controlled vertical lift across 4 State-qualifying seasons.",
-      highlightMetric:
-        "4× State qualifier (incl. Rookie of the Year) · 98th percentile globally · Pickup 10s → 6s · 100% PID lift.",
-      tags: ["Robotics", "CAD", "Prototyping"],
-      filterCategories: ["Robotics", "CAD", "Prototyping"],
-      problem:
-        "Co-found and lead a competitive FIRST Tech Challenge robotics team through four high-school seasons, designing reliable, high-scoring electro-mechanical robots under strict size and match constraints.",
-      whatIBuilt:
-        "Started with 2 years of FLL (beginning with City Shaper), then co-founded FTC Team 19168 with two friends and the same coach. Directed mechanical design using Autodesk Inventor (first 3 seasons) before leading the team's migration to Onshape in the final season; engineered a 5-servo multi-axis claw intake and a PID-controlled linear-slide lift.",
-      toolsSkills: [
-        "Onshape & Inventor",
-        "FEA",
-        "PID Control",
-        "3D Printing & CNC",
-        "Team Leadership"
-      ],
-      resultMetrics:
-        "Qualified for the Illinois State Championship all 4 FTC seasons (including Rookie Year), won State Rookie of the Year, and scored in the 98th percentile worldwide. Claw redesign cut pickup time from 10s to 6s (+30 est. pts/match); PID lift achieved 100% success rate.",
-      linksMedia: [
-        {
-          label: "2025 FTC Portfolio (PDF)",
-          url: "assets/docs/Portfolio 2025.pptx.pdf",
-          type: "link"
-        },
-        {
-          label: "2024 FTC Portfolio (PDF)",
-          url: "assets/docs/Portfolio 2024 FINAL.pdf",
-          type: "link"
-        }
-      ],
-      details: {
-        mentorship:
-          "2 years of FIRST LEGO League (starting with City Shaper) followed by 4 years as co-founder, Team Captain, and Lead Designer of FTC Team 19168 ('TOTUS 1 TUUS') under coach Dr. William de Ojeda.",
-        designNotes: [
-          "Qualified for the State Championship every single season of FTC, including Rookie Year (winning State-level Rookie of the Year) and ranking in the 98th percentile worldwide.",
-          "Used Autodesk Inventor for the first three FTC seasons, then spearheaded the migration to Onshape in 2024–25 and trained the team — significantly improving collaboration and iteration speed.",
-          "Redesigned the 2024–25 floor intake from a rubber wheel to a 5-servo multi-axis claw, reducing average pickup time from 10 seconds to 6 seconds (+30 estimated points/match).",
-          "Optimized a PID-controlled vertical linear-slide lift using force-moment and cost-benefit analysis, achieving a 100% success rate in the final season."
-        ]
-      }
-    },
-    {
       id: "fsae-chassis",
       title: "Benedictine College FSAE — Chassis Team (2025–26)",
       subtitle: "Car #108 · 4140 Chromoly Steel Spaceframe",
@@ -500,6 +362,144 @@ const PORTFOLIO_DATA = {
           "Managed client requirements, budget, hardware/software design, and post-delivery support.",
           "Because the unit was built at home and shipped across the country with no physical access for on-site debugging, prioritized a self-contained enclosure, automatic email retry across network drops, and clear customer setup documentation.",
           "Flask web UI lets the client view recent gauge photos, check disk space, adjust capture schedules, and manage Email/SMS alerts."
+        ]
+      }
+    },
+    {
+      id: "competitive-robotics",
+      title: "FIRST Robotics — 2 Years FLL & 4 Years FTC (Team 19168)",
+      subtitle: "Co-Founder, Team Captain & Lead Designer · Coach: Dr. William de Ojeda",
+      status: "98th Percentile Worldwide",
+      statusType: "highlight",
+      date: "6 Years Total",
+      coverImage: "assets/images/FTC 4-Season Showcase.jpg",
+      coverFit: "cover",
+      coverAlt: "4-season evolution of FTC Team 19168 robots from 2021-22 Freight Frenzy through 2024-25 Into the Deep",
+      gallery: [
+        {
+          src: "assets/images/FTC 2024-25 CAD.png",
+          caption: "2024–25 Into the Deep — Onshape CAD assembly (first season after leading the migration from Inventor to Onshape)"
+        },
+        {
+          src: "assets/images/FTC 2024-25 Field.jpg",
+          caption: "2024–25 Into the Deep — Competition robot on the field with vertical linear slides and 5-servo multi-axis claw"
+        },
+        {
+          src: "assets/images/FTC 2023-24 CenterStage CAD.jpg",
+          caption: "2023–24 CenterStage — Studio Autodesk Inventor CAD render of Team 19168's robot"
+        },
+        {
+          src: "assets/images/FTC 2022-23 PowerPlay.jpg",
+          caption: "2022–23 PowerPlay — State-qualifying robot on the field with vertical slide and custom alignment vee/claw"
+        },
+        {
+          src: "assets/images/FTC 2021-22 Freight Frenzy.jpg",
+          caption: "2021–22 Freight Frenzy — Rookie Year State-qualifying robot (State Rookie of the Year)"
+        },
+        {
+          src: "assets/images/FTC Team 19168.jpg",
+          caption: "FTC Team 19168 ('TOTUS 1 TUUS') with coach Dr. William de Ojeda at competition"
+        }
+      ],
+      summary:
+        "Co-founded FTC Team 19168 after 2 years of FLL; led mechanical design (Inventor → Onshape migration), 5-servo multi-axis claw intake, and PID-controlled vertical lift across 4 State-qualifying seasons.",
+      highlightMetric:
+        "4× State qualifier (incl. Rookie of the Year) · 98th percentile globally · Pickup 10s → 6s · 100% PID lift.",
+      tags: ["Robotics", "CAD", "Prototyping"],
+      filterCategories: ["Robotics", "CAD", "Prototyping"],
+      problem:
+        "Co-found and lead a competitive FIRST Tech Challenge robotics team through four high-school seasons, designing reliable, high-scoring electro-mechanical robots under strict size and match constraints.",
+      whatIBuilt:
+        "Started with 2 years of FLL (beginning with City Shaper), then co-founded FTC Team 19168 with two friends and the same coach. Directed mechanical design using Autodesk Inventor (first 3 seasons) before leading the team's migration to Onshape in the final season; engineered a 5-servo multi-axis claw intake and a PID-controlled linear-slide lift.",
+      toolsSkills: [
+        "Onshape & Inventor",
+        "FEA",
+        "PID Control",
+        "3D Printing & CNC",
+        "Team Leadership"
+      ],
+      resultMetrics:
+        "Qualified for the Illinois State Championship all 4 FTC seasons (including Rookie Year), won State Rookie of the Year, and scored in the 98th percentile worldwide. Claw redesign cut pickup time from 10s to 6s (+30 est. pts/match); PID lift achieved 100% success rate.",
+      linksMedia: [
+        {
+          label: "2025 FTC Portfolio (PDF)",
+          url: "assets/docs/Portfolio 2025.pptx.pdf",
+          type: "link"
+        },
+        {
+          label: "2024 FTC Portfolio (PDF)",
+          url: "assets/docs/Portfolio 2024 FINAL.pdf",
+          type: "link"
+        }
+      ],
+      details: {
+        mentorship:
+          "2 years of FIRST LEGO League (starting with City Shaper) followed by 4 years as co-founder, Team Captain, and Lead Designer of FTC Team 19168 ('TOTUS 1 TUUS') under coach Dr. William de Ojeda.",
+        designNotes: [
+          "Qualified for the State Championship every single season of FTC, including Rookie Year (winning State-level Rookie of the Year) and ranking in the 98th percentile worldwide.",
+          "Used Autodesk Inventor for the first three FTC seasons, then spearheaded the migration to Onshape in 2024–25 and trained the team — significantly improving collaboration and iteration speed.",
+          "Redesigned the 2024–25 floor intake from a rubber wheel to a 5-servo multi-axis claw, reducing average pickup time from 10 seconds to 6 seconds (+30 estimated points/match).",
+          "Optimized a PID-controlled vertical linear-slide lift using force-moment and cost-benefit analysis, achieving a 100% success rate in the final season."
+        ]
+      }
+    },
+    {
+      id: "basswood-warren-truss-bridge",
+      title: "ENGR-2300 Statics — Basswood Warren Truss Bridge",
+      subtitle: "Team A1: James Fisher, Mark Schroder, Liam Craver",
+      status: "1st Place / 19 Teams",
+      statusType: "highlight",
+      date: "Fall 2026",
+      coverImage: "assets/images/Statics Bridge.jpg",
+      coverFit: "cover",
+      coverAlt: "Completed 28.6 g basswood Warren truss bridge prior to load testing",
+      gallery: [
+        {
+          src: "assets/images/Statics Bridge.jpg",
+          caption: "Completed 28.6 g basswood Warren truss bridge built from twenty-two 1/8-inch square sticks over a 1:1 painter's-tape jig"
+        },
+        {
+          src: "assets/images/Statics Bridge Drawing.png",
+          caption: "Isometric A4 engineering drawing of the Team A1 Warren truss bridge (drawn by James Fisher)"
+        }
+      ],
+      summary:
+        "Ultra-lightweight 28.6 g basswood Warren truss bridge built over a 1:1 technical drawing jig with torsion-braced legs to maximize load-to-mass efficiency.",
+      highlightMetric:
+        "1st of 19 teams · 1,230.7 load/mass efficiency (2nd place: 717.9) · Held 77.6 lb at 28.6 g.",
+      tags: ["CAD", "Prototyping", "Fabrication"],
+      filterCategories: ["CAD", "Prototyping", "Fabrication"],
+      problem:
+        "Design, build, and test the highest-efficiency basswood bridge meeting strict dimensional constraints and a rolling ping-pong ball clearance check.",
+      whatIBuilt:
+        "Constructed a 28.6 g Warren truss bridge from twenty-two 1/8-inch square basswood sticks using Loctite Super Glue and a 1:1 technical drawing jig (sticky-side-up painter's tape). Added leg cross-members after initial plan review to resist torsional failure modes.",
+      toolsSkills: [
+        "Statics & Truss Analysis",
+        "Technical Drawings",
+        "Precision Fabrication",
+        "Structural Testing"
+      ],
+      resultMetrics:
+        "1st Place out of 19 teams with a structural efficiency (load/mass) of 1,230.7 (2nd place: 717.9). Held 77.6 lb (35,198.7 g) at 28.6 g bridge mass (2nd lightest overall).",
+      linksMedia: [
+        {
+          label: "Statics Bridge Report (PDF)",
+          url: "assets/docs/Statics Bridge Report.pdf",
+          type: "link"
+        }
+      ],
+      details: {
+        metricsTable: [
+          { metric: "Final Ranking", result: "1st Place", context: "Out of 19 student engineering teams" },
+          { metric: "Bridge Mass", result: "28.6 g", context: "2nd lightest overall (Lightest: 24.7 g)" },
+          { metric: "Max Load Held", result: "77.6 lb (35,198.7 g)", context: "Sustained full structural failure test" },
+          { metric: "Structural Efficiency", result: "1,230.7", context: "Load / Mass ratio (2nd place was 717.9)" },
+          { metric: "Vertical Reaction Forces", result: "201.8 N / 143.5 N", context: "Resolved statically at support pins" }
+        ],
+        designNotes: [
+          "Warren truss selected for simplicity and strength-to-weight efficiency; added cross-members in bridge legs after initial plan submission to resist torsion.",
+          "Constructed from twenty-two 1/8-inch square basswood sticks using Loctite Super Glue and aligned over a 1:1 drawing with sticky-side-up painter's tape.",
+          "Post-test inspection showed roadbed bottom cross-members failed at load application while the main truss structure remained intact."
         ]
       }
     },

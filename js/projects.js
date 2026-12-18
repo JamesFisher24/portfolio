@@ -567,39 +567,111 @@ const PORTFOLIO_DATA = {
 
   skillsMatrix: [
     {
-      category: "CAD, Machines & Shop Fabrication",
-      items: [
-        "CAD: Onshape, Autodesk Inventor & FreeCAD",
-        "Machining: CNC milling/machining, CNC & manual lathe, sheet-metal bending",
-        "Metalworking: MIG & TIG welding, plasma cutting, metal casting",
-        "Additive & Wood: Extensive 3D printing (multi-material custom G-code) & woodworking"
+      category: "Shop Machines & Fabrication",
+      lead: "Hands-on metalworking, machining & additive manufacturing",
+      groups: [
+        {
+          label: "Machining & Metal",
+          chips: [
+            "CNC Milling / Machining",
+            "CNC & Manual Lathe",
+            "MIG & TIG Welding",
+            "Plasma Cutting",
+            "Metal Casting",
+            "Sheet-Metal Bending",
+            "4140 Chromoly Fabrication"
+          ]
+        },
+        {
+          label: "Additive & Wood",
+          chips: [
+            "Extensive 3D Printing",
+            "Multi-Material Custom G-Code",
+            "Woodworking",
+            "1:1 Fixture & Jig Building"
+          ]
+        }
       ]
     },
     {
-      category: "Analysis & Simulation",
-      items: [
-        "Finite Element Analysis (FEA) & force-moment analysis",
-        "MATLAB / Simulink dynamic flow-rate modeling",
-        "Experimental data correlation & parabolic regression",
-        "Statics, structural efficiency & truss analysis"
+      category: "CAD, Analysis & Simulation",
+      lead: "Parametric design, structural modeling & test validation",
+      groups: [
+        {
+          label: "CAD & Drawings",
+          chips: [
+            "Onshape",
+            "Autodesk Inventor",
+            "FreeCAD",
+            "Engineering Drawings",
+            "Custom Gear & Worm-Drive Design"
+          ]
+        },
+        {
+          label: "Analysis",
+          chips: [
+            "MATLAB / Simulink",
+            "FEA",
+            "Force-Moment Analysis",
+            "Experimental Data Correlation",
+            "Parabolic Regression"
+          ]
+        }
       ]
     },
     {
-      category: "Embedded & Robotics",
-      items: [
-        "Custom PCB design & soldering (motherboards, sensor matrices)",
-        "Raspberry Pi Pico (MicroPython), Pi Zero 2 W, ESP32 & Arduino",
-        "ArduPilot, MAVLink, PID feedback control & AprilTag vision",
-        "Control panel wiring & sensor integration"
+      category: "Embedded, Controls & Robotics",
+      lead: "Custom PCBs, real-time kinematics & autonomous vehicles",
+      groups: [
+        {
+          label: "Hardware & Platforms",
+          chips: [
+            "Custom PCB Design & Soldering",
+            "Raspberry Pi Pico (MicroPython)",
+            "Raspberry Pi Zero 2 W",
+            "ESP32",
+            "Arduino",
+            "Control Panel Wiring & Sensors"
+          ]
+        },
+        {
+          label: "Autonomy & Control",
+          chips: [
+            "ArduPilot & MAVLink",
+            "PID Feedback Control",
+            "Hand-Written Inverse Kinematics",
+            "AprilTag Computer Vision"
+          ]
+        }
       ]
     },
     {
       category: "Software, Cloud & Leadership",
-      items: [
-        "Python, Flask, C++, Git & AI-assisted engineering workflows",
-        "Docker, AWS, Infrastructure as Code (IaC) & CI/CD pipelines",
-        "FTC Team 19168 Co-Founder, Captain & Lead Designer",
-        "Client requirements, budgeting & technical documentation"
+      lead: "Production tooling, DevOps pipelines & team execution",
+      groups: [
+        {
+          label: "Software & Cloud",
+          chips: [
+            "Python",
+            "Flask",
+            "C++",
+            "Docker",
+            "AWS",
+            "Infrastructure as Code (IaC)",
+            "CI/CD Pipelines",
+            "Git",
+            "AI-Assisted Engineering"
+          ]
+        },
+        {
+          label: "Leadership",
+          chips: [
+            "FTC Team Co-Founder & Captain",
+            "CAD Migration & Training",
+            "Client Scoping & Budgeting",
+            "Technical Documentation"
+          ]
+        }
       ]
     }
   ]

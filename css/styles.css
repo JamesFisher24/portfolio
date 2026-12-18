@@ -731,19 +731,108 @@ a:hover {
   color: var(--ink-muted);
 }
 
-/* About & Skills */
+/* Skills & Shop Capabilities (2x2 Grid) */
+.skills-grid-2x2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.cap-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--accent);
+  border-radius: var(--radius-md);
+  padding: 22px 24px;
+}
+
+.cap-card-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.cap-index {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: var(--radius-sm);
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 500;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.cap-card-head h3 {
+  margin: 0 0 2px;
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.cap-lead {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--ink-subtle);
+}
+
+.cap-groups {
+  display: grid;
+  gap: 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+
+.cap-subgroup {
+  display: grid;
+  gap: 7px;
+}
+
+.cap-sublabel {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--ink-subtle);
+}
+
+.cap-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.cap-chip {
+  font-size: 0.82rem;
+  font-weight: 500;
+  padding: 4px 10px;
+  border-radius: var(--radius-sm);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  color: var(--ink);
+}
+
+/* About & Education Closing Section */
 .about-layout {
   display: grid;
-  grid-template-columns: 1.05fr 1fr;
-  gap: 40px;
+  grid-template-columns: 1fr 1.05fr;
+  gap: 36px;
   align-items: start;
 }
 
-.about-narrative h3,
-.skills-panel h3 {
+.about-narrative h3 {
   margin: 0 0 14px;
   font-family: var(--font-serif);
-  font-size: 1.35rem;
+  font-size: 1.38rem;
   font-weight: 500;
 }
 
@@ -752,75 +841,143 @@ a:hover {
   color: var(--ink-muted);
 }
 
-.about-callouts {
-  display: grid;
-  gap: 14px;
-  margin-top: 22px;
-}
-
-.callout-box {
-  padding: 16px 18px;
-  background: var(--surface);
+.about-cta-card {
+  margin-top: 24px;
+  padding: 20px 22px;
+  background: var(--bg-alt);
   border: 1px solid var(--border);
   border-left: 3px solid var(--accent);
-  border-radius: var(--radius-sm);
-}
-
-.callout-box.callout-tbd {
-  border-left-color: var(--tbd-border);
-  background: var(--tbd-bg);
-}
-
-.callout-box h4 {
-  margin: 0 0 6px;
-  font-size: 0.92rem;
-  font-weight: 600;
-}
-
-.callout-box p {
-  margin: 0 0 6px;
-  font-size: 0.88rem;
-}
-
-.callout-box p:last-child {
-  margin-bottom: 0;
-}
-
-.skills-grid {
+  border-radius: var(--radius-md);
   display: grid;
-  grid-template-columns: 1fr;
   gap: 14px;
 }
 
-.skill-group {
+.about-cta-kicker {
+  margin: 0 0 4px !important;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--accent) !important;
+}
+
+.about-cta-text {
+  margin: 0 !important;
+  font-size: 0.9rem;
+  color: var(--ink) !important;
+}
+
+.about-cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.education-card {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
-  padding: 18px 20px;
+  padding: 24px;
+  display: grid;
+  gap: 18px;
 }
 
-.skill-group h4 {
-  margin: 0 0 10px;
+.edu-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border);
+  flex-wrap: wrap;
+}
+
+.edu-school {
+  margin: 0 0 4px;
   font-family: var(--font-mono);
-  font-size: 0.76rem;
+  font-size: 0.74rem;
   text-transform: uppercase;
   letter-spacing: 0.05em;
   color: var(--accent);
 }
 
-.skill-group ul {
+.edu-degree {
+  margin: 0 0 2px;
+  font-family: var(--font-serif);
+  font-size: 1.3rem;
+  font-weight: 500;
+}
+
+.edu-grad {
   margin: 0;
-  padding-left: 18px;
+  font-size: 0.86rem;
+  color: var(--ink-subtle);
+}
+
+.edu-stat-badge {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  padding: 8px 14px;
+  border-radius: var(--radius-sm);
+  background: var(--accent-soft);
+  border: 1px solid var(--border);
+}
+
+.edu-gpa {
+  font-family: var(--font-serif);
+  font-size: 1.6rem;
+  font-weight: 600;
+  line-height: 1;
+  color: var(--accent);
+}
+
+.edu-gpa-label {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
   color: var(--ink-muted);
-  font-size: 0.9rem;
+  margin-top: 3px;
 }
 
-.skill-group li {
-  margin-bottom: 4px;
+.edu-group h4 {
+  margin: 0 0 9px;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--ink-subtle);
 }
 
-.skill-group li:last-child {
-  margin-bottom: 0;
+.course-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.course-pill {
+  font-size: 0.8rem;
+  padding: 4px 9px;
+  border-radius: var(--radius-sm);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  color: var(--ink-muted);
+}
+
+.course-pill.is-upcoming {
+  background: var(--accent-soft);
+  border-color: #d6e2ef;
+  color: var(--accent);
+}
+
+.course-pill-code {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.course-pill.is-upcoming .course-pill-code {
+  color: var(--accent);
 }
 
 /* Footer */
@@ -1253,6 +1410,7 @@ a:hover {
   .hero-meta,
   .projects-grid,
   .coursework-grid,
+  .skills-grid-2x2,
   .about-layout,
   .sheet-two-col,
   .modal-gallery,

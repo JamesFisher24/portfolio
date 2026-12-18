@@ -297,63 +297,57 @@
   function renderCoursework() {
     if (!els.courseworkList || !PORTFOLIO_DATA.coursework) return;
 
-    const completedRows = PORTFOLIO_DATA.coursework.completed
+    const completedPills = PORTFOLIO_DATA.coursework.completed
       .map(function (c) {
         return (
-          "<tr>" +
-          '<td><span class="coursework-code">' +
+          '<span class="course-pill">' +
+          '<span class="course-pill-code">' +
           escapeHtml(c.code) +
-          "</span></td>" +
-          "<td>" +
+          "</span> " +
           escapeHtml(c.title) +
-          "</td>" +
-          "</tr>"
+          "</span>"
         );
       })
       .join("");
 
-    const inProgressRows = PORTFOLIO_DATA.coursework.inProgress
+    const inProgressPills = PORTFOLIO_DATA.coursework.inProgress
       .map(function (c) {
         return (
-          "<tr>" +
-          '<td><span class="coursework-code">' +
+          '<span class="course-pill is-upcoming">' +
+          '<span class="course-pill-code">' +
           escapeHtml(c.code) +
-          "</span></td>" +
-          "<td>" +
+          "</span> " +
           escapeHtml(c.title) +
-          "</td>" +
-          '<td><span class="coursework-term">' +
-          escapeHtml(c.term) +
-          "</span></td>" +
-          "</tr>"
+          "</span>"
         );
       })
       .join("");
 
     els.courseworkList.innerHTML =
-      '<article class="coursework-card">' +
-      '<div class="coursework-head">' +
-      '<span class="coursework-code">Completed (Through Fall 2026)</span>' +
-      '<span class="coursework-term">3.7 GPA &middot; Dean\'s List (3/3)</span>' +
+      '<article class="education-card">' +
+      '<div class="edu-header">' +
+      "<div>" +
+      '<p class="edu-school">Benedictine College &middot; Atchison, KS</p>' +
+      '<h3 class="edu-degree">B.S. Mechanical Engineering</h3>' +
+      '<p class="edu-grad">Expected Graduation: May 2029</p>' +
       "</div>" +
-      "<h3>Core Math, Physics &amp; Mechanical Engineering</h3>" +
-      '<table class="data-table">' +
-      "<thead><tr><th>Course</th><th>Title</th></tr></thead>" +
-      "<tbody>" +
-      completedRows +
-      "</tbody></table>" +
-      "</article>" +
-      '<article class="coursework-card">' +
-      '<div class="coursework-head">' +
-      '<span class="coursework-code">Enrolled</span>' +
-      '<span class="coursework-term">Spring 2027</span>' +
+      '<div class="edu-stat-badge">' +
+      '<span class="edu-gpa">3.7</span>' +
+      '<span class="edu-gpa-label">GPA &middot; Dean\'s List (3/3)</span>' +
       "</div>" +
-      "<h3>Upcoming Core Mechanical Coursework</h3>" +
-      '<table class="data-table">' +
-      "<thead><tr><th>Course</th><th>Title</th><th>Term</th></tr></thead>" +
-      "<tbody>" +
-      inProgressRows +
-      "</tbody></table>" +
+      "</div>" +
+      '<div class="edu-group">' +
+      "<h4>Completed Core Coursework</h4>" +
+      '<div class="course-pills">' +
+      completedPills +
+      "</div>" +
+      "</div>" +
+      '<div class="edu-group">' +
+      "<h4>Spring 2027 Enrolled</h4>" +
+      '<div class="course-pills">' +
+      inProgressPills +
+      "</div>" +
+      "</div>" +
       "</article>";
   }
 
@@ -361,21 +355,46 @@
     if (!els.skillsGrid) return;
 
     els.skillsGrid.innerHTML = PORTFOLIO_DATA.skillsMatrix
-      .map(function (group) {
-        const itemsHtml = group.items
-          .map(function (item) {
-            return "<li>" + escapeHtml(item) + "</li>";
+      .map(function (card, idx) {
+        const groupsHtml = (card.groups || [])
+          .map(function (grp) {
+            const pills = grp.chips
+              .map(function (chip) {
+                return '<span class="cap-chip">' + escapeHtml(chip) + "</span>";
+              })
+              .join("");
+            return (
+              '<div class="cap-subgroup">' +
+              '<span class="cap-sublabel">' +
+              escapeHtml(grp.label) +
+              "</span>" +
+              '<div class="cap-chips">' +
+              pills +
+              "</div>" +
+              "</div>"
+            );
           })
           .join("");
+
         return (
-          '<div class="skill-group">' +
-          "<h4>" +
-          escapeHtml(group.category) +
-          "</h4>" +
-          "<ul>" +
-          itemsHtml +
-          "</ul>" +
-          "</div>"
+          '<article class="cap-card">' +
+          '<div class="cap-card-head">' +
+          '<span class="cap-index">0' +
+          (idx + 1) +
+          "</span>" +
+          "<div>" +
+          "<h3>" +
+          escapeHtml(card.category) +
+          "</h3>" +
+          '<p class="cap-lead">' +
+          escapeHtml(card.lead) +
+          "</p>" +
+          "</div>" +
+          "</div>" +
+          '<div class="cap-groups">' +
+          groupsHtml +
+          "</div>" +
+          "</article>"
         );
       })
       .join("");

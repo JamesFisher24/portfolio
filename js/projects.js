@@ -567,12 +567,12 @@ const PORTFOLIO_DATA = {
 
   skillsMatrix: [
     {
-      category: "CAD & Mechanical Fabrication",
+      category: "CAD, Machines & Shop Fabrication",
       items: [
-        "Onshape, Autodesk Inventor & FreeCAD",
-        "CNC machining, 4140 chromoly welding & sheet-metal bending",
-        "3D printing (multi-material custom G-code) & woodworking",
-        "Test bench frames, custom gear/worm-drive mechanisms & jigs"
+        "CAD: Onshape, Autodesk Inventor & FreeCAD",
+        "Machining: CNC milling/machining, CNC & manual lathe, sheet-metal bending",
+        "Metalworking: MIG & TIG welding, plasma cutting, metal casting",
+        "Additive & Wood: Extensive 3D printing (multi-material custom G-code) & woodworking"
       ]
     },
     {

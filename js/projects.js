@@ -59,11 +59,11 @@ const PORTFOLIO_DATA = {
       whatIBuilt:
         "Designed and fabricated the engine test bench frame (focusing on engine mounting, control panel fabrication and wiring, and the engine RPM sensor), CNC-machined custom aluminum components, and built MATLAB flow-rate simulations of synthetic DME fuel injectors validated against bench test runs.",
       toolsSkills: [
-        "Test bench & frame CAD",
-        "CNC machining",
-        "Control panel wiring & RPM sensor",
+        "Mechanical CAD",
+        "CNC Machining",
+        "Control Panel Wiring",
         "MATLAB / Simulink",
-        "Experimental data correlation"
+        "Test Rig Validation"
       ],
       resultMetrics:
         "Delivered the working U.S. Army engine-generator test bench and contributed the MATLAB DME fuel-injector simulations to a co-authored alternative fuels research paper.",
@@ -110,11 +110,11 @@ const PORTFOLIO_DATA = {
       whatIBuilt:
         "Developed backend and frontend diagnostics tools while working across Docker, AWS, Infrastructure as Code (IaC), Git, and CI/CD pipelines, applying disciplined AI-assisted coding workflows to verify outcomes.",
       toolsSkills: [
-        "Backend & frontend diagnostics",
+        "Diagnostics Tooling",
         "Docker & AWS",
         "Infrastructure as Code (IaC)",
-        "CI/CD pipelines & Git",
-        "AI-assisted engineering"
+        "CI/CD Pipelines",
+        "Git"
       ],
       resultMetrics:
         "Delivered backend and frontend diagnostics tooling in a remote production environment using Docker, AWS, IaC, and automated CI/CD pipelines.",
@@ -175,11 +175,11 @@ const PORTFOLIO_DATA = {
         "Iterated the movement platform from CoreXY and belt-driven gantries to a compact, 3D-printed pivoting worm-drive string reel (spool integrated inside the gear, non-backdrivable, pivoting around the motor axis). Engineered a custom motherboard (Pi Zero 2 W + Pi Pico + 4× L293D), a 64-sensor magnetic matrix, hand-written MicroPython IK with parabolic spool-diameter regression, and a multi-material wood-filament top surface printed via custom G-code.",
       toolsSkills: [
         "Onshape CAD",
-        "Custom worm-drive mechanics",
-        "Custom PCB design",
-        "Hand-written MicroPython IK",
-        "Parabolic regression",
-        "Multi-material G-code"
+        "Mechanism Design",
+        "PCB Design",
+        "MicroPython",
+        "Inverse Kinematics",
+        "3D Printing & Woodworking"
       ],
       resultMetrics:
         "Powered-on custom motherboard verified; hand-written MicroPython IK engine uses parabolic regression for spool diameter compensation, @micropython.native stepping, and bit-packed bytearray playback for jitter-free motion on a Raspberry Pi Pico.",
@@ -231,11 +231,11 @@ const PORTFOLIO_DATA = {
       whatIBuilt:
         "Led a 2-person, college-funded Discovery Project ($485 BOM) using a two-tier architecture: a Matek H743-SLIM flight controller running ArduPilot for GPS waypoint flight, stabilization, and FAA Remote ID, paired with a Raspberry Pi Zero 2 W + Pi Camera companion computer for AprilTag detection over MAVLink and an ESP32 2.4 GHz Wi-Fi MAVLink telemetry link.",
       toolsSkills: [
-        "ArduPilot & Matek H743-SLIM",
-        "Raspberry Pi Zero 2 W",
-        "ESP32 Wi-Fi MAVLink",
-        "AprilTag vision (Python)",
-        "Flight tuning & testing"
+        "ArduPilot & MAVLink",
+        "Raspberry Pi",
+        "ESP32 Telemetry",
+        "Computer Vision (Python)",
+        "Flight Testing"
       ],
       resultMetrics:
         "Built for $485 total BOM with a measured 2.3 kg max carrying capacity; completed autonomous flight testing and presented at Benedictine College Discovery Day carrying a dual Red Bull can payload.",
@@ -286,10 +286,10 @@ const PORTFOLIO_DATA = {
       whatIBuilt:
         "Constructed a 28.6 g Warren truss bridge from twenty-two 1/8-inch square basswood sticks using Loctite Super Glue and a 1:1 technical drawing jig (sticky-side-up painter's tape). Added leg cross-members after initial plan review to resist torsional failure modes.",
       toolsSkills: [
-        "Statics & truss analysis",
-        "Engineering drawings & 1:1 jigs",
-        "Precision fabrication",
-        "Structural load testing"
+        "Statics & Truss Analysis",
+        "Technical Drawings",
+        "Precision Fabrication",
+        "Structural Testing"
       ],
       resultMetrics:
         "1st Place out of 19 teams with a structural efficiency (load/mass) of 1,230.7 (2nd place: 717.9). Held 77.6 lb (35,198.7 g) at 28.6 g bridge mass (2nd lightest overall).",
@@ -362,11 +362,11 @@ const PORTFOLIO_DATA = {
       whatIBuilt:
         "Started with 2 years of FLL (beginning with City Shaper), then co-founded FTC Team 19168 with two friends and the same coach. Directed mechanical design using Autodesk Inventor (first 3 seasons) before leading the team's migration to Onshape in the final season; engineered a 5-servo multi-axis claw intake and a PID-controlled linear-slide lift.",
       toolsSkills: [
-        "Onshape & Inventor CAD",
-        "FEA & force-moment analysis",
-        "PID feedback control",
-        "3D printing & CNC",
-        "Team leadership"
+        "Onshape & Inventor",
+        "FEA",
+        "PID Control",
+        "3D Printing & CNC",
+        "Team Leadership"
       ],
       resultMetrics:
         "Qualified for the Illinois State Championship all 4 FTC seasons (including Rookie Year), won State Rookie of the Year, and scored in the 98th percentile worldwide. Claw redesign cut pickup time from 10s to 6s (+30 est. pts/match); PID lift achieved 100% success rate.",
@@ -424,10 +424,10 @@ const PORTFOLIO_DATA = {
       whatIBuilt:
         "Contributed to chassis design to ensure compliance with FSAE structural and safety rules, and performed hands-on tube notching, fixture jigging, and welding fabrication on the 4140 chromoly steel spaceframe — including welding seatbelt mounts.",
       toolsSkills: [
-        "FSAE rules & chassis design",
-        "4140 chromoly steel",
-        "Tube notching & jigging",
-        "Structural welding"
+        "Chassis Design",
+        "Tube Fabrication",
+        "MIG & TIG Welding",
+        "Jigging & Fixturing"
       ],
       resultMetrics:
         "Completed and raced Car #108 with the Benedictine College Motorsports team at the 2025–26 Formula SAE competition.",
@@ -476,10 +476,11 @@ const PORTFOLIO_DATA = {
       whatIBuilt:
         "Managed client requirements and budget end-to-end: designed a 3D-printed enclosure with a Raspberry Pi, camera, and custom lighting, built a Flask web interface with scheduling and Email/SMS alerts (plus offline retry), and wrote customer setup and troubleshooting documentation.",
       toolsSkills: [
-        "Client scope & budgeting",
-        "Raspberry Pi & Flask",
-        "3D-printed enclosure",
-        "Setup documentation"
+        "Raspberry Pi",
+        "Python & Flask",
+        "Enclosure CAD",
+        "Project Management",
+        "Technical Documentation"
       ],
       resultMetrics:
         "Built at home, shipped across the country, and deployed remotely by the client using written setup documentation — running scheduled gauge captures and automated email/text alerts.",
@@ -525,10 +526,10 @@ const PORTFOLIO_DATA = {
       whatIBuilt:
         "Engineered high-grip tires by rolling electrical tape into a sticky tube wound around the wheels (so the motors would stall before the tires ever slipped), shop-bent a cold-rolled steel wedge plow, 3D-printed a servo-sweeping ultrasonic turret, and wrote autonomous Arduino/C++ search and edge-avoidance code.",
       toolsSkills: [
-        "Traction optimization",
-        "Sheet-metal bending",
-        "3D-printed sensor turret",
-        "Arduino / C++"
+        "Sheet-Metal Fabrication",
+        "3D Printing",
+        "Arduino / C++",
+        "Autonomous Control"
       ],
       resultMetrics:
         "1st Place in the ENGR-1520 sumo competition; custom sticky-tape wheel wrap eliminated wheel slip completely (motors stalled before losing grip).",
@@ -569,108 +570,109 @@ const PORTFOLIO_DATA = {
   skillsMatrix: [
     {
       category: "Shop Machines & Fabrication",
-      lead: "Hands-on metalworking, machining & additive manufacturing",
+      lead: "Machining, metalworking, welding & additive manufacturing",
       groups: [
         {
           label: "Machining & Metal",
           chips: [
-            "CNC Milling / Machining",
+            "CNC Machining",
             "CNC & Manual Lathe",
             "MIG & TIG Welding",
             "Plasma Cutting",
             "Metal Casting",
-            "Sheet-Metal Bending",
-            "4140 Chromoly Fabrication"
+            "Sheet-Metal Fabrication",
+            "Tube Notching & Jigging"
           ]
         },
         {
-          label: "Additive & Wood",
+          label: "Additive & Shop",
           chips: [
-            "Extensive 3D Printing",
-            "Multi-Material Custom G-Code",
+            "3D Printing (FDM)",
+            "Rapid Prototyping",
             "Woodworking",
-            "1:1 Fixture & Jig Building"
+            "Fixture & Jig Design"
           ]
         }
       ]
     },
     {
       category: "CAD, Analysis & Simulation",
-      lead: "Parametric design, structural modeling & test validation",
+      lead: "Parametric modeling, engineering drawings & simulation",
       groups: [
         {
-          label: "CAD & Drawings",
+          label: "CAD & Mechanical Design",
           chips: [
             "Onshape",
             "Autodesk Inventor",
             "FreeCAD",
-            "Engineering Drawings",
-            "Custom Gear & Worm-Drive Design"
+            "Technical Drawings",
+            "Mechanism Design"
           ]
         },
         {
-          label: "Analysis",
+          label: "Analysis & Simulation",
           chips: [
             "MATLAB / Simulink",
-            "FEA",
-            "Force-Moment Analysis",
-            "Experimental Data Correlation",
-            "Parabolic Regression"
+            "Finite Element Analysis (FEA)",
+            "Statics & Structural Analysis",
+            "Flow-Rate Simulation",
+            "Data Analysis & Curve Fitting"
           ]
         }
       ]
     },
     {
       category: "Embedded, Controls & Robotics",
-      lead: "Custom PCBs, real-time kinematics & autonomous vehicles",
+      lead: "PCB design, microcontrollers, kinematics & autonomy",
       groups: [
         {
-          label: "Hardware & Platforms",
+          label: "Hardware & Electronics",
           chips: [
-            "Custom PCB Design & Soldering",
-            "Raspberry Pi Pico (MicroPython)",
-            "Raspberry Pi Zero 2 W",
+            "PCB Design & Soldering",
+            "Raspberry Pi",
             "ESP32",
             "Arduino",
-            "Control Panel Wiring & Sensors"
+            "Sensor Integration",
+            "Electrical Panel Wiring"
           ]
         },
         {
-          label: "Autonomy & Control",
+          label: "Controls & Autonomy",
           chips: [
+            "MicroPython",
             "ArduPilot & MAVLink",
-            "PID Feedback Control",
-            "Hand-Written Inverse Kinematics",
-            "AprilTag Computer Vision"
+            "PID Control",
+            "Inverse Kinematics",
+            "Computer Vision (AprilTag)"
           ]
         }
       ]
     },
     {
       category: "Software, Cloud & Leadership",
-      lead: "Production tooling, DevOps pipelines & team execution",
+      lead: "Diagnostics tooling, cloud infrastructure & team execution",
       groups: [
         {
           label: "Software & Cloud",
           chips: [
             "Python",
-            "Flask",
             "C++",
+            "Flask",
             "Docker",
             "AWS",
             "Infrastructure as Code (IaC)",
             "CI/CD Pipelines",
             "Git",
-            "AI-Assisted Engineering (Spec-Driven & Verified)"
+            "AI-Assisted Development"
           ]
         },
         {
-          label: "Leadership",
+          label: "Leadership & Delivery",
           chips: [
-            "FTC Team Co-Founder & Captain",
-            "CAD Migration & Training",
-            "Client Scoping & Budgeting",
-            "Technical Documentation"
+            "Team Leadership",
+            "Project Management",
+            "Technical Documentation",
+            "Client Communication"
           ]
         }
       ]

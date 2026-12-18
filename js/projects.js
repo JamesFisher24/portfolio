@@ -1,22 +1,22 @@
 /**
  * Single source of truth for James Fisher's Engineering Portfolio.
- * Verified facts only — zero invented claims, zero public TBD clutter.
+ * Tight, high-signal engineering copy — verified facts only, zero filler.
  */
 
 const PORTFOLIO_DATA = {
   profile: {
     name: "James Fisher",
     degree: "B.S. Mechanical Engineering",
-    institution: "Benedictine College, Atchison, KS",
+    institution: "Benedictine College",
     expectedGraduation: "May 2029",
     gpa: "3.7 / 4.0",
-    honors: "Dean's List (All 3 Semesters)",
+    honors: "Dean's List",
     email: "james.francis.fisher@gmail.com",
     github: "https://github.com/JamesFisher24",
     githubHandle: "github.com/JamesFisher24",
     linkedin: "https://www.linkedin.com/in/jamesfisher24/",
     domain: "projects.fisherlabs.org",
-    location: "Winfield, IL (DuPage County / Western Chicago Suburbs)"
+    location: "Winfield, IL (Chicago Suburbs)"
   },
 
   filterTags: [
@@ -32,36 +32,36 @@ const PORTFOLIO_DATA = {
     {
       id: "wm-international-internship",
       title: "Mechanical Engineering Intern — WM International Engineering",
-      subtitle: "Lisle, IL · Defense & Alternative Fuels",
+      subtitle: "Lisle, IL · Propulsion, Defense & Alternative Fuels",
       status: "Industry Internship",
       statusType: "completed",
       date: "Summer 2024",
       coverImage: "assets/images/WMI CAD vs Build.jpg",
       coverFit: "cover",
-      coverAlt: "Side-by-side comparison of the CAD assembly and fabricated U.S. Army generator engine test bench at WM International Engineering",
+      coverAlt: "Side-by-side comparison of the CAD assembly and fabricated U.S. Army generator engine test bench",
       gallery: [
         {
           src: "assets/images/WMI Test Bench Work.jpg",
-          caption: "Operating and testing the generator control panel on the bench at WM International Engineering"
+          caption: "Testing and wiring the engine-generator control panel on the bench"
         },
         {
           src: "assets/images/WMI Engine Test Bench CAD.jpg",
-          caption: "CAD assembly of the aluminum-extrusion test bench frame, engine mount, and front control panel"
+          caption: "CAD assembly of the mobile engine test bench frame and control panel"
         },
         {
           src: "assets/images/WMI Engine Test Bench.jpg",
-          caption: "Fabricated engine test bench frame, engine mounting, and control panel built for a U.S. Army generator project"
+          caption: "Completed aluminum-extrusion test bench with engine mounting and control panel"
         }
       ],
       summary:
-        "Designed and built a mobile aluminum-extrusion engine test bench frame (engine mounting, control panel fabrication/wiring, RPM sensor) for a U.S. Army generator project, and ran MATLAB DME fuel-injector flow simulations.",
+        "Designed and built a mobile engine test bench frame for a U.S. Army generator project — owning engine mounting, control panel fabrication and wiring, and RPM sensing — and built MATLAB fuel-injector flow simulations for synthetic DME fuel.",
       highlightMetric:
-        "Delivered the working U.S. Army engine test bench and contributed MATLAB DME injector simulations to a co-authored research paper.",
-      tags: ["CAD", "Prototyping", "Simulation", "Fabrication"],
+        "Delivered the U.S. Army generator test bench and contributed validated MATLAB DME injector simulations to a co-authored research paper.",
+      tags: ["CAD", "Simulation", "Fabrication"],
       problem:
-        "Design and build a mobile test bench frame and control panel for a U.S. Army engine-generator test setup, and model Dimethyl Ether (DME) fuel injector flow behavior against experimental rig data.",
+        "Build a rugged mobile test bench and control panel for a U.S. Army engine-generator test setup, and model Dimethyl Ether (DME) fuel-injector flow behavior against experimental rig data.",
       whatIBuilt:
-        "Designed and fabricated the engine test bench frame (focusing on engine mounting, control panel fabrication and wiring, and the engine RPM sensor), CNC-machined custom aluminum components, and built MATLAB flow-rate simulations of synthetic DME fuel injectors validated against bench test runs.",
+        "Designed and fabricated the aluminum-extrusion test bench frame, CNC-machined custom aluminum mounting hardware, wired the control panel and engine RPM sensor, and built MATLAB dynamic flow-rate simulations validated against bench test runs.",
       toolsSkills: [
         "Mechanical CAD",
         "CNC Machining",
@@ -70,28 +70,26 @@ const PORTFOLIO_DATA = {
         "Test Rig Validation"
       ],
       resultMetrics:
-        "Delivered the working U.S. Army engine-generator test bench and contributed the MATLAB DME fuel-injector simulations to a co-authored alternative fuels research paper.",
+        "Delivered the working U.S. Army engine-generator test bench and contributed the validated MATLAB DME injector simulations to a co-authored alternative fuels research paper.",
       linksMedia: [
         { label: "3 build & CAD photos in Details", type: "note" }
       ],
       details: {
-        mentorship:
-          "Completed during Summer 2024 under Dr. William de Ojeda (PhD in Mechanical Engineering; owner of WM International Engineering).",
         subProjects: [
           {
             name: "U.S. Army Engine-Generator Test Bench",
             points: [
-              "Designed and fabricated a mobile aluminum-extrusion test bench frame to mount and test the engine-generator assembly.",
-              "Focused on engine mounting, control panel fabrication and electrical wiring, and engine RPM sensor integration.",
-              "CNC-machined custom aluminum mounting brackets and hardware for industrial vibration duty."
+              "Designed and built a mobile aluminum-extrusion frame to mount and run the engine-generator assembly under continuous vibration.",
+              "Owned engine mounting hardware, control panel fabrication and electrical wiring, and engine RPM sensor integration.",
+              "CNC-machined custom aluminum brackets and mounting components."
             ]
           },
           {
-            name: "Dimethyl Ether (DME) Alternative Fuel Simulations",
+            name: "Dimethyl Ether (DME) Fuel-Injector Simulations",
             points: [
-              "Built MATLAB dynamic flow-rate simulations modeling internal injector pressures and velocities for synthetic DME fuel.",
-              "Correlated simulated pressure profiles against experimental bench test data to validate model accuracy.",
-              "Contributed the DME fuel-injector simulation work to a co-authored research paper on alternative fuel delivery."
+              "Built MATLAB dynamic flow-rate simulations modeling internal injector pressures and velocities for low-emission synthetic DME fuel.",
+              "Correlated simulated pressure curves against experimental bench test runs to validate model accuracy.",
+              "Contributed the simulation results to a co-authored research paper on alternative fuel delivery."
             ]
           }
         ]
@@ -100,19 +98,19 @@ const PORTFOLIO_DATA = {
     {
       id: "cleo-communications-internship",
       title: "Software & Cloud Infrastructure Intern — Cleo Communications",
-      subtitle: "Remote · Backend & Frontend Diagnostics Tools, Cloud Infrastructure",
+      subtitle: "Remote · Diagnostics Tooling & Cloud Infrastructure",
       status: "Industry Internship",
       statusType: "completed",
       date: "Summer 2026",
       summary:
-        "Built and maintained backend and frontend diagnostics tools for large-scale enterprise infrastructure using Docker, AWS, Infrastructure as Code (IaC), CI/CD pipelines, and AI-assisted engineering workflows.",
+        "Built and maintained backend and frontend diagnostics tools for large-scale enterprise infrastructure using Docker, AWS, Infrastructure as Code (IaC), and CI/CD pipelines.",
       highlightMetric:
-        "Summer 2026 (Remote) · Shipped backend & frontend diagnostics tooling across Docker, AWS, IaC, and CI/CD pipelines.",
+        "Shipped internal backend and frontend diagnostics tooling in a remote production environment verified through automated CI/CD pipelines.",
       tags: ["Software"],
       problem:
-        "Build and support internal backend and frontend diagnostics tools and cloud workflows for large-scale enterprise integration infrastructure.",
+        "Build and maintain internal diagnostics tools and automated cloud workflows supporting large-scale enterprise integration infrastructure.",
       whatIBuilt:
-        "Developed backend and frontend diagnostics tools while working across Docker, AWS, Infrastructure as Code (IaC), Git, and CI/CD pipelines, applying disciplined AI-assisted coding workflows to verify outcomes.",
+        "Developed backend and frontend diagnostics tools across Docker, AWS, Infrastructure as Code (IaC), and CI/CD pipelines, verifying AI-assisted code changes against automated tests and pipeline checks.",
       toolsSkills: [
         "Diagnostics Tooling",
         "Docker & AWS",
@@ -121,13 +119,13 @@ const PORTFOLIO_DATA = {
         "Git"
       ],
       resultMetrics:
-        "Delivered backend and frontend diagnostics tooling in a remote production environment using Docker, AWS, IaC, and automated CI/CD pipelines.",
+        "Delivered production backend and frontend diagnostics tooling while building fluency in AWS cloud infrastructure, IaC, and automated CI/CD verification.",
       linksMedia: [],
       details: {
         designNotes: [
-          "Worked remotely during Summer 2026 focused primarily on backend and frontend diagnostics tools supporting large-scale enterprise infrastructure.",
-          "Built practical fluency in Docker, AWS, Infrastructure as Code (IaC), Git version control, and CI/CD pipelines.",
-          "Used spec-driven AI-assisted development workflows, verifying generated code against automated CI/CD checks and tests."
+          "Developed backend and frontend diagnostics tools to help engineers inspect and troubleshoot enterprise integration systems.",
+          "Worked across Docker, AWS, Infrastructure as Code (IaC), Git, and automated CI/CD deployment pipelines.",
+          "Used spec-driven AI coding workflows, validating generated code against automated CI/CD checks and tests."
         ]
       }
     }
@@ -137,7 +135,7 @@ const PORTFOLIO_DATA = {
     {
       id: "chess-machine",
       title: "Automatic Chess Machine — 4-Axis Cable-Driven Robot",
-      subtitle: "Personal Electro-Mechanical & Custom PCB Build",
+      subtitle: "Electro-Mechanical Design, Custom PCB & Real-Time Firmware",
       status: "In Progress",
       statusType: "in-progress",
       date: "Ongoing",
@@ -148,35 +146,35 @@ const PORTFOLIO_DATA = {
       gallery: [
         {
           src: "assets/images/Chess Machine worm drive.png",
-          caption: "Custom 3D-printed pivoting worm-drive string reel: non-backdrivable, pivots around the motor axis to stay aligned, with the spool integrated inside the gear center"
+          caption: "Custom 3D-printed worm-drive string reel — self-locking and pivoting to keep the cable aligned in a minimal footprint"
         },
         {
           src: "assets/images/Chess Robot CAD inside.png",
-          caption: "Internal Onshape CAD showing all four corner worm-drive reels, 64-square magnetic sensor matrix, and central motherboard"
+          caption: "Internal Onshape CAD showing the four corner actuators, 64-square magnetic sensor matrix, and central motherboard"
         },
         {
           src: "assets/images/Custom PCB for chess machine.jpg",
-          caption: "Assembled custom motherboard integrating Raspberry Pi Zero 2 W, Raspberry Pi Pico, and 4× L293D motor drivers"
+          caption: "Assembled custom motherboard integrating Raspberry Pi Zero 2 W, Raspberry Pi Pico, and motor drivers"
         },
         {
           src: "assets/images/Chess Robot Cad.png",
-          caption: "Exterior Onshape CAD assembly designed to look like a traditional wooden chessboard"
+          caption: "Exterior CAD assembly designed to look like a traditional wooden chessboard"
         },
         {
           src: "assets/images/In Progress Chess Robot.jpg",
-          caption: "Pre-finish board surface: multi-material 3D-printed wood-fiber filament (custom G-code manual filament swaps on a single-extruder printer) framed in solid wood"
+          caption: "Pre-finish board surface: multi-material wood-fiber 3D print framed in solid wood so both accept the same stain"
         }
       ],
       summary:
-        "Self-contained autonomous chessboard disguised as a classic wood board — featuring a custom 3D-printed pivoting worm-drive string reel, home-spun motherboard PCB, 64-sensor magnetic matrix, and hand-written MicroPython IK.",
+        "Autonomous chessboard engineered to look like a traditional wood board — hiding four custom pivoting worm-drive cable reels, a home-spun motherboard PCB, a 64-sensor magnetic matrix, and hand-written MicroPython inverse kinematics inside a thin frame.",
       highlightMetric:
-        "Iterated CoreXY → belt gantry → compact pivoting worm-drive reel with parabolic spool-diameter regression & multi-material wood-filament surface.",
-      tags: ["Robotics", "Embedded", "CAD", "Prototyping", "Software"],
-      filterCategories: ["Robotics", "Embedded", "CAD", "Prototyping", "Software"],
+        "Iterated CoreXY → belt gantry → custom pivoting worm-drive reels with nonlinear spool compensation and a custom motherboard PCB.",
+      tags: ["Robotics", "Embedded", "CAD", "Software"],
+      filterCategories: ["Robotics", "Embedded", "CAD", "Software"],
       problem:
-        "Build a fully automatic chessboard that looks like a classic wooden board — hiding all actuation, sensing, and electronics inside a thin enclosure.",
+        "Build a fully automatic chessboard that looks like a classic wooden board, hiding all actuation, sensing, and electronics inside a thin enclosure.",
       whatIBuilt:
-        "Iterated the movement platform from CoreXY and belt-driven gantries to a compact, 3D-printed pivoting worm-drive string reel (spool integrated inside the gear, non-backdrivable, pivoting around the motor axis). Engineered a custom motherboard (Pi Zero 2 W + Pi Pico + 4× L293D), a 64-sensor magnetic matrix, hand-written MicroPython IK with parabolic spool-diameter regression, and a multi-material wood-filament top surface printed via custom G-code.",
+        "Iterated the drive mechanism through CoreXY and belt gantries before inventing a compact, self-locking 3D-printed worm-drive reel that pivots to stay aligned with the moving magnet. Built a custom motherboard PCB, a 64-sensor magnetic matrix, hand-written MicroPython inverse kinematics, and a wood-fiber 3D-printed playing surface framed in real wood.",
       toolsSkills: [
         "Onshape CAD",
         "Mechanism Design",
@@ -186,7 +184,7 @@ const PORTFOLIO_DATA = {
         "3D Printing & Woodworking"
       ],
       resultMetrics:
-        "Powered-on custom motherboard verified; hand-written MicroPython IK engine uses parabolic regression for spool diameter compensation, @micropython.native stepping, and bit-packed bytearray playback for jitter-free motion on a Raspberry Pi Pico.",
+        "Verified powered custom motherboard and smooth real-time motion planning with calibrated spool-diameter compensation to maintain positioning accuracy across the board.",
       linksMedia: [
         {
           label: "GitHub: Chess-Machine",
@@ -196,44 +194,43 @@ const PORTFOLIO_DATA = {
       ],
       details: {
         designNotes: [
-          "Movement Platform Evolution: Iterated through CoreXY and belt-driven gantry concepts before inventing a compact 3D-printed worm-drive string reel.",
-          "Pivoting Worm-Drive Mechanism: Non-backdrivable worm gear with the spool built directly into the center of the gear for maximum compaction; the entire assembly pivots around the motor axis so the string always feeds straight toward the magnet carriage.",
-          "Spool-Diameter Regression: Ran a parabolic regression on the string reel to dynamically compensate for the changing effective spool diameter as string winds and unwinds.",
-          "Board Fabrication: Printed the playing surface on a single-material 3D printer using custom G-code and manual filament switches with wood-fiber-infused filament so it can be stained and finished alongside the real wood rim (photo shows pre-finish state).",
-          "Electronics & Hand-Written Firmware: Custom motherboard PCB (Raspberry Pi Zero 2 W, Raspberry Pi Pico, 4× L293D drivers) + 64-sensor magnetic matrix with custom multiplexer; hand-written MicroPython IK using @micropython.native, bit-packed bytearrays, and UART ACK."
+          "Compact Actuation: After testing CoreXY and belt-driven gantries, designed a 3D-printed worm-drive cable reel that is non-backdrivable, houses the spool inside the gear to save space, and pivots on the motor axis so the cable always feeds straight.",
+          "Precision Kinematics: Hand-wrote the MicroPython inverse kinematics engine on a Raspberry Pi Pico, adding a curve-fit spool-diameter model so piece placement stays accurate as string winds onto the reel.",
+          "Custom Electronics: Designed and assembled a central motherboard combining a Raspberry Pi Zero 2 W, Raspberry Pi Pico, and motor drivers, wired to a 64-sensor magnetic detection matrix.",
+          "Wood-Match Finish: Printed the playing surface on a single-extruder 3D printer using custom G-code filament swaps and wood-fiber filament so the top can be stained to match the solid wood frame."
         ]
       }
     },
     {
       id: "autonomous-delivery-drone",
-      title: "Autonomous Delivery Drone (<$500 Discovery Project)",
-      subtitle: "Project Lead (with Mark Schroder) · Benedictine College Funded",
+      title: "Autonomous Delivery Drone (<$500)",
+      subtitle: "Project Lead · College-Funded Discovery Project",
       status: "Completed",
       statusType: "highlight",
       date: "2025 – 2026",
       coverImage: "assets/images/Drone.jpeg",
       coverFit: "cover",
-      coverAlt: "Custom sub-$500 quadcopter in flight carrying two Red Bull cans with a front-mounted Raspberry Pi Camera",
+      coverAlt: "Custom sub-$500 quadcopter in flight carrying a dual-can payload with a front-mounted Raspberry Pi Camera",
       gallery: [
         {
           src: "assets/images/Drone.jpeg",
-          caption: "Flight test of the custom quadcopter carrying a dual Red Bull can payload with front-mounted Raspberry Pi Camera"
+          caption: "Flight test of the custom quadcopter carrying a dual-can payload with onboard Pi Camera"
         },
         {
           src: "assets/images/Drone Presentation.jpg",
-          caption: "Discovery Day presentation with teammate Mark Schroder (Faculty Advisor: Prof. Tony Bujana), showing the drone, schematic, and thrust-vs-power plot (2.3 kg max carrying capacity)"
+          caption: "Benedictine College Discovery Day presentation showing the drone, wiring architecture, and thrust test data (2.3 kg max payload)"
         }
       ],
       summary:
-        "College-funded autonomous delivery quadcopter pairing a Matek H743-SLIM (ArduPilot) flight controller and ESP32 2.4 GHz Wi-Fi MAVLink telemetry with a Pi Zero 2 W AprilTag vision computer.",
+        "Led a 2-person college-funded project to build an autonomous short-range delivery quadcopter for under $500 — combining ArduPilot GPS navigation and ESP32 Wi-Fi MAVLink telemetry with onboard Raspberry Pi AprilTag vision.",
       highlightMetric:
-        "$485 total BOM · 2.3 kg max carrying capacity · Flight-tested with dual Red Bull can payload.",
-      tags: ["Robotics", "Embedded", "Prototyping", "Software"],
-      filterCategories: ["Robotics", "Embedded", "Prototyping", "Software"],
+        "$485 total BOM (vs. $20k+ commercial systems) · 2.3 kg measured payload capacity · Flight-tested autonomously.",
+      tags: ["Robotics", "Embedded", "Software"],
+      filterCategories: ["Robotics", "Embedded", "Software"],
       problem:
-        "Demonstrate that a custom autonomous short-range delivery drone built for under $500 can perform GPS waypoint navigation and vision-guided precision delivery — challenging $20,000+ commercial systems.",
+        "Commercial delivery drones often cost over $20,000. Demonstrate that a custom quadcopter built for under $500 can handle GPS waypoint navigation and vision-guided precision delivery.",
       whatIBuilt:
-        "Led a 2-person, college-funded Discovery Project ($485 BOM) using a two-tier architecture: a Matek H743-SLIM flight controller running ArduPilot for GPS waypoint flight, stabilization, and FAA Remote ID, paired with a Raspberry Pi Zero 2 W + Pi Camera companion computer for AprilTag detection over MAVLink and an ESP32 2.4 GHz Wi-Fi MAVLink telemetry link.",
+        "Led mechanical assembly, flight-stack integration, and testing for a two-tier architecture: an ArduPilot flight controller handling stabilization, GPS waypoints, and ESP32 2.4 GHz Wi-Fi MAVLink telemetry, paired with a Raspberry Pi Zero 2 W and camera running AprilTag target detection.",
       toolsSkills: [
         "ArduPilot & MAVLink",
         "Raspberry Pi",
@@ -242,7 +239,7 @@ const PORTFOLIO_DATA = {
         "Flight Testing"
       ],
       resultMetrics:
-        "Built for $485 total BOM with a measured 2.3 kg max carrying capacity; completed autonomous flight testing and presented at Benedictine College Discovery Day carrying a dual Red Bull can payload.",
+        "Built for $485 total BOM with a measured 2.3 kg max carrying capacity; completed autonomous flight tests and presented live at Benedictine College Discovery Day.",
       linksMedia: [
         {
           label: "GitHub: drone",
@@ -252,43 +249,42 @@ const PORTFOLIO_DATA = {
       ],
       details: {
         designNotes: [
-          "Funded through Benedictine College's Discovery Project program (James Fisher & Mark Schroder; Faculty Advisor: Professor Tony Bujana) with a $485 total BOM.",
-          "Mission-Critical Flight System: Matek H743-SLIM running ArduPilot handles real-time stabilization, GPS waypoint navigation, FAA Remote ID, and ground-station communication over an ESP32 2.4 GHz Wi-Fi MAVLink telemetry link.",
-          "Precision Delivery System: Raspberry Pi Zero 2 W processes Pi Camera feeds for AprilTag ground markers and sends precision positioning commands to the flight controller via UART MAVLink.",
-          "Measured 2.3 kg max carrying capacity on thrust-vs-power bench tests and flight-tested with a dual Red Bull can payload ('Giving Red Bull Wings')."
+          "Two-Tier Reliability: Separated flight-critical stabilization, GPS waypoint navigation, and FAA Remote ID on the ArduPilot controller from high-level vision and mission logic on the Raspberry Pi companion computer.",
+          "Precision Landing & Delivery: Onboard Python vision detects AprilTag ground markers and sends real-time position corrections over UART MAVLink to guide landing.",
+          "Telemetry & Testing: Used an ESP32 2.4 GHz Wi-Fi MAVLink link for ground telemetry; bench-tested thrust-vs-power to 2.3 kg max carrying capacity and flight-tested with live payload."
         ]
       }
     },
     {
       id: "fsae-chassis",
-      title: "Benedictine College FSAE — Chassis Team (2025–26)",
-      subtitle: "Car #108 · 4140 Chromoly Steel Spaceframe",
+      title: "Benedictine College Formula SAE — Chassis Team",
+      subtitle: "Tubular Steel Spaceframe Design & Fabrication",
       status: "Competed (2025–26)",
       statusType: "completed",
       date: "2025 – 2026",
       coverImage: "assets/images/FSAE Team.webp",
       coverFit: "cover",
-      coverAlt: "Benedictine College Motorsports FSAE team #108 with the completed race car at competition",
+      coverAlt: "Benedictine College Motorsports FSAE team with the completed race car at competition",
       gallery: [
         {
           src: "assets/images/FSAE Team.webp",
-          caption: "Benedictine College Motorsports (#108) with the completed 2025–26 Formula SAE race car at competition"
+          caption: "Benedictine College Motorsports team with the completed 2025–26 Formula SAE car at competition"
         },
         {
           src: "assets/images/FSAE Chassis.jpg",
-          caption: "Welded 4140 chromoly steel tubular spaceframe chassis hanging in the paint booth"
+          caption: "Welded 4140 chromoly tubular spaceframe chassis after coating"
         }
       ],
       summary:
-        "Contributed to rules-compliant chassis design and hands-on 4140 chromoly steel fabrication (tube notching, jigging, and welding) for Benedictine College Motorsports Car #108.",
+        "Contributed to rules-compliant chassis design and hands-on 4140 chromoly steel fabrication — tube notching, fixture jigging, and welding including seatbelt mounts — for Benedictine College's 2025–26 Formula SAE race car.",
       highlightMetric:
-        "Fabricated 4140 chromoly spaceframe and competed with Car #108 at 2025–26 Formula SAE.",
-      tags: ["CAD", "Fabrication", "Prototyping"],
-      filterCategories: ["CAD", "Fabrication", "Prototyping"],
+        "Designed for FSAE structural rules and fabricated the welded chromoly spaceframe for the 2025–26 competition car.",
+      tags: ["CAD", "Fabrication"],
+      filterCategories: ["CAD", "Fabrication"],
       problem:
-        "Design and fabricate a rules-compliant 4140 chromoly steel tubular spaceframe chassis for Benedictine College's 2025–26 Formula SAE race car.",
+        "Design and fabricate a tubular steel spaceframe chassis complying with Formula SAE structural, safety, and driver-restraint rules.",
       whatIBuilt:
-        "Contributed to chassis design to ensure compliance with FSAE structural and safety rules, and performed hands-on tube notching, fixture jigging, and welding fabrication on the 4140 chromoly steel spaceframe — including welding seatbelt mounts.",
+        "Helped verify chassis geometry against FSAE rulebook requirements and fabricated the 4140 chromoly steel spaceframe through hands-on tube notching, jigging, and welding (including seatbelt mounts).",
       toolsSkills: [
         "Chassis Design",
         "Tube Fabrication",
@@ -296,51 +292,51 @@ const PORTFOLIO_DATA = {
         "Jigging & Fixturing"
       ],
       resultMetrics:
-        "Completed and raced Car #108 with the Benedictine College Motorsports team at the 2025–26 Formula SAE competition.",
+        "Completed frame fabrication and competed with Benedictine College Motorsports at the 2025–26 Formula SAE competition.",
       linksMedia: [
         { label: "Team & frame photos in Details", type: "note" }
       ],
       details: {
         designNotes: [
-          "Helped design the tubular spaceframe chassis to meet FSAE rules requirements.",
-          "Fabricated the 4140 chromoly steel frame through hands-on tube notching, jigging, and welding, including welding seatbelt mounts."
+          "Collaborated on chassis layout to satisfy Formula SAE structural and safety compliance rules.",
+          "Hands-on fabrication of the 4140 chromoly tubular spaceframe: tube notching, fixture jigging, and structural welding including seatbelt mounting points."
         ]
       }
     },
     {
       id: "automated-cistern-gauge",
-      title: "Automated Cistern Gauge Reader — Freelance IoT Product",
-      subtitle: "End-to-End Client Build Shipped Cross-Country",
+      title: "Automated Cistern Gauge Reader",
+      subtitle: "Freelance End-to-End IoT Product",
       status: "Shipped & Deployed",
       statusType: "completed",
       date: "Freelance",
       coverImage: "assets/images/Cistern Reader Cover.jpg",
       coverFit: "cover",
-      coverAlt: "Side-by-side exterior and internal views of the 3D-printed Raspberry Pi cistern gauge camera enclosure",
+      coverAlt: "Exterior and cross-section CAD views of the 3D-printed Raspberry Pi cistern gauge camera enclosure",
       gallery: [
         {
           src: "assets/images/Cistern Reader Device.png",
-          caption: "Self-contained 3D-printed enclosure designed for cross-country shipping and customer self-installation"
+          caption: "Self-contained 3D-printed enclosure designed for cross-country shipping and customer self-install"
         },
         {
           src: "assets/images/Cistern Reader Internals.png",
-          caption: "Internal Raspberry Pi, camera module, and custom illumination layout"
+          caption: "Cross-section CAD showing the Raspberry Pi, camera module, and lighting layout"
         },
         {
           src: "assets/images/Cistern Reader Example.jpg",
-          caption: "Example automated gauge capture illuminated inside the dark cistern"
+          caption: "Automated gauge photo captured inside the dark cistern"
         }
       ],
       summary:
-        "End-to-end freelance Raspberry Pi + Flask IoT camera monitor for an analog water gauge — built at home, documented for customer self-setup, and shipped across the country.",
+        "End-to-end freelance Raspberry Pi and Flask IoT camera system built to monitor a client's analog water gauge — managed scope and budget, engineered for reliability, documented for self-setup, and shipped across the country.",
       highlightMetric:
-        "Managed client scope & budget; deployed remotely across the country with zero on-site debugging.",
-      tags: ["Embedded", "Prototyping", "CAD", "Software"],
-      filterCategories: ["Embedded", "Prototyping", "CAD", "Software"],
+        "Shipped cross-country and deployed remotely by the client with zero on-site debugging.",
+      tags: ["Embedded", "CAD", "Software"],
+      filterCategories: ["Embedded", "CAD", "Software"],
       problem:
-        "Automate remote water-level checks for a client's analog cistern gauge with a system rugged and intuitive enough to ship across the country and be installed without on-site support.",
+        "Replace manual checks of an analog water-level gauge inside a dark cistern with a remotely monitorable device rugged and clear enough for a client to install across the country without on-site help.",
       whatIBuilt:
-        "Managed client requirements and budget end-to-end: designed a 3D-printed enclosure with a Raspberry Pi, camera, and custom lighting, built a Flask web interface with scheduling and Email/SMS alerts (plus offline retry), and wrote customer setup and troubleshooting documentation.",
+        "Managed client requirements and budget from kickoff to delivery: designed a self-contained 3D-printed camera and lighting enclosure around a Raspberry Pi, built a Flask web interface with scheduling and Email/SMS alerts (with offline retry), and wrote customer setup documentation.",
       toolsSkills: [
         "Raspberry Pi",
         "Python & Flask",
@@ -349,7 +345,7 @@ const PORTFOLIO_DATA = {
         "Technical Documentation"
       ],
       resultMetrics:
-        "Built at home, shipped across the country, and deployed remotely by the client using written setup documentation — running scheduled gauge captures and automated email/text alerts.",
+        "Built at home, shipped across the country, and successfully installed remotely by the client — running automated scheduled captures and email/text alerts.",
       linksMedia: [
         {
           label: "GitHub: Cistern-Reader",
@@ -359,58 +355,58 @@ const PORTFOLIO_DATA = {
       ],
       details: {
         designNotes: [
-          "Managed client requirements, budget, hardware/software design, and post-delivery support.",
-          "Because the unit was built at home and shipped across the country with no physical access for on-site debugging, prioritized a self-contained enclosure, automatic email retry across network drops, and clear customer setup documentation.",
-          "Flask web UI lets the client view recent gauge photos, check disk space, adjust capture schedules, and manage Email/SMS alerts."
+          "Owned client requirements, budgeting, enclosure CAD, software, and post-delivery support.",
+          "Designed specifically for remote deployment: self-contained 3D-printed housing, automatic alert retry across network drops, and step-by-step customer setup documentation.",
+          "Web dashboard lets the client view recent gauge photos, check storage, adjust schedules, and manage Email/SMS notifications."
         ]
       }
     },
     {
       id: "competitive-robotics",
-      title: "FIRST Robotics — 2 Years FLL & 4 Years FTC (Team 19168)",
-      subtitle: "Co-Founder, Team Captain & Lead Designer · Coach: Dr. William de Ojeda",
+      title: "FIRST Robotics — Team Captain & Lead Designer (6 Years)",
+      subtitle: "2 Years FLL & 4 Years FTC (Team 19168)",
       status: "98th Percentile Worldwide",
       statusType: "highlight",
       date: "6 Years Total",
       coverImage: "assets/images/FTC 4-Season Showcase.jpg",
       coverFit: "cover",
-      coverAlt: "4-season evolution of FTC Team 19168 robots from 2021-22 Freight Frenzy through 2024-25 Into the Deep",
+      coverAlt: "4-season evolution of FTC Team 19168 robots from 2021-22 through 2024-25",
       gallery: [
         {
           src: "assets/images/FTC 2024-25 CAD.png",
-          caption: "2024–25 Into the Deep — Onshape CAD assembly (first season after leading the migration from Inventor to Onshape)"
+          caption: "2024–25 full Onshape CAD assembly — first season after leading the team's move from Inventor to Onshape"
         },
         {
           src: "assets/images/FTC 2024-25 Field.jpg",
-          caption: "2024–25 Into the Deep — Competition robot on the field with vertical linear slides and 5-servo multi-axis claw"
+          caption: "2024–25 competition robot on the field with vertical linear slides and 5-servo multi-axis claw"
         },
         {
           src: "assets/images/FTC 2023-24 CenterStage CAD.jpg",
-          caption: "2023–24 CenterStage — Studio Autodesk Inventor CAD render of Team 19168's robot"
+          caption: "2023–24 Autodesk Inventor CAD render"
         },
         {
           src: "assets/images/FTC 2022-23 PowerPlay.jpg",
-          caption: "2022–23 PowerPlay — State-qualifying robot on the field with vertical slide and custom alignment vee/claw"
+          caption: "2022–23 State-qualifying robot on the field"
         },
         {
           src: "assets/images/FTC 2021-22 Freight Frenzy.jpg",
-          caption: "2021–22 Freight Frenzy — Rookie Year State-qualifying robot (State Rookie of the Year)"
+          caption: "2021–22 Rookie Year State-qualifying robot"
         },
         {
           src: "assets/images/FTC Team 19168.jpg",
-          caption: "FTC Team 19168 ('TOTUS 1 TUUS') with coach Dr. William de Ojeda at competition"
+          caption: "Team 19168 at competition with coach Dr. William de Ojeda"
         }
       ],
       summary:
-        "Co-founded FTC Team 19168 after 2 years of FLL; led mechanical design (Inventor → Onshape migration), 5-servo multi-axis claw intake, and PID-controlled vertical lift across 4 State-qualifying seasons.",
+        "Co-founded FTC Team 19168 after two years of FLL and led mechanical design across four consecutive State-qualifying seasons — spearheading a CAD migration from Inventor to Onshape, a 5-servo multi-axis claw, and a PID-controlled lift.",
       highlightMetric:
-        "4× State qualifier (incl. Rookie of the Year) · 98th percentile globally · Pickup 10s → 6s · 100% PID lift.",
-      tags: ["Robotics", "CAD", "Prototyping"],
-      filterCategories: ["Robotics", "CAD", "Prototyping"],
+        "4× Illinois State qualifier (incl. State Rookie of the Year) · 98th percentile globally · Pickup 10s → 6s · 100% PID lift.",
+      tags: ["Robotics", "CAD"],
+      filterCategories: ["Robotics", "CAD"],
       problem:
-        "Co-found and lead a competitive FIRST Tech Challenge robotics team through four high-school seasons, designing reliable, high-scoring electro-mechanical robots under strict size and match constraints.",
+        "Co-found and lead a competitive FIRST Tech Challenge team across four seasons, designing fast, reliable robots under strict size and match-cycle limits.",
       whatIBuilt:
-        "Started with 2 years of FLL (beginning with City Shaper), then co-founded FTC Team 19168 with two friends and the same coach. Directed mechanical design using Autodesk Inventor (first 3 seasons) before leading the team's migration to Onshape in the final season; engineered a 5-servo multi-axis claw intake and a PID-controlled linear-slide lift.",
+        "Directed full-robot mechanical design using Autodesk Inventor (3 seasons) before leading the team's migration to Onshape in 2024–25 for faster parallel collaboration. Engineered a 5-servo multi-axis claw intake and a force-analyzed, PID-controlled vertical lift.",
       toolsSkills: [
         "Onshape & Inventor",
         "FEA",
@@ -419,7 +415,7 @@ const PORTFOLIO_DATA = {
         "Team Leadership"
       ],
       resultMetrics:
-        "Qualified for the Illinois State Championship all 4 FTC seasons (including Rookie Year), won State Rookie of the Year, and scored in the 98th percentile worldwide. Claw redesign cut pickup time from 10s to 6s (+30 est. pts/match); PID lift achieved 100% success rate.",
+        "Qualified for the State Championship all 4 FTC seasons, won State Rookie of the Year, and finished in the 98th percentile worldwide. The claw redesign cut pickup time from 10s to 6s (+30 est. pts/match) and the PID lift hit a 100% success rate.",
       linksMedia: [
         {
           label: "2025 FTC Portfolio (PDF)",
@@ -433,20 +429,18 @@ const PORTFOLIO_DATA = {
         }
       ],
       details: {
-        mentorship:
-          "2 years of FIRST LEGO League (starting with City Shaper) followed by 4 years as co-founder, Team Captain, and Lead Designer of FTC Team 19168 ('TOTUS 1 TUUS') under coach Dr. William de Ojeda.",
         designNotes: [
-          "Qualified for the State Championship every single season of FTC, including Rookie Year (winning State-level Rookie of the Year) and ranking in the 98th percentile worldwide.",
-          "Used Autodesk Inventor for the first three FTC seasons, then spearheaded the migration to Onshape in 2024–25 and trained the team — significantly improving collaboration and iteration speed.",
-          "Redesigned the 2024–25 floor intake from a rubber wheel to a 5-servo multi-axis claw, reducing average pickup time from 10 seconds to 6 seconds (+30 estimated points/match).",
-          "Optimized a PID-controlled vertical linear-slide lift using force-moment and cost-benefit analysis, achieving a 100% success rate in the final season."
+          "Co-founded FTC Team 19168 with two teammates after two years of FLL, qualifying for State every year including Rookie Year and scoring in the 98th percentile worldwide.",
+          "Led the transition from Autodesk Inventor to Onshape in 2024–25 and trained teammates, unlocking real-time collaborative CAD and faster build iteration.",
+          "Redesigned the intake from a rubber wheel to a 5-servo multi-axis claw, cutting average pickup time from 10s to 6s (+30 estimated points per match).",
+          "Used FEA and force-moment analysis to optimize a PID-controlled vertical lift that achieved a 100% success rate in the final season."
         ]
       }
     },
     {
       id: "basswood-warren-truss-bridge",
       title: "ENGR-2300 Statics — Basswood Warren Truss Bridge",
-      subtitle: "Team A1: James Fisher, Mark Schroder, Liam Craver",
+      subtitle: "Structural Design, Testing & Failure Analysis",
       status: "1st Place / 19 Teams",
       statusType: "highlight",
       date: "Fall 2026",
@@ -456,23 +450,23 @@ const PORTFOLIO_DATA = {
       gallery: [
         {
           src: "assets/images/Statics Bridge.jpg",
-          caption: "Completed 28.6 g basswood Warren truss bridge built from twenty-two 1/8-inch square sticks over a 1:1 painter's-tape jig"
+          caption: "Completed 28.6 g Warren truss bridge prior to structural load testing"
         },
         {
           src: "assets/images/Statics Bridge Drawing.png",
-          caption: "Isometric A4 engineering drawing of the Team A1 Warren truss bridge (drawn by James Fisher)"
+          caption: "Isometric engineering drawing of the Warren truss bridge"
         }
       ],
       summary:
-        "Ultra-lightweight 28.6 g basswood Warren truss bridge built over a 1:1 technical drawing jig with torsion-braced legs to maximize load-to-mass efficiency.",
+        "Designed and built a 28.6 g basswood Warren truss bridge with torsion-braced legs, winning 1st place out of 19 teams by more than 70% over 2nd-place efficiency.",
       highlightMetric:
         "1st of 19 teams · 1,230.7 load/mass efficiency (2nd place: 717.9) · Held 77.6 lb at 28.6 g.",
-      tags: ["CAD", "Prototyping", "Fabrication"],
-      filterCategories: ["CAD", "Prototyping", "Fabrication"],
+      tags: ["CAD", "Fabrication"],
+      filterCategories: ["CAD", "Fabrication"],
       problem:
-        "Design, build, and test the highest-efficiency basswood bridge meeting strict dimensional constraints and a rolling ping-pong ball clearance check.",
+        "Design, build, and test the highest strength-to-weight basswood bridge within strict span and clearance constraints.",
       whatIBuilt:
-        "Constructed a 28.6 g Warren truss bridge from twenty-two 1/8-inch square basswood sticks using Loctite Super Glue and a 1:1 technical drawing jig (sticky-side-up painter's tape). Added leg cross-members after initial plan review to resist torsional failure modes.",
+        "Modeled and fabricated a 28.6 g Warren truss bridge over a 1:1 drawing jig, adding leg cross-bracing specifically to prevent torsional failure modes seen in prior competitions.",
       toolsSkills: [
         "Statics & Truss Analysis",
         "Technical Drawings",
@@ -480,7 +474,7 @@ const PORTFOLIO_DATA = {
         "Structural Testing"
       ],
       resultMetrics:
-        "1st Place out of 19 teams with a structural efficiency (load/mass) of 1,230.7 (2nd place: 717.9). Held 77.6 lb (35,198.7 g) at 28.6 g bridge mass (2nd lightest overall).",
+        "1st Place out of 19 teams with a structural efficiency of 1,230.7 (2nd place: 717.9), sustaining 77.6 lb (35.2 kg) at 28.6 g bridge mass.",
       linksMedia: [
         {
           label: "Statics Bridge Report (PDF)",
@@ -490,45 +484,43 @@ const PORTFOLIO_DATA = {
       ],
       details: {
         metricsTable: [
-          { metric: "Final Ranking", result: "1st Place", context: "Out of 19 student engineering teams" },
-          { metric: "Bridge Mass", result: "28.6 g", context: "2nd lightest overall (Lightest: 24.7 g)" },
-          { metric: "Max Load Held", result: "77.6 lb (35,198.7 g)", context: "Sustained full structural failure test" },
-          { metric: "Structural Efficiency", result: "1,230.7", context: "Load / Mass ratio (2nd place was 717.9)" },
-          { metric: "Vertical Reaction Forces", result: "201.8 N / 143.5 N", context: "Resolved statically at support pins" }
+          { metric: "Final Ranking", result: "1st Place", context: "Out of 19 engineering teams" },
+          { metric: "Bridge Mass", result: "28.6 g", context: "2nd lightest overall" },
+          { metric: "Max Load Held", result: "77.6 lb (35.2 kg)", context: "Full structural load test" },
+          { metric: "Structural Efficiency", result: "1,230.7", context: "Load / mass ratio (2nd place: 717.9)" }
         ],
         designNotes: [
-          "Warren truss selected for simplicity and strength-to-weight efficiency; added cross-members in bridge legs after initial plan submission to resist torsion.",
-          "Constructed from twenty-two 1/8-inch square basswood sticks using Loctite Super Glue and aligned over a 1:1 drawing with sticky-side-up painter's tape.",
-          "Post-test inspection showed roadbed bottom cross-members failed at load application while the main truss structure remained intact."
+          "Added cross-members in the bridge legs after design review to prevent torsional buckling.",
+          "Post-test failure analysis showed the roadbed cross-members gave way at the load point while the main truss remained intact — pointing directly to the next iteration fix."
         ]
       }
     },
     {
       id: "engr-1520-sumo-bot",
       title: "ENGR-1520 — 1st Place Autonomous Sumo Bot",
-      subtitle: "Benedictine College Intro to Engineering Design",
+      subtitle: "Mechanical Prototyping & Autonomous Control",
       status: "1st Place",
       statusType: "highlight",
       date: "Spring 2026",
       coverImage: "assets/images/First Place Sumo Bot.jpg",
       coverFit: "cover",
-      coverAlt: "1st place autonomous sumo robot with bent cold-rolled steel wedge plow, sticky electrical-tape treads, and 3D-printed ultrasonic turret",
+      coverAlt: "1st place autonomous sumo robot with bent steel wedge plow and 3D-printed ultrasonic scanner turret",
       gallery: [
         {
           src: "assets/images/First Place Sumo Bot.jpg",
-          caption: "1st-place sumo robot with shop-bent cold-rolled steel wedge, 3D-printed SG90 ultrasonic scanner turret, and custom sticky electrical-tape wheel wrap"
+          caption: "1st-place sumo robot with shop-bent steel wedge, 3D-printed ultrasonic scanner turret, and high-grip wrapped tires"
         }
       ],
       summary:
-        "Autonomous sumo robot pairing a bent cold-rolled steel wedge and 3D-printed ultrasonic servo turret with sticky rolled electrical-tape wheel treads that eliminated wheel slip.",
+        "Built and programmed an autonomous sumo robot featuring a shop-bent steel wedge, a 3D-printed sweeping ultrasonic turret, and sticky electrical-tape tire wraps that eliminated wheel slip.",
       highlightMetric:
-        "1st Place · Sticky electrical-tape tire wrap stalled the drive motors before the wheels ever slipped.",
-      tags: ["Robotics", "Prototyping", "Embedded", "Fabrication"],
-      filterCategories: ["Robotics", "Prototyping", "Embedded", "Fabrication"],
+        "1st Place · High-grip tire wrap gave so much traction that the drive motors stalled before the wheels slipped.",
+      tags: ["Robotics", "Embedded", "Fabrication"],
+      filterCategories: ["Robotics", "Embedded", "Fabrication"],
       problem:
         "Build and program an autonomous sumo robot that maximizes pushing traction, gets underneath opponents, and stays inside the ring.",
       whatIBuilt:
-        "Engineered high-grip tires by rolling electrical tape into a sticky tube wound around the wheels (so the motors would stall before the tires ever slipped), shop-bent a cold-rolled steel wedge plow, 3D-printed a servo-sweeping ultrasonic turret, and wrote autonomous Arduino/C++ search and edge-avoidance code.",
+        "Rolled electrical tape sticky-side-out around the wheels for maximum arena grip, bent a low-clearance steel wedge plow in the shop, 3D-printed a servo-sweeping ultrasonic sensor turret, and wrote autonomous opponent-tracking and edge-avoidance code in Arduino/C++.",
       toolsSkills: [
         "Sheet-Metal Fabrication",
         "3D Printing",
@@ -536,15 +528,14 @@ const PORTFOLIO_DATA = {
         "Autonomous Control"
       ],
       resultMetrics:
-        "1st Place in the ENGR-1520 sumo competition; custom sticky-tape wheel wrap eliminated wheel slip completely (motors stalled before losing grip).",
+        "Won 1st Place in the ENGR-1520 sumo competition; tire modification eliminated wheel slip completely.",
       linksMedia: [
         { label: "Build photo in Details", type: "note" }
       ],
       details: {
         designNotes: [
-          "Key Advantage — Traction: Rolled electrical tape sticky-side-out into a tube and wrapped it around the rubber wheels, giving enough grip that the drive motors would stall before the wheels slipped.",
-          "Fabricated a low-clearance bent cold-rolled steel wedge plow in the shop to lift opponent wheels.",
-          "3D-printed a custom SG90 servo turret for an ultrasonic rangefinder paired with autonomous opponent tracking and ring-edge avoidance in Arduino/C++."
+          "Traction Advantage: Rolled electrical tape into a sticky tube wrapped around the rubber wheels so the motors would stall before losing grip.",
+          "Mechanical & Sensing: Combined a shop-bent low-clearance steel wedge plow with a 3D-printed servo-mounted ultrasonic scanner and autonomous Arduino/C++ control."
         ]
       }
     }

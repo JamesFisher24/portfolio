@@ -333,7 +333,7 @@
       "</div>" +
       '<div class="edu-stat-badge">' +
       '<span class="edu-gpa">3.7</span>' +
-      '<span class="edu-gpa-label">GPA &middot; Dean\'s List (3/3)</span>' +
+      '<span class="edu-gpa-label">GPA &middot; Dean\'s List</span>' +
       "</div>" +
       "</div>" +
       '<div class="edu-group">' +
@@ -511,6 +511,17 @@
           subHtml +
           "</div>"
       );
+    } else if (d.designNotes && d.designNotes.length) {
+      const notes = d.designNotes
+        .map(function (note) {
+          return "<li>" + escapeHtml(note) + "</li>";
+        })
+        .join("");
+      sections.push(
+        '<div class="modal-section"><h3>What I Built &amp; Engineering Highlights</h3><ul>' +
+          notes +
+          "</ul></div>"
+      );
     } else {
       sections.push(
         '<div class="modal-section">' +
@@ -549,19 +560,6 @@
           "<tbody>" +
           rows +
           "</tbody></table></div>"
-      );
-    }
-
-    if (d.designNotes && d.designNotes.length) {
-      const notes = d.designNotes
-        .map(function (note) {
-          return "<li>" + escapeHtml(note) + "</li>";
-        })
-        .join("");
-      sections.push(
-        '<div class="modal-section"><h3>Engineering Notes &amp; Highlights</h3><ul>' +
-          notes +
-          "</ul></div>"
       );
     }
 

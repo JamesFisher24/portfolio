@@ -166,7 +166,7 @@ const PORTFOLIO_DATA = {
         }
       ],
       summary:
-        "Autonomous chessboard engineered to look like a traditional wood board — hiding four custom pivoting worm-drive cable reels, a home-spun motherboard PCB, a 64-sensor magnetic matrix, and hand-written MicroPython inverse kinematics inside a thin frame.",
+        "Autonomous chessboard engineered to look like a traditional wood board — hiding four custom pivoting worm-drive cable reels, a custom-designed motherboard PCB, a 64-sensor magnetic matrix, and hand-written MicroPython inverse kinematics inside a thin frame.",
       highlightMetric:
         "Iterated CoreXY → belt gantry → custom pivoting worm-drive reels with nonlinear spool compensation and a custom motherboard PCB.",
       tags: ["Robotics", "Embedded", "CAD", "Software"],
@@ -259,16 +259,16 @@ const PORTFOLIO_DATA = {
       id: "fsae-chassis",
       title: "Benedictine College Formula SAE — Chassis Team",
       subtitle: "Tubular Steel Spaceframe Design & Fabrication",
-      status: "Competed (2025–26)",
+      status: "2025–26 Season",
       statusType: "completed",
       date: "2025 – 2026",
       coverImage: "assets/images/FSAE Team.webp",
       coverFit: "cover",
-      coverAlt: "Benedictine College Motorsports FSAE team with the completed race car at competition",
+      coverAlt: "Benedictine College Motorsports FSAE team with the 2025–26 car",
       gallery: [
         {
           src: "assets/images/FSAE Team.webp",
-          caption: "Benedictine College Motorsports team with the completed 2025–26 Formula SAE car at competition"
+          caption: "Benedictine College Motorsports team with the 2025–26 Formula SAE car"
         },
         {
           src: "assets/images/FSAE Chassis.jpg",
@@ -278,7 +278,7 @@ const PORTFOLIO_DATA = {
       summary:
         "Contributed to rules-compliant chassis design and hands-on 4140 chromoly steel fabrication — tube notching, fixture jigging, and welding including seatbelt mounts — for Benedictine College's 2025–26 Formula SAE race car.",
       highlightMetric:
-        "Designed for FSAE structural rules and fabricated the welded chromoly spaceframe for the 2025–26 competition car.",
+        "Designed for FSAE structural rules and fabricated the welded 4140 chromoly tubular spaceframe.",
       tags: ["CAD", "Fabrication"],
       filterCategories: ["CAD", "Fabrication"],
       problem:
@@ -292,7 +292,7 @@ const PORTFOLIO_DATA = {
         "Jigging & Fixturing"
       ],
       resultMetrics:
-        "Completed frame fabrication and competed with Benedictine College Motorsports at the 2025–26 Formula SAE competition.",
+        "Completed fabrication of the welded 4140 chromoly tubular spaceframe chassis for Benedictine College Motorsports' 2025–26 Formula SAE car.",
       linksMedia: [
         { label: "Team & frame photos in Details", type: "note" }
       ],
@@ -312,15 +312,15 @@ const PORTFOLIO_DATA = {
       date: "Freelance",
       coverImage: "assets/images/Cistern Reader Cover.jpg",
       coverFit: "cover",
-      coverAlt: "Exterior and cross-section CAD views of the 3D-printed Raspberry Pi cistern gauge camera enclosure",
+      coverAlt: "Exterior and cross-section CAD views of the PVC pipe and 3D-printed Raspberry Pi cistern gauge enclosure",
       gallery: [
         {
           src: "assets/images/Cistern Reader Device.png",
-          caption: "Self-contained 3D-printed enclosure designed for cross-country shipping and customer self-install"
+          caption: "Self-contained PVC pipe and endcap enclosure with 3D-printed components, designed for cross-country shipping and customer self-install"
         },
         {
           src: "assets/images/Cistern Reader Internals.png",
-          caption: "Cross-section CAD showing the Raspberry Pi, camera module, and lighting layout"
+          caption: "Cross-section CAD showing the Raspberry Pi mounted inside the PVC and 3D-printed housing"
         },
         {
           src: "assets/images/Cistern Reader Example.jpg",
@@ -336,7 +336,7 @@ const PORTFOLIO_DATA = {
       problem:
         "Replace manual checks of an analog water-level gauge inside a dark cistern with a remotely monitorable device rugged and clear enough for a client to install across the country without on-site help.",
       whatIBuilt:
-        "Managed client requirements and budget from kickoff to delivery: designed a self-contained 3D-printed camera and lighting enclosure around a Raspberry Pi, built a Flask web interface with scheduling and Email/SMS alerts (with offline retry), and wrote customer setup documentation.",
+        "Managed client requirements and budget from kickoff to delivery: designed a self-contained PVC pipe and endcap enclosure with 3D-printed internal mounts around a Raspberry Pi, camera, and internal lighting, built a Flask web interface with scheduling and Email/SMS alerts (with offline retry), and wrote customer setup documentation.",
       toolsSkills: [
         "Raspberry Pi",
         "Python & Flask",
@@ -356,7 +356,7 @@ const PORTFOLIO_DATA = {
       details: {
         designNotes: [
           "Owned client requirements, budgeting, enclosure CAD, software, and post-delivery support.",
-          "Designed specifically for remote deployment: self-contained 3D-printed housing, automatic alert retry across network drops, and step-by-step customer setup documentation.",
+          "Designed specifically for remote deployment: rugged PVC pipe and endcap housing with 3D-printed mounts, automatic alert retry across network drops, and step-by-step customer setup documentation.",
           "Web dashboard lets the client view recent gauge photos, check storage, adjust schedules, and manage Email/SMS notifications."
         ]
       }
@@ -398,7 +398,7 @@ const PORTFOLIO_DATA = {
         }
       ],
       summary:
-        "Co-founded FTC Team 19168 after two years of FLL and led mechanical design across four consecutive State-qualifying seasons — spearheading a CAD migration from Inventor to Onshape, a 5-servo multi-axis claw, and a PID-controlled lift.",
+        "Co-founded FTC Team 19168 after two years of FLL and led mechanical design across four consecutive State-qualifying seasons — spearheading a CAD migration from Inventor to Onshape, a 5-servo multi-axis claw, and a PID-controlled robot pullup lift.",
       highlightMetric:
         "4× Illinois State qualifier (incl. State Rookie of the Year) · 98th percentile globally · Pickup 10s → 6s · 100% PID lift.",
       tags: ["Robotics", "CAD"],
@@ -406,7 +406,7 @@ const PORTFOLIO_DATA = {
       problem:
         "Co-found and lead a competitive FIRST Tech Challenge team across four seasons, designing fast, reliable robots under strict size and match-cycle limits.",
       whatIBuilt:
-        "Directed full-robot mechanical design using Autodesk Inventor (3 seasons) before leading the team's migration to Onshape in 2024–25 for faster parallel collaboration. Engineered a 5-servo multi-axis claw intake and a force-analyzed, PID-controlled vertical lift.",
+        "Directed full-robot mechanical design using Autodesk Inventor (3 seasons) before leading the team's migration to Onshape in 2024–25 for faster parallel collaboration. Engineered a 5-servo multi-axis claw intake and a force-analyzed, PID-controlled robot pullup lift.",
       toolsSkills: [
         "Onshape & Inventor",
         "FEA",
@@ -433,7 +433,7 @@ const PORTFOLIO_DATA = {
           "Co-founded FTC Team 19168 with two teammates after two years of FLL, qualifying for State every year including Rookie Year and scoring in the 98th percentile worldwide.",
           "Led the transition from Autodesk Inventor to Onshape in 2024–25 and trained teammates, unlocking real-time collaborative CAD and faster build iteration.",
           "Redesigned the intake from a rubber wheel to a 5-servo multi-axis claw, cutting average pickup time from 10s to 6s (+30 estimated points per match).",
-          "Used FEA and force-moment analysis to optimize a PID-controlled vertical lift that achieved a 100% success rate in the final season."
+          "Used FEA and force-moment analysis to optimize a PID-controlled robot pullup lift that achieved a 100% success rate in the final season."
         ]
       }
     },
@@ -508,7 +508,7 @@ const PORTFOLIO_DATA = {
       gallery: [
         {
           src: "assets/images/First Place Sumo Bot.jpg",
-          caption: "1st-place sumo robot with shop-bent steel wedge, 3D-printed ultrasonic scanner turret, and high-grip wrapped tires"
+          caption: "1st-place sumo robot with shop-bent steel wedge and 3D-printed ultrasonic scanner turret (prior to adding the high-grip electrical-tape tire wrap)"
         }
       ],
       summary:
@@ -529,9 +529,7 @@ const PORTFOLIO_DATA = {
       ],
       resultMetrics:
         "Won 1st Place in the ENGR-1520 sumo competition; tire modification eliminated wheel slip completely.",
-      linksMedia: [
-        { label: "Build photo in Details", type: "note" }
-      ],
+      linksMedia: [],
       details: {
         designNotes: [
           "Traction Advantage: Rolled electrical tape into a sticky tube wrapped around the rubber wheels so the motors would stall before losing grip.",
@@ -599,7 +597,6 @@ const PORTFOLIO_DATA = {
           chips: [
             "Onshape",
             "Autodesk Inventor",
-            "FreeCAD",
             "Technical Drawings",
             "Mechanism Design"
           ]
@@ -608,6 +605,7 @@ const PORTFOLIO_DATA = {
           label: "Analysis & Simulation",
           chips: [
             "MATLAB / Simulink",
+            "Minitab",
             "Finite Element Analysis (FEA)",
             "Statics & Structural Analysis",
             "Flow-Rate Simulation",

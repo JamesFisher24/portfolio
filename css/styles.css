@@ -158,7 +158,7 @@ a:hover {
 
 /* Hero */
 .hero {
-  padding: 72px 0 64px;
+  padding: 56px 0 48px;
   border-bottom: 1px solid var(--border);
 }
 
@@ -197,7 +197,7 @@ a:hover {
   display: flex;
   flex-wrap: wrap;
   gap: 12px;
-  margin-bottom: 44px;
+  margin-bottom: 0;
 }
 
 .btn {
@@ -238,33 +238,9 @@ a:hover {
   border-color: var(--ink);
 }
 
-.hero-meta {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 24px;
-  margin: 0;
-  padding-top: 28px;
-  border-top: 1px solid var(--border);
-}
-
-.meta-item dt {
-  font-family: var(--font-mono);
-  font-size: 0.74rem;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  color: var(--ink-subtle);
-  margin-bottom: 6px;
-}
-
-.meta-item dd {
-  margin: 0;
-  font-size: 0.92rem;
-  color: var(--ink-muted);
-}
-
 /* Sections */
 .section {
-  padding: 72px 0;
+  padding: 60px 0;
   border-bottom: 1px solid var(--border);
 }
 
@@ -811,7 +787,7 @@ a:hover {
   display: grid;
   grid-template-columns: 1fr 1.05fr;
   gap: 36px;
-  align-items: start;
+  align-items: center;
 }
 
 .about-narrative h3 {
@@ -824,38 +800,6 @@ a:hover {
 .about-narrative p {
   margin: 0 0 16px;
   color: var(--ink-muted);
-}
-
-.about-cta-card {
-  margin-top: 24px;
-  padding: 20px 22px;
-  background: var(--bg-alt);
-  border: 1px solid var(--border);
-  border-left: 3px solid var(--accent);
-  border-radius: var(--radius-md);
-  display: grid;
-  gap: 14px;
-}
-
-.about-cta-kicker {
-  margin: 0 0 4px !important;
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  color: var(--accent) !important;
-}
-
-.about-cta-text {
-  margin: 0 !important;
-  font-size: 0.9rem;
-  color: var(--ink) !important;
-}
-
-.about-cta-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
 }
 
 .education-card {
@@ -968,7 +912,7 @@ a:hover {
 /* Footer */
 .site-footer {
   padding: 36px 0;
-  background: var(--bg);
+  background: var(--bg-alt);
 }
 
 .footer-inner {
@@ -1384,7 +1328,6 @@ a:hover {
 
 /* Responsive */
 @media (max-width: 860px) {
-  .hero-meta,
   .projects-grid,
   .coursework-grid,
   .skills-grid-2x2,

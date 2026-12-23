@@ -143,19 +143,6 @@ a:hover {
   text-decoration: none;
 }
 
-.site-nav .nav-cta {
-  padding: 6px 12px;
-  border: 1px solid var(--border-strong);
-  border-radius: var(--radius-sm);
-  color: var(--ink);
-  background: var(--surface);
-}
-
-.site-nav .nav-cta:hover {
-  border-color: var(--accent);
-  color: var(--accent);
-}
-
 /* Hero */
 .hero {
   padding: 56px 0 48px;
@@ -1160,179 +1147,12 @@ a:hover {
   background: var(--surface);
 }
 
-/* Summary Page Screen Preview */
-.summary-page {
-  background: #ecece7;
-}
-
-.summary-toolbar {
-  position: sticky;
-  top: 0;
-  z-index: 30;
-  background: rgba(250, 250, 248, 0.95);
-  border-bottom: 1px solid var(--border-strong);
-  padding: 12px 0;
-}
-
-.summary-toolbar-inner {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  flex-wrap: wrap;
-}
-
-.back-link {
-  font-weight: 500;
-  font-size: 0.9rem;
-}
-
-.toolbar-actions {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  flex-wrap: wrap;
-}
-
-.toolbar-hint {
-  font-family: var(--font-mono);
-  font-size: 0.76rem;
-  color: var(--ink-subtle);
-}
-
-.sheet {
-  width: min(8.5in, calc(100% - 32px));
-  margin: 28px auto 48px;
-  padding: 0.55in 0.6in;
-  background: #fff;
-  border: 1px solid var(--border-strong);
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
-  font-size: 10pt;
-  line-height: 1.45;
-}
-
-.sheet-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-start;
-  gap: 16px;
-  padding-bottom: 10px;
-  border-bottom: 2px solid var(--ink);
-  margin-bottom: 12px;
-}
-
-.sheet-name {
-  margin: 0 0 2px;
-  font-family: var(--font-serif);
-  font-size: 21pt;
-  font-weight: 600;
-  line-height: 1.1;
-}
-
-.sheet-role {
-  margin: 0;
-  font-size: 9.5pt;
-  color: var(--ink-muted);
-}
-
-.sheet-contact {
-  text-align: right;
-  font-size: 9pt;
-  line-height: 1.4;
-}
-
-.sheet-contact p {
-  margin: 0;
-}
-
-.sheet-banner {
-  padding: 8px 10px;
-  background: var(--bg);
-  border: 1px solid var(--border);
-  margin-bottom: 14px;
-  font-size: 9.2pt;
-}
-
-.sheet-banner p {
-  margin: 0;
-}
-
-.sheet-section {
-  margin-bottom: 14px;
-}
-
-.sheet-section h2 {
-  margin: 0 0 8px;
-  padding-bottom: 3px;
-  border-bottom: 1px solid var(--border-strong);
-  font-family: var(--font-mono);
-  font-size: 8.5pt;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  color: var(--accent);
-}
-
-.sheet-entry {
-  margin-bottom: 10px;
-  break-inside: avoid;
-}
-
-.sheet-entry:last-child {
-  margin-bottom: 0;
-}
-
-.sheet-entry-head {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  gap: 12px;
-}
-
-.sheet-entry h3 {
-  margin: 0;
-  font-size: 10.2pt;
-  font-weight: 600;
-}
-
-.sheet-date {
-  font-family: var(--font-mono);
-  font-size: 8pt;
-  color: var(--ink-subtle);
-  white-space: nowrap;
-}
-
-.sheet-sub {
-  margin: 1px 0 4px;
-  font-size: 8.8pt;
-  color: var(--ink-subtle);
-}
-
-.sheet-entry ul,
-.compact-list {
-  margin: 4px 0 0;
-  padding-left: 16px;
-}
-
-.sheet-entry li,
-.compact-list li {
-  margin-bottom: 3px;
-  font-size: 9.2pt;
-  color: var(--ink-muted);
-}
-
-.sheet-two-col {
-  display: grid;
-  grid-template-columns: 1.1fr 0.9fr;
-  gap: 20px;
-}
-
 /* Responsive */
 @media (max-width: 860px) {
   .projects-grid,
   .coursework-grid,
   .skills-grid-2x2,
   .about-layout,
-  .sheet-two-col,
   .modal-gallery,
   .experience-card.has-media,
   .experience-card.no-media,
@@ -1362,17 +1182,5 @@ a:hover {
 
   .section {
     padding: 48px 0;
-  }
-
-  .sheet {
-    padding: 24px 20px;
-  }
-
-  .sheet-header {
-    flex-direction: column;
-  }
-
-  .sheet-contact {
-    text-align: left;
   }
 }

@@ -208,6 +208,7 @@ const PORTFOLIO_DATA = {
       status: "Completed",
       statusType: "highlight",
       date: "2025 – 2026",
+      featured: true,
       coverImage: "assets/images/Drone.jpeg",
       coverFit: "cover",
       coverAlt: "Custom sub-$500 quadcopter in flight carrying a dual-can payload with a front-mounted Raspberry Pi Camera",
@@ -300,6 +301,61 @@ const PORTFOLIO_DATA = {
         designNotes: [
           "Collaborated on chassis layout to satisfy Formula SAE structural and safety compliance rules.",
           "Hands-on fabrication of the 4140 chromoly tubular spaceframe: tube notching, fixture jigging, and structural welding including seatbelt mounting points."
+        ]
+      }
+    },
+    {
+      id: "satpass-rf-lab",
+      title: "SatPass RF Lab — VHF Weather Satellite Ground Station & 3D RF Analyzer",
+      subtitle: "DIY RHCP Turnstile Antenna, SDR Decoding & 3D LiDAR/EM Modeling",
+      status: "Open Source",
+      statusType: "completed",
+      date: "2026",
+      coverImage: "assets/images/SatPass RF Lab.jpg",
+      coverFit: "cover",
+      coverAlt: "SatPass RF Lab 3D Three.js interface showing USGS 3DEP LiDAR trees, buildings, VHF antenna radiation lobes, satellite pass arc, and measured vs. modeled gain curve",
+      gallery: [
+        {
+          src: "assets/images/SatPass RF Lab.jpg",
+          caption: "SatPass RF Lab 3D interface: USGS 3DEP LiDAR trees and buildings, modeled crossed-turnstile radiation lobes, pass arc, and Auto-Fit gain-vs-elevation telemetry"
+        },
+        {
+          src: "assets/images/METEOR M2-4 Gulf Pass.jpg",
+          caption: "Live METEOR M2-4 LRPT weather satellite imagery decoded over the U.S. and Gulf of Mexico (Panama City Beach, FL — May 23, 2026)"
+        }
+      ],
+      summary:
+        "Built a DIY RHCP crossed-turnstile antenna and RTL-SDR VHF ground station to receive live METEOR and NOAA weather satellites, then engineered an open-source 3D Three.js + Python RF analyzer that validates real IQ recordings against 3D LiDAR/OSM site obstructions and EM ground-bounce physics.",
+      highlightMetric:
+        "Decoded full-color METEOR M2-4 imagery (Great Lakes to Gulf of Mexico) and validated real ground-bounce nulls & 3D LiDAR obstructions against analytical EM antenna models.",
+      tags: ["Software", "Embedded"],
+      filterCategories: ["Software", "Embedded"],
+      problem:
+        "137 MHz VHF weather-satellite passes experience sharp signal fades from nearby buildings, trees, and ground-reflection nulls. Needed both a capable DIY VHF receiving setup and an interactive way to correlate live SDR pass recordings with real 3D site geometry and antenna radiation physics.",
+      whatIBuilt:
+        "Built a right-hand circularly polarized (RHCP) crossed-turnstile antenna (and experimented with V-dipole configurations) paired with an RTL-SDR to capture and decode live METEOR M2-3/M2-4 LRPT and NOAA APT passes. Engineered SatPass RF Lab — a zero-build local Python server and Three.js 3D studio that loads USGS 3DEP LiDAR/FEMA and OpenStreetMap 3D geometry, flags line-of-sight and 0.6× Fresnel zone hits, Doppler-locks .ziq/.wav IQ recordings via SGP4, and auto-fits 5 analytical EM antenna models with soil ground-bounce physics.",
+      toolsSkills: [
+        "RF & VHF Antennas",
+        "Python & DSP (NumPy/SciPy)",
+        "Three.js / WebGL",
+        "SGP4 & LiDAR / OSM",
+        "RTL-SDR & SatDump"
+      ],
+      resultMetrics:
+        "Decoded crisp multi-state METEOR M2-4 weather satellite imagery spanning the Great Lakes to the Gulf of Mexico (including a standout pass from Panama City Beach, FL), validated measured ground-bounce nulls and building/tree obstructions against 3D LiDAR + EM predictions, and shipped an MIT-licensed open-source tool with automated Python and Node.js test suites.",
+      linksMedia: [
+        {
+          label: "GitHub: satpass-rf-lab",
+          url: "https://github.com/JamesFisher24/satpass-rf-lab",
+          type: "link"
+        }
+      ],
+      details: {
+        designNotes: [
+          "DIY RF Hardware & Live Reception: Fabricated an RHCP crossed-turnstile antenna and tested V-dipole setups with an RTL-SDR to capture 137 MHz METEOR M2-3/M2-4 LRPT and NOAA APT downlinks — decoding full-color passes including a May 2026 Gulf of Mexico pass from Panama City Beach, FL.",
+          "3D Site Obstructions & Fresnel Clearance: Ingests real building footprints and tree canopy from USGS 3DEP LiDAR + FEMA USA Structures or OpenStreetMap 3D, evaluating 360° horizon profiles, line-of-sight blockages, and 0.6× First Fresnel Zone hits, with mask exports for Gpredict, SatDump, and Look4Sat.",
+          "IQ Baseband DSP & Doppler Time-Lock: Reads SatDump .ziq (zstd/raw int8/int16/float32) and 2-channel .wav SDR recordings, locks timestamps to UTC via SGP4 carrier Doppler fitting (iq²/iq⁴ recovery), and plots SNR, FSPL-normalized relative gain, residuals, and a 96-bin waterfall.",
+          "Analytical EM Antenna Modeling & Auto-Fit: Models radiation lobes and soil ground-bounce nulls across 5 antenna types (Crossed Turnstile with optional λ/4 reflector, 120° V-Dipole, QFH, Horizontal/Vertical Dipoles), auto-fits antenna parameters to measured pass data, and supports A/B pass comparison and 72-hour 3D pass prediction."
         ]
       }
     },
@@ -609,6 +665,7 @@ const PORTFOLIO_DATA = {
             "Finite Element Analysis (FEA)",
             "Statics & Structural Analysis",
             "Flow-Rate Simulation",
+            "RF / EM Modeling",
             "Data Analysis & Curve Fitting"
           ]
         }
@@ -626,7 +683,8 @@ const PORTFOLIO_DATA = {
             "ESP32",
             "Arduino",
             "Sensor Integration",
-            "Electrical Panel Wiring"
+            "Electrical Panel Wiring",
+            "SDR & VHF Antennas"
           ]
         },
         {
@@ -651,6 +709,7 @@ const PORTFOLIO_DATA = {
             "Python",
             "C++",
             "Flask",
+            "Three.js / WebGL",
             "Docker",
             "AWS",
             "Infrastructure as Code (IaC)",

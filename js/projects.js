@@ -307,7 +307,7 @@ const PORTFOLIO_DATA = {
     {
       id: "satpass-rf-lab",
       title: "SatPass RF Lab — VHF Weather Satellite Ground Station & 3D RF Analyzer",
-      subtitle: "DIY RHCP Turnstile Antenna, SDR Decoding & 3D LiDAR/EM Modeling",
+      subtitle: "Custom-Built 3D RF Analyzer, DIY RHCP Turnstile Antenna & SDR Decoding",
       status: "Open Source",
       statusType: "completed",
       date: "2026",
@@ -317,7 +317,7 @@ const PORTFOLIO_DATA = {
       gallery: [
         {
           src: "assets/images/SatPass RF Lab.jpg",
-          caption: "SatPass RF Lab 3D interface: USGS 3DEP LiDAR trees and buildings, modeled crossed-turnstile radiation lobes, pass arc, and Auto-Fit gain-vs-elevation telemetry"
+          caption: "Custom-built SatPass RF Lab 3D interface: USGS 3DEP LiDAR trees and buildings, modeled crossed-turnstile radiation lobes, pass arc, and Auto-Fit gain-vs-elevation telemetry"
         },
         {
           src: "assets/images/RHCP Turnstile Antenna.jpg",
@@ -329,7 +329,7 @@ const PORTFOLIO_DATA = {
         }
       ],
       summary:
-        "Built a DIY RHCP crossed-turnstile antenna and RTL-SDR VHF ground station to receive live METEOR and NOAA weather satellites, then engineered an open-source 3D Three.js + Python RF analyzer that validates real IQ recordings against 3D LiDAR/OSM site obstructions and EM ground-bounce physics.",
+        "Built a DIY RHCP crossed-turnstile antenna and RTL-SDR VHF ground station to receive live METEOR and NOAA weather satellites, then custom-built SatPass RF Lab — an open-source 3D Three.js + Python RF analyzer that validates real IQ recordings against 3D LiDAR/OSM site obstructions and EM ground-bounce physics.",
       highlightMetric:
         "Decoded full-color METEOR M2-4 imagery (Great Lakes to Gulf of Mexico) and validated real ground-bounce nulls & 3D LiDAR obstructions against analytical EM antenna models.",
       tags: ["Software", "Embedded"],
@@ -337,7 +337,7 @@ const PORTFOLIO_DATA = {
       problem:
         "137 MHz VHF weather-satellite passes experience sharp signal fades from nearby buildings, trees, and ground-reflection nulls. Needed both a capable DIY VHF receiving setup and an interactive way to correlate live SDR pass recordings with real 3D site geometry and antenna radiation physics.",
       whatIBuilt:
-        "Built a right-hand circularly polarized (RHCP) crossed-turnstile antenna (and experimented with V-dipole configurations) paired with an RTL-SDR to capture and decode live METEOR M2-3/M2-4 LRPT and NOAA APT passes. Engineered SatPass RF Lab — a zero-build local Python server and Three.js 3D studio that loads USGS 3DEP LiDAR/FEMA and OpenStreetMap 3D geometry, flags line-of-sight and 0.6× Fresnel zone hits, Doppler-locks .ziq/.wav IQ recordings via SGP4, and auto-fits 5 analytical EM antenna models with soil ground-bounce physics.",
+        "Built a right-hand circularly polarized (RHCP) crossed-turnstile antenna (and experimented with V-dipole configurations) paired with an RTL-SDR to capture and decode live METEOR M2-3/M2-4 LRPT and NOAA APT passes. Custom-built SatPass RF Lab from scratch — a zero-build local Python server and Three.js 3D studio that loads USGS 3DEP LiDAR/FEMA and OpenStreetMap 3D geometry, flags line-of-sight and 0.6× Fresnel zone hits, Doppler-locks .ziq/.wav IQ recordings via SGP4, and auto-fits 5 analytical EM antenna models with soil ground-bounce physics.",
       toolsSkills: [
         "RF & VHF Antennas",
         "Python & DSP (NumPy/SciPy)",

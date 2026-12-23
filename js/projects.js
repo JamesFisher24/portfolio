@@ -320,6 +320,10 @@ const PORTFOLIO_DATA = {
           caption: "SatPass RF Lab 3D interface: USGS 3DEP LiDAR trees and buildings, modeled crossed-turnstile radiation lobes, pass arc, and Auto-Fit gain-vs-elevation telemetry"
         },
         {
+          src: "assets/images/RHCP Turnstile Antenna.jpg",
+          caption: "DIY 137 MHz RHCP crossed-turnstile antenna built with copper-pipe elements, a custom 3D-printed center hub, coax phasing loop, and direct-mounted SDR"
+        },
+        {
           src: "assets/images/METEOR M2-4 Gulf Pass.jpg",
           caption: "Live METEOR M2-4 LRPT weather satellite imagery decoded over the U.S. and Gulf of Mexico (Panama City Beach, FL — May 23, 2026)"
         }

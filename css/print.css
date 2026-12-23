@@ -31,15 +31,31 @@
   }
 
   .projects-grid,
+  .compact-projects-grid,
   .coursework-grid,
-  .about-layout {
+  .about-layout,
+  .robotics-hero-card,
+  .season-detail-panel,
+  .edu-groups-grid {
     grid-template-columns: 1fr !important;
     gap: 10px !important;
   }
 
+  .about-stats-grid,
+  .season-timeline {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 8px !important;
+  }
+
   .project-card,
+  .compact-card,
+  .robotics-hero-card,
+  .season-detail-panel,
+  .about-stat-card,
+  .education-card,
   .coursework-card,
-  .skill-group {
+  .cap-card,
+  .experience-card {
     break-inside: avoid;
     page-break-inside: avoid;
     box-shadow: none !important;

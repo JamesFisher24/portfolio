@@ -129,7 +129,9 @@ a:hover {
 .site-nav {
   display: flex;
   align-items: center;
-  gap: 22px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px 20px;
   font-size: 0.9rem;
 }
 
@@ -264,7 +266,7 @@ a:hover {
 
 .section-note {
   margin: 0;
-  max-width: 440px;
+  max-width: 390px;
   font-size: 0.9rem;
   color: var(--ink-muted);
 }
@@ -769,7 +771,7 @@ a:hover {
   color: var(--ink);
 }
 
-/* About & Education Closing Section */
+/* About & Highlight Stats */
 .about-layout {
   display: grid;
   grid-template-columns: 1fr 1.05fr;
@@ -789,13 +791,389 @@ a:hover {
   color: var(--ink-muted);
 }
 
-.education-card {
+.about-narrative p:last-child {
+  margin-bottom: 0;
+}
+
+.about-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.about-stat-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--accent);
+  border-radius: var(--radius-md);
+  padding: 18px 20px;
+}
+
+.about-stat-value {
+  margin: 0 0 4px;
+  font-family: var(--font-serif);
+  font-size: 1.55rem;
+  font-weight: 600;
+  line-height: 1.15;
+  color: var(--accent);
+}
+
+.about-stat-label {
+  margin: 0 0 4px;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--ink);
+}
+
+.about-stat-detail {
+  margin: 0;
+  font-size: 0.82rem;
+  line-height: 1.4;
+  color: var(--ink-muted);
+}
+
+/* FIRST Robotics Dedicated Showcase */
+.robotics-showcase {
+  display: grid;
+  gap: 28px;
+}
+
+.robotics-hero-card {
+  display: grid;
+  grid-template-columns: minmax(300px, 1.12fr) 1fr;
+  gap: 28px;
+  align-items: center;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--accent);
+  border-radius: var(--radius-md);
+  padding: 26px;
+  box-shadow: 0 6px 20px rgba(24, 24, 27, 0.03);
+}
+
+.robotics-hero-media {
+  margin: 0;
+  aspect-ratio: 16 / 10;
+}
+
+.robotics-hero-body {
+  display: flex;
+  flex-direction: column;
+}
+
+.robotics-hero-body .card-subtitle {
+  margin-bottom: 12px;
+}
+
+.robotics-hero-body .card-footer {
+  margin-top: 2px;
+  font-size: 0.86rem;
+  gap: 10px 14px;
+}
+
+.fll-note {
+  margin: 0 0 18px;
+  font-size: 0.84rem;
+  color: var(--ink-subtle);
+  line-height: 1.5;
+}
+
+.season-timeline-wrap {
+  display: grid;
+  gap: 14px;
+}
+
+.timeline-label {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 0.73rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--ink-subtle);
+}
+
+.season-timeline {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.season-tab {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  gap: 3px;
+  padding: 14px 16px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  color: var(--ink);
+  cursor: pointer;
+  transition: border-color 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.season-tab:hover {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.season-tab:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.season-tab.is-active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+  box-shadow: 0 8px 20px rgba(30, 58, 95, 0.16);
+}
+
+.season-tab-year {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  color: var(--accent);
+  font-weight: 500;
+}
+
+.season-tab.is-active .season-tab-year {
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.season-tab-game {
+  font-family: var(--font-serif);
+  font-size: 1.12rem;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.season-tab-role {
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+  line-height: 1.35;
+}
+
+.season-tab.is-active .season-tab-role {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.season-tab-metric {
+  margin-top: 4px;
+  font-family: var(--font-mono);
+  font-size: 0.69rem;
+  line-height: 1.35;
+  color: var(--ink-subtle);
+}
+
+.season-tab.is-active .season-tab-metric {
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.season-detail-panel {
+  display: grid;
+  grid-template-columns: minmax(280px, 420px) 1fr;
+  gap: 26px;
+  align-items: start;
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
   padding: 24px;
+}
+
+.season-detail-media {
   display: grid;
+  gap: 12px;
+}
+
+.season-photo-link {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  background: var(--bg-alt);
+}
+
+.season-photo-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.25s ease;
+}
+
+.season-photo-img.fit-contain {
+  object-fit: contain;
+  padding: 8px;
+  background: #fff;
+}
+
+.season-photo-link.is-cad {
+  background: #ffffff;
+}
+
+.season-detail-media.has-secondary .season-photo-link {
+  aspect-ratio: 16 / 10;
+}
+
+.season-photo-link:hover .season-photo-img {
+  transform: scale(1.02);
+}
+
+.season-detail-body {
+  display: flex;
+  flex-direction: column;
+}
+
+.season-detail-title {
+  margin: 0 0 2px;
+  font-family: var(--font-serif);
+  font-size: 1.4rem;
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+.season-detail-role {
+  margin: 0 0 12px;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--accent);
+}
+
+.season-highlights {
+  margin: 0 0 14px;
+  padding-left: 18px;
+  font-size: 0.9rem;
+  color: var(--ink-muted);
+}
+
+.season-highlights li {
+  margin-bottom: 6px;
+}
+
+/* Tier 3 Compact Coursework & Competition Projects */
+.compact-projects-section {
+  margin-top: 36px;
+}
+
+.compact-projects-section[hidden] {
+  display: none;
+}
+
+.tier-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.tier-kicker {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 0.73rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--ink-subtle);
+  white-space: nowrap;
+}
+
+.tier-rule {
+  flex: 1;
+  height: 1px;
+  background: var(--border-strong);
+}
+
+.compact-projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.compact-card {
+  display: grid;
+  grid-template-columns: minmax(140px, 180px) 1fr;
   gap: 18px;
+  align-items: stretch;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.compact-card:hover {
+  border-color: var(--border-strong);
+  box-shadow: 0 6px 18px rgba(24, 24, 27, 0.04);
+}
+
+.compact-card .card-media-btn {
+  margin: 0;
+  aspect-ratio: 4 / 3;
+  align-self: center;
+}
+
+.compact-card-body {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.compact-card-body .card-top {
+  margin-bottom: 6px;
+}
+
+.compact-card-title {
+  margin: 0 0 6px;
+  font-family: var(--font-serif);
+  font-size: 1.08rem;
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+.compact-card-highlight {
+  margin: 0 0 10px;
+  font-size: 0.83rem;
+  line-height: 1.45;
+  color: var(--ink-muted);
+}
+
+.compact-chips-wrap {
+  margin: 0 0 12px;
+}
+
+.compact-card .card-footer {
+  font-size: 0.82rem;
+  gap: 8px 12px;
+}
+
+.compact-card .card-detail-btn {
+  padding: 5px 11px;
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+
+/* Education Full-Width Panel */
+.education-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 26px 28px;
+  display: grid;
+  gap: 22px;
+}
+
+.edu-groups-grid {
+  display: grid;
+  grid-template-columns: 1.45fr 1fr;
+  gap: 28px;
+  align-items: start;
 }
 
 .edu-header {
@@ -1148,16 +1526,30 @@ a:hover {
 }
 
 /* Responsive */
+@media (max-width: 900px) {
+  .season-timeline {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 @media (max-width: 860px) {
   .projects-grid,
+  .compact-projects-grid,
   .coursework-grid,
   .skills-grid-2x2,
   .about-layout,
+  .robotics-hero-card,
+  .season-detail-panel,
+  .edu-groups-grid,
   .modal-gallery,
   .experience-card.has-media,
   .experience-card.no-media,
   .project-card.is-featured {
     grid-template-columns: 1fr;
+  }
+
+  .season-detail-media.has-secondary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .brand-sub {
@@ -1171,9 +1563,17 @@ a:hover {
 }
 
 @media (max-width: 600px) {
+  .header-inner {
+    flex-wrap: wrap;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    gap: 8px 16px;
+  }
+
   .site-nav {
-    gap: 14px;
-    font-size: 0.84rem;
+    justify-content: flex-start;
+    gap: 6px 14px;
+    font-size: 0.83rem;
   }
 
   .hero {
@@ -1182,5 +1582,14 @@ a:hover {
 
   .section {
     padding: 48px 0;
+  }
+}
+
+@media (max-width: 540px) {
+  .about-stats-grid,
+  .season-timeline,
+  .season-detail-media.has-secondary,
+  .compact-card {
+    grid-template-columns: 1fr;
   }
 }

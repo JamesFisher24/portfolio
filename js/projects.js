@@ -28,6 +28,214 @@ const PORTFOLIO_DATA = {
     "Software"
   ],
 
+  aboutStats: [
+    {
+      value: "6 Years",
+      label: "FIRST Robotics",
+      detail: "2 yrs FLL #3332 · 4× FTC State (Team 19168)"
+    },
+    {
+      value: "2 Internships",
+      label: "Industry Experience",
+      detail: "WM International Eng. (ME) & Cleo (Cloud)"
+    },
+    {
+      value: "3.7 GPA",
+      label: "Benedictine College",
+      detail: "B.S. Mechanical Engineering · Dean's List"
+    },
+    {
+      value: "Summer 2027",
+      label: "Internship Focus",
+      detail: "Mechanical Design, Robotics, R&D & Automation"
+    }
+  ],
+
+  roboticsShowcase: {
+    id: "first-robotics",
+    title: "FIRST Robotics — Team Captain & Lead Designer",
+    subtitle: "2 Years FLL (#3332 Olympic Tigers) & 4 Years FTC (Team 19168 — Totus 1 Tuus)",
+    status: "98th Percentile Worldwide",
+    statusType: "highlight",
+    date: "6 Years Total",
+    heroImage: "assets/images/FTC 4-Season Showcase.jpg",
+    heroAlt: "4-season evolution of FTC Team 19168 robots from 2021–22 through 2024–25",
+    summary:
+      "Robotics shaped how I engineer: starting in middle school on FLL #3332 (Olympic Tigers), co-founding FTC Team 19168 (Totus 1 Tuus) as a freshman, and growing from mechanic and driver into Senior Team Captain & Lead Designer across four consecutive Illinois State-qualifying seasons.",
+    highlightMetric:
+      "6 years in FIRST · 4× Illinois State qualifier · State Rookie of the Year · 98th percentile worldwide",
+    fllNote:
+      "Started with 2 years on FLL Team #3332 (Olympic Tigers) before co-founding FTC Team 19168 in 2021 — then returned to mentor #3332 to 6th at Illinois State and the Best Design award.",
+    problem:
+      "Co-found and lead a competitive FIRST Tech Challenge team from scratch across four seasons — designing fast, reliable, rules-compliant robots while mentoring younger engineers and connecting students to real-world engineering.",
+    whatIBuilt:
+      "Co-founded Team 19168 (Totus 1 Tuus) out of FLL #3332 and contributed across every layer of mechanical design, 3D printing, wiring, driving, and team leadership. Progressed from hands-on mechanic and driver to leading the team's 2024–25 CAD migration from Autodesk Inventor to Onshape, engineering a 5-servo multi-axis intake claw, and validating a PI/PID-controlled Level 2 Ascent lift.",
+    toolsSkills: [
+      "Onshape & Inventor",
+      "FEA & Force-Moment Analysis",
+      "PI/PID Control",
+      "3D Printing & Rapid Prototyping",
+      "Odometry & Vision",
+      "Team Leadership & Mentoring"
+    ],
+    resultMetrics:
+      "Qualified for the Illinois State Championship all 4 FTC seasons, won State Rookie of the Year (2022) and Batavia Regional Winning Alliance (2023), hit a 99% CAD-to-robot match and 98th percentile worldwide finish (2025), and mentored FLL #3332 plus summer internships at WM International Engineering.",
+    linksMedia: [
+      {
+        label: "2025 State Portfolio (PDF)",
+        url: "assets/docs/Portfolio 2025.pptx.pdf",
+        type: "link"
+      },
+      {
+        label: "2024 State Portfolio (PDF)",
+        url: "assets/docs/Portfolio 2024 FINAL.pdf",
+        type: "link"
+      },
+      {
+        label: "2023 State Portfolio (PDF)",
+        url: "assets/docs/FTC_STATE_2023_WILLY.pptx.pdf",
+        type: "link"
+      },
+      {
+        label: "2022 State Portfolio (PDF)",
+        url: "assets/docs/FINAL_FTC_STATE(revised).pptx.pdf",
+        type: "link"
+      }
+    ],
+    gallery: [
+      {
+        src: "assets/images/FTC 4-Season Showcase.jpg",
+        caption: "4-season evolution of FTC Team 19168 (Totus 1 Tuus) robots from 2021–22 through 2024–25"
+      },
+      {
+        src: "assets/images/FTC 2024-25 CAD.png",
+        caption: "2024–25 Into the Deep full Onshape CAD assembly — 99% match to the built robot"
+      },
+      {
+        src: "assets/images/FTC 2024-25 Field.jpg",
+        caption: "2024–25 Into the Deep competition robot on the field with vertical slides and 5-servo multi-axis claw"
+      },
+      {
+        src: "assets/images/FTC 2023-24 CenterStage CAD.jpg",
+        caption: "2023–24 CenterStage Autodesk Inventor CAD render (18 lb redesigned robot)"
+      },
+      {
+        src: "assets/images/FTC 2022-23 PowerPlay.jpg",
+        caption: "2022–23 PowerPlay State-qualifying robot on the field"
+      },
+      {
+        src: "assets/images/FTC 2021-22 Freight Frenzy.jpg",
+        caption: "2021–22 Freight Frenzy rookie-year State-qualifying robot"
+      },
+      {
+        src: "assets/images/FTC Team 19168.jpg",
+        caption: "Team 19168 at competition with coach Dr. William de Ojeda"
+      }
+    ],
+    details: {
+      designNotes: [
+        "6-Year Arc: Spent 2 years in FIRST LEGO League (#3332 Olympic Tigers), co-founded FTC Team 19168 (Totus 1 Tuus) in freshman year, and grew from Mechanic & Driver into Senior Team Captain & Lead Designer.",
+        "4× Illinois State Qualifier: Reached the State Championship every FTC season — winning State Rookie of the Year (2021–22), Batavia Regional Winning Alliance (2022–23), and finishing in the 98th percentile worldwide (2024–25).",
+        "CAD & Analysis Leadership: Transitioned the team from Autodesk Inventor to Onshape in 2024–25 (99% CAD-to-robot match), validated load-bearing assemblies with FEA (5× safety factor in 2023–24) and force-moment analysis (100% Level 2 Ascent rate in 2024–25).",
+        "Intake & Controls Progression: Iterated from bucket-and-barrel scoops and geared 180° wrists to a 5-servo multi-axis claw cutting pickup time from 16s to 6s (~+30 est. pts/match), paired with SparkFun OTOS + dead-wheel odometry and 'limp home' Control Hub wiring.",
+        "Mentoring & Community Bridge: Coached FLL #3332 (helping guide them to 6th at IL State & Best Design), hosted South Suburban League Meet 2, and helped bridge FTC teammates into engineering internships at WM International Engineering."
+      ]
+    },
+    defaultSeasonId: "ftc-2024-25",
+    seasons: [
+      {
+        id: "ftc-2021-22",
+        year: "2021–22",
+        game: "Freight Frenzy",
+        badge: "Rookie Year · IL State",
+        role: "Co-Founder, Mechanic & Driver",
+        shortMetric: "State Rookie of the Year · 222-pt Region Record",
+        image: "assets/images/FTC 2021-22 Freight Frenzy.jpg",
+        imageFit: "cover",
+        imageAlt: "FTC Team 19168 2021–22 Freight Frenzy rookie-year State-qualifying robot",
+        pdfUrl: "assets/docs/FINAL_FTC_STATE(revised).pptx.pdf",
+        pdfLabel: "2022 State Portfolio (PDF)",
+        summary:
+          "Co-founded Team 19168 (Totus 1 Tuus) out of FLL #3332 and qualified for the Illinois State Championship in our rookie season — earning State Rookie of the Year and a 222-point Region Record.",
+        highlights: [
+          "Co-founded FTC Team 19168 with teammates coming up from FLL #3332, setting up structured meetings, weekly reviews, and sponsor outreach.",
+          "Evolved the intake through 3 iterations: from a two-arm claw to a 3D-printed bucket-and-barrel scoop with freight sensors, LED indicators, and a magnetic tape-measure TSE capper.",
+          "Cut autonomous positioning error from ~6 cm to <1 cm with encoder/gyro odometry and added a battery voltage compensator for consistent match runs.",
+          "Lifted league match scores from 137 pts (Meet 1) to a 222-pt Region Record (Meet 3) and won Illinois State Rookie of the Year."
+        ],
+        skills: ["Mechanical Design", "3D Printing", "Odometry", "Driver Controls", "Team Founding"]
+      },
+      {
+        id: "ftc-2022-23",
+        year: "2022–23",
+        game: "PowerPlay",
+        badge: "2nd Season · IL State",
+        role: "Mechanic & Driver",
+        shortMetric: "Batavia Regional Winning Alliance · #1 in League",
+        image: "assets/images/FTC 2022-23 PowerPlay.jpg",
+        imageFit: "cover",
+        imageAlt: "FTC Team 19168 2022–23 PowerPlay State-qualifying robot on the field",
+        pdfUrl: "assets/docs/FTC_STATE_2023_WILLY.pptx.pdf",
+        pdfLabel: "2023 State Portfolio (PDF)",
+        summary:
+          "Executed a two-robot season plan — fielding a learning 'Robot 1' mule early, then deploying an optimized 'Robot 2' to climb from #5 to #1 in league and win the Batavia Regional.",
+        highlights: [
+          "Ran a two-platform strategy: gathered match data on Robot 1 in Meets 1–2, then deployed Robot 2 to climb from #5 to #1 in league, #2 at Regional Qualifier, and Batavia Regional Winning Alliance.",
+          "Built a symmetrical geared claw-wrist-slider (180° rotation) on a 17\"×17\" chassis with a 3D-printed front Vee pole alignment guide (absorbing up to 3\" lateral error) and protective fenders.",
+          "Eliminated Control Hub brownouts by logging instantaneous motor current draw and throttling hold power against hard stops.",
+          "Hosted South Suburban League Meet 2 and mentored FLL #3332 (Olympic Tigers) to 6th at Illinois State and the Best Design award."
+        ],
+        skills: ["Iterative Prototyping", "3D Printing", "Mechanism Design", "Power Diagnostics", "FLL Mentoring"]
+      },
+      {
+        id: "ftc-2023-24",
+        year: "2023–24",
+        game: "CenterStage",
+        badge: "3rd Season · IL State",
+        role: "Driver, CAD & Hardware",
+        shortMetric: "31 lb → 18 lb Redesign · FEA 5× Safety Factor",
+        image: "assets/images/FTC 2023-24 CenterStage CAD.jpg",
+        imageFit: "cover",
+        imageAlt: "FTC Team 19168 2023–24 CenterStage Autodesk Inventor CAD render",
+        pdfUrl: "assets/docs/Portfolio 2024 FINAL.pdf",
+        pdfLabel: "2024 State Portfolio (PDF)",
+        summary:
+          "Redesigned the robot from 31 lb down to 18 lb under the 12\" rigging height — combining FEA-validated hanging hardware, independent dual-pixel scoring, and AprilTag branching autonomous.",
+        highlights: [
+          "Overhauled Robot 1 into an 18 lb Robot 2 (down from 31 lb), packaging under the 12\" clearance bar while integrating scoring and endgame hanging onto a single slider.",
+          "Built a single-pixel floor sweeper, rubber-band conveyor, and 3-servo dual-finger wrist arm — chamfering pixel retainers at 30° to drop misplaced pixels from 1-in-8 to zero.",
+          "Validated the 3D-printed pull-up A-frame via FEA (5× safety factor against yield) and added a protective power-switch shield after mid-season contact shutoffs.",
+          "Integrated wide-angle HSV vision, AprilTag alignment (lifting yellow-pixel auto from 4/5 to 5/5), and alliance-configurable branching auto while bridging students to WMI internships."
+        ],
+        skills: ["Autodesk Inventor", "FEA", "Vision & AprilTags", "3D Printing", "Industry Outreach"]
+      },
+      {
+        id: "ftc-2024-25",
+        year: "2024–25",
+        game: "Into the Deep",
+        badge: "Senior Capstone · 98th %ile",
+        role: "Team Captain, Lead Designer, CAD & Driver",
+        shortMetric: "98th Percentile Worldwide · Inventor → Onshape",
+        image: "assets/images/FTC 2024-25 Field.jpg",
+        imageFit: "cover",
+        imageAlt: "FTC Team 19168 2024–25 Into the Deep competition robot on the field",
+        cadImage: "assets/images/FTC 2024-25 CAD.png",
+        cadAlt: "2024–25 full Onshape CAD assembly — 99% match to the built robot",
+        pdfUrl: "assets/docs/Portfolio 2025.pptx.pdf",
+        pdfLabel: "2025 State Portfolio (PDF)",
+        summary:
+          "Senior capstone season leading a 4th consecutive Illinois State qualification and 98th percentile global finish — migrating the team from Inventor to Onshape and achieving a 99% CAD-to-robot match.",
+        highlights: [
+          "Spearheaded the team's CAD migration from Autodesk Inventor to Onshape and trained incoming rookies, unlocking parallel cloud collaboration and a 99% CAD-to-robot match.",
+          "Replaced the boot-wheel intake with a 5-servo multi-axis claw (16\" reach, 160° yaw) and driver macros — cutting average pickup time from 16s (Meet 3) to 6s (State) for ~+30 est. pts/match.",
+          "Used cost-benefit and force-moment analysis to build a dedicated PI/PID-controlled Level 2 Ascent lift, reaching a 100% hang rate in ~5s with a pivoting extension adding 3\" of bar clearance.",
+          "Paired SparkFun OTOS + dead-wheel odometry with 'limp home' Control Hub wiring so core drive, vertical slide, and claw servos keep scoring if the Expansion Hub disconnects."
+        ],
+        skills: ["Onshape CAD", "Force-Moment Analysis", "PI/PID Control", "OTOS Odometry", "Team Leadership"]
+      }
+    ]
+  },
+
   experience: [
     {
       id: "wm-international-internship",
@@ -139,6 +347,7 @@ const PORTFOLIO_DATA = {
       status: "In Progress",
       statusType: "in-progress",
       date: "Ongoing",
+      tier: "spotlight",
       featured: true,
       coverImage: "assets/images/Chess Robot CAD inside.png",
       coverFit: "contain",
@@ -208,7 +417,8 @@ const PORTFOLIO_DATA = {
       status: "Completed",
       statusType: "highlight",
       date: "2025 – 2026",
-      featured: true,
+      tier: "major",
+      featured: false,
       coverImage: "assets/images/Drone.jpeg",
       coverFit: "cover",
       coverAlt: "Custom sub-$500 quadcopter in flight carrying a dual-can payload with a front-mounted Raspberry Pi Camera",
@@ -257,60 +467,14 @@ const PORTFOLIO_DATA = {
       }
     },
     {
-      id: "fsae-chassis",
-      title: "Benedictine College Formula SAE — Chassis Team",
-      subtitle: "Tubular Steel Spaceframe Design & Fabrication",
-      status: "2025–26 Season",
-      statusType: "completed",
-      date: "2025 – 2026",
-      coverImage: "assets/images/FSAE Team.webp",
-      coverFit: "cover",
-      coverAlt: "Benedictine College Motorsports FSAE team with the 2025–26 car",
-      gallery: [
-        {
-          src: "assets/images/FSAE Team.webp",
-          caption: "Benedictine College Motorsports team with the 2025–26 Formula SAE car"
-        },
-        {
-          src: "assets/images/FSAE Chassis.jpg",
-          caption: "Welded 4140 chromoly tubular spaceframe chassis after coating"
-        }
-      ],
-      summary:
-        "Contributed to rules-compliant chassis design and hands-on 4140 chromoly steel fabrication — tube notching, fixture jigging, and welding including seatbelt mounts — for Benedictine College's 2025–26 Formula SAE race car.",
-      highlightMetric:
-        "Designed for FSAE structural rules and fabricated the welded 4140 chromoly tubular spaceframe.",
-      tags: ["CAD", "Fabrication"],
-      filterCategories: ["CAD", "Fabrication"],
-      problem:
-        "Design and fabricate a tubular steel spaceframe chassis complying with Formula SAE structural, safety, and driver-restraint rules.",
-      whatIBuilt:
-        "Helped verify chassis geometry against FSAE rulebook requirements and fabricated the 4140 chromoly steel spaceframe through hands-on tube notching, jigging, and welding (including seatbelt mounts).",
-      toolsSkills: [
-        "Chassis Design",
-        "Tube Fabrication",
-        "MIG & TIG Welding",
-        "Jigging & Fixturing"
-      ],
-      resultMetrics:
-        "Completed fabrication of the welded 4140 chromoly tubular spaceframe chassis for Benedictine College Motorsports' 2025–26 Formula SAE car.",
-      linksMedia: [
-        { label: "Team & frame photos in Details", type: "note" }
-      ],
-      details: {
-        designNotes: [
-          "Collaborated on chassis layout to satisfy Formula SAE structural and safety compliance rules.",
-          "Hands-on fabrication of the 4140 chromoly tubular spaceframe: tube notching, fixture jigging, and structural welding including seatbelt mounting points."
-        ]
-      }
-    },
-    {
       id: "satpass-rf-lab",
       title: "SatPass RF Lab — VHF Weather Satellite Ground Station & 3D RF Analyzer",
       subtitle: "Custom-Built 3D RF Analyzer, DIY RHCP Turnstile Antenna & SDR Decoding",
       status: "Open Source",
       statusType: "completed",
       date: "2026",
+      tier: "major",
+      featured: false,
       coverImage: "assets/images/SatPass RF Lab.jpg",
       coverFit: "cover",
       coverAlt: "SatPass RF Lab 3D Three.js interface showing USGS 3DEP LiDAR trees, buildings, VHF antenna radiation lobes, satellite pass arc, and measured vs. modeled gain curve",
@@ -364,12 +528,64 @@ const PORTFOLIO_DATA = {
       }
     },
     {
+      id: "fsae-chassis",
+      title: "Benedictine College Formula SAE — Chassis Team",
+      subtitle: "Tubular Steel Spaceframe Design & Fabrication",
+      status: "2025–26 Season",
+      statusType: "completed",
+      date: "2025 – 2026",
+      tier: "major",
+      featured: false,
+      coverImage: "assets/images/FSAE Team.webp",
+      coverFit: "cover",
+      coverAlt: "Benedictine College Motorsports FSAE team with the 2025–26 car",
+      gallery: [
+        {
+          src: "assets/images/FSAE Team.webp",
+          caption: "Benedictine College Motorsports team with the 2025–26 Formula SAE car"
+        },
+        {
+          src: "assets/images/FSAE Chassis.jpg",
+          caption: "Welded 4140 chromoly tubular spaceframe chassis after coating"
+        }
+      ],
+      summary:
+        "Contributed to rules-compliant chassis design and hands-on 4140 chromoly steel fabrication — tube notching, fixture jigging, and welding including seatbelt mounts — for Benedictine College's 2025–26 Formula SAE race car.",
+      highlightMetric:
+        "Designed for FSAE structural rules and fabricated the welded 4140 chromoly tubular spaceframe.",
+      tags: ["CAD", "Fabrication"],
+      filterCategories: ["CAD", "Fabrication"],
+      problem:
+        "Design and fabricate a tubular steel spaceframe chassis complying with Formula SAE structural, safety, and driver-restraint rules.",
+      whatIBuilt:
+        "Helped verify chassis geometry against FSAE rulebook requirements and fabricated the 4140 chromoly steel spaceframe through hands-on tube notching, jigging, and welding (including seatbelt mounts).",
+      toolsSkills: [
+        "Chassis Design",
+        "Tube Fabrication",
+        "MIG & TIG Welding",
+        "Jigging & Fixturing"
+      ],
+      resultMetrics:
+        "Completed fabrication of the welded 4140 chromoly tubular spaceframe chassis for Benedictine College Motorsports' 2025–26 Formula SAE car.",
+      linksMedia: [
+        { label: "Team & frame photos in Details", type: "note" }
+      ],
+      details: {
+        designNotes: [
+          "Collaborated on chassis layout to satisfy Formula SAE structural and safety compliance rules.",
+          "Hands-on fabrication of the 4140 chromoly tubular spaceframe: tube notching, fixture jigging, and structural welding including seatbelt mounting points."
+        ]
+      }
+    },
+    {
       id: "automated-cistern-gauge",
       title: "Automated Cistern Gauge Reader",
       subtitle: "Freelance End-to-End IoT Product",
       status: "Shipped & Deployed",
       statusType: "completed",
       date: "Freelance",
+      tier: "major",
+      featured: false,
       coverImage: "assets/images/Cistern Reader Cover.jpg",
       coverFit: "cover",
       coverAlt: "Exterior and cross-section CAD views of the PVC pipe and 3D-printed Raspberry Pi cistern gauge enclosure",
@@ -422,88 +638,14 @@ const PORTFOLIO_DATA = {
       }
     },
     {
-      id: "competitive-robotics",
-      title: "FIRST Robotics — Team Captain & Lead Designer (6 Years)",
-      subtitle: "2 Years FLL & 4 Years FTC (Team 19168)",
-      status: "98th Percentile Worldwide",
-      statusType: "highlight",
-      date: "6 Years Total",
-      coverImage: "assets/images/FTC 4-Season Showcase.jpg",
-      coverFit: "cover",
-      coverAlt: "4-season evolution of FTC Team 19168 robots from 2021-22 through 2024-25",
-      gallery: [
-        {
-          src: "assets/images/FTC 2024-25 CAD.png",
-          caption: "2024–25 full Onshape CAD assembly — first season after leading the team's move from Inventor to Onshape"
-        },
-        {
-          src: "assets/images/FTC 2024-25 Field.jpg",
-          caption: "2024–25 competition robot on the field with vertical linear slides and 5-servo multi-axis claw"
-        },
-        {
-          src: "assets/images/FTC 2023-24 CenterStage CAD.jpg",
-          caption: "2023–24 Autodesk Inventor CAD render"
-        },
-        {
-          src: "assets/images/FTC 2022-23 PowerPlay.jpg",
-          caption: "2022–23 State-qualifying robot on the field"
-        },
-        {
-          src: "assets/images/FTC 2021-22 Freight Frenzy.jpg",
-          caption: "2021–22 Rookie Year State-qualifying robot"
-        },
-        {
-          src: "assets/images/FTC Team 19168.jpg",
-          caption: "Team 19168 at competition with coach Dr. William de Ojeda"
-        }
-      ],
-      summary:
-        "Co-founded FTC Team 19168 after two years of FLL and led mechanical design across four consecutive State-qualifying seasons — spearheading a CAD migration from Inventor to Onshape, a 5-servo multi-axis claw, and a PID-controlled robot pullup lift.",
-      highlightMetric:
-        "4× Illinois State qualifier (incl. State Rookie of the Year) · 98th percentile globally · Pickup 10s → 6s · 100% PID lift.",
-      tags: ["Robotics", "CAD"],
-      filterCategories: ["Robotics", "CAD"],
-      problem:
-        "Co-found and lead a competitive FIRST Tech Challenge team across four seasons, designing fast, reliable robots under strict size and match-cycle limits.",
-      whatIBuilt:
-        "Directed full-robot mechanical design using Autodesk Inventor (3 seasons) before leading the team's migration to Onshape in 2024–25 for faster parallel collaboration. Engineered a 5-servo multi-axis claw intake and a force-analyzed, PID-controlled robot pullup lift.",
-      toolsSkills: [
-        "Onshape & Inventor",
-        "FEA",
-        "PID Control",
-        "3D Printing & CNC",
-        "Team Leadership"
-      ],
-      resultMetrics:
-        "Qualified for the State Championship all 4 FTC seasons, won State Rookie of the Year, and finished in the 98th percentile worldwide. The claw redesign cut pickup time from 10s to 6s (+30 est. pts/match) and the PID lift hit a 100% success rate.",
-      linksMedia: [
-        {
-          label: "2025 FTC Portfolio (PDF)",
-          url: "assets/docs/Portfolio 2025.pptx.pdf",
-          type: "link"
-        },
-        {
-          label: "2024 FTC Portfolio (PDF)",
-          url: "assets/docs/Portfolio 2024 FINAL.pdf",
-          type: "link"
-        }
-      ],
-      details: {
-        designNotes: [
-          "Co-founded FTC Team 19168 with two teammates after two years of FLL, qualifying for State every year including Rookie Year and scoring in the 98th percentile worldwide.",
-          "Led the transition from Autodesk Inventor to Onshape in 2024–25 and trained teammates, unlocking real-time collaborative CAD and faster build iteration.",
-          "Redesigned the intake from a rubber wheel to a 5-servo multi-axis claw, cutting average pickup time from 10s to 6s (+30 estimated points per match).",
-          "Used FEA and force-moment analysis to optimize a PID-controlled robot pullup lift that achieved a 100% success rate in the final season."
-        ]
-      }
-    },
-    {
       id: "basswood-warren-truss-bridge",
       title: "ENGR-2300 Statics — Basswood Warren Truss Bridge",
       subtitle: "Structural Design, Testing & Failure Analysis",
       status: "1st Place / 19 Teams",
       statusType: "highlight",
       date: "Fall 2026",
+      tier: "compact",
+      featured: false,
       coverImage: "assets/images/Statics Bridge.jpg",
       coverFit: "cover",
       coverAlt: "Completed 28.6 g basswood Warren truss bridge prior to load testing",
@@ -562,6 +704,8 @@ const PORTFOLIO_DATA = {
       status: "1st Place",
       statusType: "highlight",
       date: "Spring 2026",
+      tier: "compact",
+      featured: false,
       coverImage: "assets/images/First Place Sumo Bot.jpg",
       coverFit: "cover",
       coverAlt: "1st place autonomous sumo robot with bent steel wedge plow and 3D-printed ultrasonic scanner turret",

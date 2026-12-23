@@ -47,10 +47,12 @@
         <span class="brand-sub">Mechanical Engineering</span>
       </a>
       <nav class="site-nav" aria-label="Primary navigation">
-        <a href="#about">About &amp; Education</a>
-        <a href="#experience">Experience</a>
+        <a href="#about">About</a>
+        <a href="#robotics">FIRST Robotics</a>
         <a href="#projects">Projects</a>
-        <a href="#skills">Skills &amp; Shop</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
       </nav>
     </div>
   </header>
@@ -95,13 +97,13 @@
       </div>
     </section>
 
-    <!-- About & Education -->
+    <!-- About -->
     <section id="about" class="section section-alt">
       <div class="container">
         <div class="section-header">
           <div>
-            <p class="section-kicker">Background &amp; Academics</p>
-            <h2 class="section-title">About &amp; Education</h2>
+            <p class="section-kicker">Background &amp; Approach</p>
+            <h2 class="section-title">About</h2>
           </div>
         </div>
 
@@ -113,16 +115,56 @@
               analysis into the shop to machine, weld, print, wire, and test until it works reliably.
             </p>
             <p>
-              Across <strong>6 years of FIRST Robotics</strong> (co-founding FTC Team 19168 and
-              qualifying for State all 4 seasons), a <strong>Mechanical Engineering internship</strong>
-              at WM International Engineering, and a <strong>Software &amp; Cloud internship</strong> at
-              Cleo Communications, I've built fluency across both physical hardware and the software
-              that runs it.
+              Across <strong>6 years of FIRST Robotics</strong> (starting in FLL #3332, co-founding
+              FTC Team 19168, and qualifying for State all 4 seasons), a <strong>Mechanical Engineering
+              internship</strong> at WM International Engineering, and a <strong>Software &amp; Cloud
+              internship</strong> at Cleo Communications, I've built fluency across both physical
+              hardware and the software that runs it.
             </p>
           </div>
 
-          <div id="coursework-list" class="education-panel"></div>
+          <div id="about-stats" class="about-stats-grid" aria-label="At-a-glance highlights"></div>
         </div>
+      </div>
+    </section>
+
+    <!-- FIRST Robotics Showcase -->
+    <section id="robotics" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="robotics-header-text">
+            <p class="section-kicker">6 Years &middot; FLL #3332 &amp; FTC Team 19168 (Totus 1 Tuus)</p>
+            <h2 class="section-title">FIRST Robotics</h2>
+          </div>
+          <p class="section-note">
+            Four consecutive Illinois State-qualifying FTC seasons, 98th percentile worldwide, and two years of FLL roots. Select a season below to inspect each robot and portfolio PDF.
+          </p>
+        </div>
+
+        <div id="robotics-showcase" class="robotics-showcase"></div>
+      </div>
+    </section>
+
+    <!-- Featured Engineering Projects -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">Hardware, Robotics &amp; Fabrication</p>
+            <h2 class="section-title">Engineering Projects</h2>
+          </div>
+          <p class="section-note">
+            Lead spotlight, major independent and team builds, and compact coursework wins. Click any card or photo for full engineering breakdowns and galleries.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="toolbar" aria-label="Filter projects by discipline">
+          <div id="filter-buttons" class="filter-buttons"></div>
+          <p id="project-count" class="project-count" aria-live="polite"></p>
+        </div>
+
+        <div id="projects-grid" class="projects-grid"></div>
+        <div id="coursework-projects" class="compact-projects-section"></div>
       </div>
     </section>
 
@@ -143,30 +185,8 @@
       </div>
     </section>
 
-    <!-- Featured Engineering Projects -->
-    <section id="projects" class="section section-alt">
-      <div class="container">
-        <div class="section-header">
-          <div>
-            <p class="section-kicker">Hardware, Robotics &amp; Fabrication</p>
-            <h2 class="section-title">Engineering Projects</h2>
-          </div>
-          <p class="section-note">
-            Click any card or photo for the full engineering breakdown, CAD/build galleries, and direct shareable link.
-          </p>
-        </div>
-
-        <div class="filter-bar" role="toolbar" aria-label="Filter projects by discipline">
-          <div id="filter-buttons" class="filter-buttons"></div>
-          <p id="project-count" class="project-count" aria-live="polite"></p>
-        </div>
-
-        <div id="projects-grid" class="projects-grid"></div>
-      </div>
-    </section>
-
     <!-- Technical Skills & Shop Capabilities -->
-    <section id="skills" class="section">
+    <section id="skills" class="section section-alt">
       <div class="container">
         <div class="section-header">
           <div>
@@ -179,6 +199,23 @@
         </div>
 
         <div id="skills-grid" class="skills-grid-2x2"></div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">Academics &amp; Coursework</p>
+            <h2 class="section-title">Education</h2>
+          </div>
+          <p class="section-note">
+            Core mechanical engineering fundamentals, manufacturing labs, and upcoming Spring 2027 coursework.
+          </p>
+        </div>
+
+        <div id="coursework-list" class="education-panel"></div>
       </div>
     </section>
   </main>

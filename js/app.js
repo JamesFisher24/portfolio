@@ -2,14 +2,20 @@
   "use strict";
 
   const state = {
-    activeTag: "All"
+    activeTag: "All",
+    activeSeasonId:
+      (PORTFOLIO_DATA.roboticsShowcase && PORTFOLIO_DATA.roboticsShowcase.defaultSeasonId) ||
+      "ftc-2024-25"
   };
 
   const els = {
+    aboutStats: document.getElementById("about-stats"),
+    roboticsShowcase: document.getElementById("robotics-showcase"),
     experienceList: document.getElementById("experience-list"),
     filterButtons: document.getElementById("filter-buttons"),
     projectCount: document.getElementById("project-count"),
     projectsGrid: document.getElementById("projects-grid"),
+    courseworkProjects: document.getElementById("coursework-projects"),
     courseworkList: document.getElementById("coursework-list"),
     skillsGrid: document.getElementById("skills-grid"),
     modal: document.getElementById("project-modal"),
@@ -21,7 +27,11 @@
   };
 
   function allEntries() {
-    return (PORTFOLIO_DATA.experience || []).concat(PORTFOLIO_DATA.projects || []);
+    const entries = [];
+    if (PORTFOLIO_DATA.roboticsShowcase) {
+      entries.push(PORTFOLIO_DATA.roboticsShowcase);
+    }
+    return entries.concat(PORTFOLIO_DATA.experience || [], PORTFOLIO_DATA.projects || []);
   }
 
   function escapeHtml(str) {
@@ -92,6 +102,236 @@
       badge +
       "</button>"
     );
+  }
+
+  function renderAboutStats() {
+    if (!els.aboutStats || !PORTFOLIO_DATA.aboutStats) return;
+
+    els.aboutStats.innerHTML = PORTFOLIO_DATA.aboutStats
+      .map(function (stat) {
+        return (
+          '<article class="about-stat-card">' +
+          '<p class="about-stat-value">' +
+          escapeHtml(stat.value) +
+          "</p>" +
+          '<p class="about-stat-label">' +
+          escapeHtml(stat.label) +
+          "</p>" +
+          '<p class="about-stat-detail">' +
+          escapeHtml(stat.detail) +
+          "</p>" +
+          "</article>"
+        );
+      })
+      .join("");
+  }
+
+  function renderRoboticsShowcase() {
+    const showcase = PORTFOLIO_DATA.roboticsShowcase;
+    if (!els.roboticsShowcase || !showcase) return;
+
+    const seasons = showcase.seasons || [];
+    const activeSeason =
+      seasons.find(function (s) {
+        return s.id === state.activeSeasonId;
+      }) || seasons[seasons.length - 1];
+
+    const quickLinks = (showcase.linksMedia || [])
+      .filter(function (item) {
+        return item.type === "link" && item.url;
+      })
+      .slice(0, 2);
+
+    const heroBadge =
+      showcase.gallery && showcase.gallery.length > 1
+        ? '<span class="card-media-badge">' + showcase.gallery.length + " photos</span>"
+        : "";
+
+    const heroHtml =
+      '<article class="robotics-hero-card" data-project-id="' +
+      escapeHtml(showcase.id) +
+      '">' +
+      '<button type="button" class="card-media-btn robotics-hero-media" data-open-project="' +
+      escapeHtml(showcase.id) +
+      '" aria-label="Open full photo gallery and 6-year breakdown for FIRST Robotics">' +
+      '<img class="card-media-img" src="' +
+      escapeHtml(encodeURI(showcase.heroImage)) +
+      '" alt="' +
+      escapeHtml(showcase.heroAlt || showcase.title) +
+      '" loading="lazy" />' +
+      heroBadge +
+      "</button>" +
+      '<div class="robotics-hero-body">' +
+      '<div class="card-top">' +
+      '<span class="' +
+      statusClass(showcase.statusType) +
+      '">' +
+      escapeHtml(showcase.status) +
+      "</span>" +
+      '<span class="card-date">' +
+      escapeHtml(showcase.date) +
+      "</span>" +
+      "</div>" +
+      '<h3 class="card-title">' +
+      escapeHtml(showcase.title) +
+      "</h3>" +
+      '<p class="card-subtitle">' +
+      escapeHtml(showcase.subtitle) +
+      "</p>" +
+      '<p class="card-summary">' +
+      escapeHtml(showcase.summary) +
+      "</p>" +
+      '<p class="card-highlight">' +
+      escapeHtml(showcase.highlightMetric) +
+      "</p>" +
+      '<p class="fll-note">' +
+      escapeHtml(showcase.fllNote) +
+      "</p>" +
+      '<div class="card-footer">' +
+      '<div class="card-links">' +
+      renderLinks(quickLinks, true) +
+      "</div>" +
+      '<button type="button" class="card-detail-btn" data-open-project="' +
+      escapeHtml(showcase.id) +
+      '">Full 6-Year Breakdown &amp; Gallery &rarr;</button>' +
+      "</div>" +
+      "</div>" +
+      "</article>";
+
+    const tabsHtml = seasons
+      .map(function (season) {
+        const isActive = activeSeason && season.id === activeSeason.id;
+        return (
+          '<button type="button" class="season-tab' +
+          (isActive ? " is-active" : "") +
+          '" role="tab" id="tab-' +
+          escapeHtml(season.id) +
+          '" aria-selected="' +
+          (isActive ? "true" : "false") +
+          '" aria-controls="season-detail-panel" data-season-id="' +
+          escapeHtml(season.id) +
+          '">' +
+          '<span class="season-tab-year">' +
+          escapeHtml(season.year) +
+          "</span>" +
+          '<span class="season-tab-game">' +
+          escapeHtml(season.game) +
+          "</span>" +
+          '<span class="season-tab-role">' +
+          escapeHtml(season.role) +
+          "</span>" +
+          '<span class="season-tab-metric">' +
+          escapeHtml(season.shortMetric) +
+          "</span>" +
+          "</button>"
+        );
+      })
+      .join("");
+
+    let detailHtml = "";
+    if (activeSeason) {
+      const highlightsHtml = (activeSeason.highlights || [])
+        .map(function (point) {
+          return "<li>" + escapeHtml(point) + "</li>";
+        })
+        .join("");
+
+      const chipsHtml = (activeSeason.skills || [])
+        .map(function (skill) {
+          return '<span class="skill-chip">' + escapeHtml(skill) + "</span>";
+        })
+        .join("");
+
+      const hasCad = Boolean(activeSeason.cadImage);
+      const primaryBadge = hasCad
+        ? "Competition Robot &middot; Full size &nearr;"
+        : "Full size &nearr;";
+
+      const cadLinkHtml = hasCad
+        ? '<a class="season-photo-link is-cad" href="' +
+          escapeHtml(encodeURI(activeSeason.cadImage)) +
+          '" target="_blank" rel="noopener noreferrer" title="Open full-resolution Onshape CAD assembly in new tab">' +
+          '<img class="season-photo-img fit-contain" src="' +
+          escapeHtml(encodeURI(activeSeason.cadImage)) +
+          '" alt="' +
+          escapeHtml(activeSeason.cadAlt || activeSeason.game + " Onshape CAD assembly") +
+          '" loading="lazy" />' +
+          '<span class="card-media-badge">Onshape CAD &middot; Full size &nearr;</span>' +
+          "</a>"
+        : "";
+
+      detailHtml =
+        '<div id="season-detail-panel" class="season-detail-panel" role="tabpanel" aria-labelledby="tab-' +
+        escapeHtml(activeSeason.id) +
+        '">' +
+        '<div class="season-detail-media' +
+        (hasCad ? " has-secondary" : "") +
+        '">' +
+        '<a class="season-photo-link" href="' +
+        escapeHtml(encodeURI(activeSeason.image)) +
+        '" target="_blank" rel="noopener noreferrer" title="Open full-resolution photo in new tab">' +
+        '<img class="season-photo-img' +
+        (activeSeason.imageFit === "contain" ? " fit-contain" : "") +
+        '" src="' +
+        escapeHtml(encodeURI(activeSeason.image)) +
+        '" alt="' +
+        escapeHtml(activeSeason.imageAlt || activeSeason.game) +
+        '" loading="lazy" />' +
+        '<span class="card-media-badge">' +
+        primaryBadge +
+        "</span>" +
+        "</a>" +
+        cadLinkHtml +
+        "</div>" +
+        '<div class="season-detail-body">' +
+        '<div class="card-top">' +
+        '<span class="status-badge status-completed">' +
+        escapeHtml(activeSeason.badge) +
+        "</span>" +
+        '<span class="card-date">' +
+        escapeHtml(activeSeason.year) +
+        "</span>" +
+        "</div>" +
+        '<h4 class="season-detail-title">' +
+        escapeHtml(activeSeason.year + " · " + activeSeason.game) +
+        "</h4>" +
+        '<p class="season-detail-role">Role: ' +
+        escapeHtml(activeSeason.role) +
+        "</p>" +
+        '<p class="card-summary">' +
+        escapeHtml(activeSeason.summary) +
+        "</p>" +
+        '<ul class="season-highlights">' +
+        highlightsHtml +
+        "</ul>" +
+        '<div class="card-chips-wrap"><div class="skill-chips">' +
+        chipsHtml +
+        "</div></div>" +
+        '<div class="card-footer">' +
+        '<div class="card-links">' +
+        '<a href="' +
+        escapeHtml(encodeURI(activeSeason.pdfUrl)) +
+        '" target="_blank" rel="noopener noreferrer">' +
+        escapeHtml(activeSeason.pdfLabel) +
+        " &rarr;</a>" +
+        "</div>" +
+        '<button type="button" class="card-detail-btn" data-open-project="' +
+        escapeHtml(showcase.id) +
+        '">All 4 Seasons &amp; Photos &rarr;</button>' +
+        "</div>" +
+        "</div>" +
+        "</div>";
+    }
+
+    els.roboticsShowcase.innerHTML =
+      heroHtml +
+      '<div class="season-timeline-wrap">' +
+      '<p class="timeline-label">FTC Team 19168 Season Evolution &mdash; Click any season to inspect</p>' +
+      '<div class="season-timeline" role="tablist" aria-label="FTC Team 19168 seasons">' +
+      tabsHtml +
+      "</div>" +
+      detailHtml +
+      "</div>";
   }
 
   function renderExperience() {
@@ -219,6 +459,110 @@
     });
   }
 
+  function renderProjectCard(project, isSpotlight) {
+    const chipsHtml = (project.toolsSkills || [])
+      .slice(0, isSpotlight ? 5 : 4)
+      .map(function (skill) {
+        return '<span class="skill-chip">' + escapeHtml(skill) + "</span>";
+      })
+      .join("");
+
+    const realLinks = renderLinks(project.linksMedia, true);
+
+    return (
+      '<article class="project-card' +
+      (isSpotlight ? " is-featured" : "") +
+      '" data-project-id="' +
+      escapeHtml(project.id) +
+      '">' +
+      renderCover(project) +
+      '<div class="card-content">' +
+      '<div class="card-top">' +
+      '<span class="' +
+      statusClass(project.statusType) +
+      '">' +
+      escapeHtml(project.status) +
+      "</span>" +
+      '<span class="card-date">' +
+      escapeHtml(project.date) +
+      "</span>" +
+      "</div>" +
+      '<h3 class="card-title">' +
+      escapeHtml(project.title) +
+      "</h3>" +
+      '<p class="card-subtitle">' +
+      escapeHtml(project.subtitle) +
+      "</p>" +
+      '<p class="card-summary">' +
+      escapeHtml(project.summary) +
+      "</p>" +
+      '<p class="card-highlight">' +
+      escapeHtml(project.highlightMetric) +
+      "</p>" +
+      '<div class="card-chips-wrap"><div class="skill-chips">' +
+      chipsHtml +
+      "</div></div>" +
+      '<div class="card-footer">' +
+      '<div class="card-links">' +
+      (realLinks || renderLinks(project.linksMedia, false)) +
+      "</div>" +
+      '<button type="button" class="card-detail-btn" data-open-project="' +
+      escapeHtml(project.id) +
+      '">Full Details &rarr;</button>' +
+      "</div>" +
+      "</div>" +
+      "</article>"
+    );
+  }
+
+  function renderCompactCard(project) {
+    const chipsHtml = (project.toolsSkills || [])
+      .slice(0, 3)
+      .map(function (skill) {
+        return '<span class="skill-chip">' + escapeHtml(skill) + "</span>";
+      })
+      .join("");
+
+    const realLinks = renderLinks(project.linksMedia, true);
+
+    return (
+      '<article class="compact-card" data-project-id="' +
+      escapeHtml(project.id) +
+      '">' +
+      renderCover(project) +
+      '<div class="compact-card-body">' +
+      '<div class="card-top">' +
+      '<span class="' +
+      statusClass(project.statusType) +
+      '">' +
+      escapeHtml(project.status) +
+      "</span>" +
+      '<span class="card-date">' +
+      escapeHtml(project.date) +
+      "</span>" +
+      "</div>" +
+      '<h3 class="compact-card-title">' +
+      escapeHtml(project.title) +
+      "</h3>" +
+      '<p class="compact-card-highlight">' +
+      escapeHtml(project.highlightMetric) +
+      "</p>" +
+      '<div class="compact-chips-wrap"><div class="skill-chips">' +
+      chipsHtml +
+      "</div></div>" +
+      '<div class="card-footer">' +
+      '<div class="card-links">' +
+      realLinks +
+      "</div>" +
+      '<button type="button" class="card-detail-btn" data-open-project="' +
+      escapeHtml(project.id) +
+      '">Full Details &rarr;</button>' +
+      "</div>" +
+      "</div>" +
+      "</article>"
+    );
+  }
+
   function renderProjects() {
     if (!els.projectsGrid) return;
 
@@ -234,64 +578,49 @@
         (state.activeTag === "All" ? " projects" : " projects for " + state.activeTag);
     }
 
+    if (state.activeTag === "All") {
+      const primary = filtered.filter(function (project) {
+        return project.tier !== "compact";
+      });
+      const compact = filtered.filter(function (project) {
+        return project.tier === "compact";
+      });
+
+      els.projectsGrid.innerHTML = primary
+        .map(function (project) {
+          return renderProjectCard(project, project.tier === "spotlight" || Boolean(project.featured));
+        })
+        .join("");
+
+      if (els.courseworkProjects) {
+        if (compact.length) {
+          els.courseworkProjects.hidden = false;
+          els.courseworkProjects.innerHTML =
+            '<div class="tier-header">' +
+            '<p class="tier-kicker">Coursework &amp; Competition Wins</p>' +
+            '<span class="tier-rule" aria-hidden="true"></span>' +
+            "</div>" +
+            '<div class="compact-projects-grid">' +
+            compact.map(renderCompactCard).join("") +
+            "</div>";
+        } else {
+          els.courseworkProjects.hidden = true;
+          els.courseworkProjects.innerHTML = "";
+        }
+      }
+      return;
+    }
+
     els.projectsGrid.innerHTML = filtered
       .map(function (project) {
-        const isSpotlight = Boolean(project.featured && state.activeTag === "All");
-        const chipsHtml = (project.toolsSkills || [])
-          .slice(0, isSpotlight ? 5 : 4)
-          .map(function (skill) {
-            return '<span class="skill-chip">' + escapeHtml(skill) + "</span>";
-          })
-          .join("");
-
-        const realLinks = renderLinks(project.linksMedia, true);
-
-        return (
-          '<article class="project-card' +
-          (isSpotlight ? " is-featured" : "") +
-          '" data-project-id="' +
-          escapeHtml(project.id) +
-          '">' +
-          renderCover(project) +
-          '<div class="card-content">' +
-          '<div class="card-top">' +
-          '<span class="' +
-          statusClass(project.statusType) +
-          '">' +
-          escapeHtml(project.status) +
-          "</span>" +
-          '<span class="card-date">' +
-          escapeHtml(project.date) +
-          "</span>" +
-          "</div>" +
-          '<h3 class="card-title">' +
-          escapeHtml(project.title) +
-          "</h3>" +
-          '<p class="card-subtitle">' +
-          escapeHtml(project.subtitle) +
-          "</p>" +
-          '<p class="card-summary">' +
-          escapeHtml(project.summary) +
-          "</p>" +
-          '<p class="card-highlight">' +
-          escapeHtml(project.highlightMetric) +
-          "</p>" +
-          '<div class="card-chips-wrap"><div class="skill-chips">' +
-          chipsHtml +
-          "</div></div>" +
-          '<div class="card-footer">' +
-          '<div class="card-links">' +
-          (realLinks || renderLinks(project.linksMedia, false)) +
-          "</div>" +
-          '<button type="button" class="card-detail-btn" data-open-project="' +
-          escapeHtml(project.id) +
-          '">Full Details &rarr;</button>' +
-          "</div>" +
-          "</div>" +
-          "</article>"
-        );
+        return renderProjectCard(project, false);
       })
       .join("");
+
+    if (els.courseworkProjects) {
+      els.courseworkProjects.hidden = true;
+      els.courseworkProjects.innerHTML = "";
+    }
   }
 
   function renderCoursework() {
@@ -336,6 +665,7 @@
       '<span class="edu-gpa-label">GPA &middot; Dean\'s List</span>' +
       "</div>" +
       "</div>" +
+      '<div class="edu-groups-grid">' +
       '<div class="edu-group">' +
       "<h4>Completed Core Coursework</h4>" +
       '<div class="course-pills">' +
@@ -346,6 +676,7 @@
       "<h4>Spring 2027 Enrolled</h4>" +
       '<div class="course-pills">' +
       inProgressPills +
+      "</div>" +
       "</div>" +
       "</div>" +
       "</article>";
@@ -640,6 +971,21 @@
   }
 
   function bindEvents() {
+    if (els.roboticsShowcase) {
+      els.roboticsShowcase.addEventListener("click", function (e) {
+        const tab = e.target.closest("[data-season-id]");
+        if (!tab) return;
+        const seasonId = tab.getAttribute("data-season-id");
+        if (seasonId === state.activeSeasonId) return;
+        state.activeSeasonId = seasonId;
+        renderRoboticsShowcase();
+        const nextTab = els.roboticsShowcase.querySelector(
+          '[data-season-id="' + seasonId + '"]'
+        );
+        if (nextTab) nextTab.focus();
+      });
+    }
+
     if (els.filterButtons) {
       els.filterButtons.addEventListener("click", function (e) {
         const btn = e.target.closest("[data-tag]");
@@ -674,6 +1020,8 @@
     window.addEventListener("hashchange", checkHashOpen);
   }
 
+  renderAboutStats();
+  renderRoboticsShowcase();
   renderExperience();
   renderFilters();
   renderProjects();
